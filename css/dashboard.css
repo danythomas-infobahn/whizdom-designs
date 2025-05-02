@@ -310,7 +310,7 @@
 .table-wrap td.align-left {
   text-align: left;
 }
-.table-wrap tr:nth-child(odd) td {
+.table-wrap tr:nth-child(even) td {
   background: #f7faff;
 }
 .table-wrap .tag-list {
