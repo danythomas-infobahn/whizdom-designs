@@ -11,32 +11,25 @@
 /*** WSXGA (Wide Super Extended Graphics Array) resolution ***/
 .transctn-tabl.table-wrap tr td {
   text-align: left;
-  padding: 15px 30px;
-}
+  padding: 15px 30px; }
 .transctn-tabl.table-wrap .table-th-wrap th .th-title-wrap {
   justify-content: left;
-  padding: 15px 30px;
-}
+  padding: 15px 30px; }
+.transctn-tabl.table-wrap .table-th-wrap .th-action-charge {
+  width: 150px; }
 .transctn-tabl.table-wrap .table-th-wrap .th-colm-1, .transctn-tabl.table-wrap .table-th-wrap .th-colm-2 {
-  min-width: 180px;
-}
+  min-width: 180px; }
 .transctn-tabl.table-wrap .table-th-wrap .th-colm-3 {
-  min-width: 180px;
-}
+  min-width: 180px; }
 .transctn-tabl.table-wrap .table-th-wrap .th-colm-4 {
-  min-width: 180px;
-}
+  min-width: 180px; }
 .transctn-tabl.table-wrap .table-th-wrap .th-colm-6 {
-  min-width: 226px;
-}
+  min-width: 226px; }
 .transctn-tabl.table-wrap .table-th-wrap .th-colm-7 {
-  min-width: 232px;
-}
+  min-width: 232px; }
 .transctn-tabl.table-wrap .table-th-wrap .th-colm-8 {
-  min-width: 177px;
-}
+  min-width: 177px; }
 .transctn-tabl.table-wrap .table-th-wrap .th-colm-9 {
-  min-width: 200px;
-}
+  min-width: 200px; }
 
 /*# sourceMappingURL=transaction-mngmt.css.map */
