@@ -60,6 +60,7 @@
                         width: 16px;
                         height: 10px;
                         content: "";
+                        pointer-events: none;
                     }
                     &.active-dropdown {
                         &:before {
