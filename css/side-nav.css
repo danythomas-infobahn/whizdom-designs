@@ -1,0 +1,123 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap");
+/*** all Mobile Screen (iphone 6,7,8) ***/
+/*** all Mobile Screen (iphone 6,7,8) ***/
+/*** mobile Landscape Size ***/
+/*** medium devices (tablets, less than 992px) ***/
+/*** iPad in landscape ***/
+/**** smaller than desktop 1200 (devices and browsers) ***/
+/*** laptop with MDPI (medium density per inch) resolution ***/
+/*** SP developers resolution ***/
+/*** laptop with HiDPI (High Dots Per Inch) resolution ***/
+/*** WSXGA (Wide Super Extended Graphics Array) resolution ***/
+.sidebar-wrap {
+  width: 290px;
+  background: #0B224B;
+  height: 100vh;
+  border-radius: 0 30px 30px 0;
+  padding: 20px 20px 40px 20px;
+  position: relative;
+}
+.sidebar-wrap .logo-wrap {
+  margin: 0 0 40px 0;
+  padding: 0;
+}
+.sidebar-wrap .menu-wrap {
+  height: calc(100vh - 190px);
+  overflow: auto;
+  scrollbar-color: #7697c1 #0B224B;
+  scrollbar-width: thin;
+}
+.sidebar-wrap .menu-wrap .listing {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+}
+.sidebar-wrap .menu-wrap .listing li {
+  list-style: none;
+}
+.sidebar-wrap .menu-wrap .listing li .menu-list {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  height: 44px;
+  width: 100%;
+  border-radius: 30px;
+  padding: 5px 15px;
+}
+.sidebar-wrap .menu-wrap .listing li .menu-list .icon {
+  width: 17px;
+  margin-right: 10px;
+}
+.sidebar-wrap .menu-wrap .listing li .menu-list span {
+  font-size: 14px;
+  color: #FFFFFF;
+  font-weight: 500;
+  font-family: "Raleway", sans-serif;
+}
+.sidebar-wrap .menu-wrap .listing li.active .menu-list {
+  background: linear-gradient(90deg, rgb(187, 31, 54) 0%, rgba(187, 31, 54, 0) 100%);
+}
+.sidebar-wrap .menu-wrap .listing li.dropdown {
+  position: relative;
+  cursor: pointer;
+}
+.sidebar-wrap .menu-wrap .listing li.dropdown:before {
+  position: absolute;
+  right: 0;
+  top: 18px;
+  background: url(../img/arrow.svg) no-repeat;
+  width: 16px;
+  height: 10px;
+  content: "";
+}
+.sidebar-wrap .menu-wrap .listing li.dropdown.active-dropdown:before {
+  transform: rotate(180deg);
+}
+.sidebar-wrap .menu-wrap .listing li.dropdown.active-dropdown .sublist {
+  opacity: 1 !important;
+  height: auto !important;
+}
+.sidebar-wrap .menu-wrap .listing li .sublist {
+  opacity: 0;
+  height: 0;
+  margin: 0;
+  padding: 0 0 0 40px;
+}
+.sidebar-wrap .menu-wrap .listing li .sublist li {
+  list-style: none;
+  position: relative;
+  font-size: 12px;
+  font-weight: 400;
+  padding: 10px 0 10px 15px;
+}
+.sidebar-wrap .menu-wrap .listing li .sublist li:before {
+  position: absolute;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #113065;
+  opacity: 0.99;
+  content: "";
+  inset: 0 auto 0 0;
+  margin: auto;
+  pointer-events: none;
+}
+.sidebar-wrap .menu-wrap .listing li .sublist li a {
+  color: rgba(255, 255, 255, 0.5);
+}
+.sidebar-wrap .footer-sidebar {
+  position: absolute;
+  inset: auto 20px 20px 20px;
+}
+.sidebar-wrap .footer-sidebar .text {
+  font-size: 12px;
+  color: #FFFFFF;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  opacity: 0.2;
+}
+
+/*# sourceMappingURL=side-nav.css.map */

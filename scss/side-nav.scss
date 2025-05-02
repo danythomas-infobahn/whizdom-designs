@@ -1,0 +1,117 @@
+@import "partials";
+.sidebar-wrap {
+    width: 290px;
+    background: #0b224b;
+    height: 100vh;
+    border-radius: 0 30px 30px 0;
+    padding: 20px 20px 40px 20px;
+    position: relative;
+    .logo-wrap {
+        margin: 0 0 40px 0;
+        padding: 0;
+        img {
+        }
+    }
+    .menu-wrap {
+        height: calc(100vh - 190px);
+        overflow: auto;
+        scrollbar-color: #7697c1 #0b224b;
+        scrollbar-width: thin;
+        .listing {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            gap: 10px;
+            flex-direction: column;
+            li {
+                list-style: none;
+                .menu-list {
+                    display: flex;
+                    align-items: center;
+                    justify-content: start;
+                    height: 44px;
+                    width: 100%;
+                    border-radius: 30px;
+                    padding: 5px 15px;
+                    .icon {
+                        width: 17px;
+                        margin-right: 10px;
+                    }
+                    span {
+                        font-size: 14px;
+                        color: #ffffff;
+                        font-weight: 500;
+                        font-family: $ralewayFont;
+                    }
+                }
+                &.active {
+                    .menu-list {
+                        background: linear-gradient(90deg, rgba(187, 31, 54, 1) 0%, rgba(187, 31, 54, 0) 100%);
+                    }
+                }
+                &.dropdown {
+                    position: relative;
+                    cursor: pointer;
+                    &:before {
+                        position: absolute;
+                        right: 0;
+                        top: 18px;
+                        background: url(../img/arrow.svg) no-repeat;
+                        width: 16px;
+                        height: 10px;
+                        content: "";
+                    }
+                    &.active-dropdown {
+                        &:before {
+                            transform: rotate(180deg);
+                        }
+                        .sublist {
+                            opacity: 1 !important;
+                            height: auto !important;
+                        }
+                    }
+                }
+                .sublist {
+                    opacity: 0;
+                    height: 0;
+                    margin: 0;
+                    padding: 0 0 0 40px;
+                    li {
+                        list-style: none;
+                        position: relative;
+                        font-size: 12px;
+                        font-weight: 400;
+                        padding: 10px 0 10px 15px;
+                        &:before {
+                            position: absolute;
+                            width: 7px;
+                            height: 7px;
+                            border-radius: 50%;
+                            background: #113065;
+                            opacity: 0.99;
+                            content: "";
+                            inset: 0 auto 0 0;
+                            margin: auto;
+                            pointer-events: none;
+                        }
+                        a {
+                            color: rgba(255, 255, 255, 0.5);
+                        }
+                    }
+                }
+            }
+        }
+    }
+    .footer-sidebar {
+        position: absolute;
+        inset: auto 20px 20px 20px;
+        .text {
+            font-size: 12px;
+            color: #ffffff;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            opacity: 0.2;
+        }
+    }
+}
