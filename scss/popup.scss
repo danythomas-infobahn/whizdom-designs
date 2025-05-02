@@ -14,6 +14,11 @@
             max-width: 630px;
         }
     }
+    &.paymentplan {
+        .modal-dialog {
+            max-width: 630px;
+        }
+    }
 }
 
 .popup-wrap {
@@ -32,6 +37,9 @@
         padding: 0 0 50px 0;
         margin: 0;
         font-weight: 700;
+    }
+    .fields-center-wrap{display: flex; align-items: center;
+        .field-wrap{padding: 0;}
     }
     .field-wrap {
         padding: 0 0 40px 0;
@@ -67,13 +75,14 @@
         .select-wrap {
             select {
                 font-size: 14px;
-                background: #fff;
+                background-color: #fff;
                 border: 1px solid #e8e6fe;
                 outline: 0;
+                box-shadow: none;
                 height: 52px;
                 border-radius: 30px;
                 width: 100%;
-                padding: 10px 20px;
+                padding: 10px 25px 10px 20px;
                 color: #0c234c;
             }
         }
@@ -135,6 +144,18 @@
                                 inset: 0;
                                 margin: auto;
                                 border-radius: 50%;
+                            }
+                        }
+                    }
+                }
+            }
+            &.formcheckbox{
+                .form-check-label{padding: 0; margin: 0; border: 0; color: #938FAD;
+                    .checkmark {border-radius: 2px;}
+                    .form-check-input{
+                        &:checked {
+                            ~ .checkmark{
+                                &:after { background: url(../img/tick.svg) no-repeat; width: 9px; height: 6px; border-radius: 0;}
                             }
                         }
                     }
@@ -211,12 +232,12 @@
 .add-custom-tag-modal{
     background-color: #ddd;
     .modal-dialog {
-        @media (min-width: 767px) {
-            max-width: 700px;
-        }
-        @media (min-width: 992px) {
-            max-width: 780px;
-        }
+        max-width: 780px;
+        // @media (min-width: 767px) {
+        //     max-width: 700px;
+        // }
+        // @media (min-width: 992px) {
+        // }
 
     }
     .field-wrap {
