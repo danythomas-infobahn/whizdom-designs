@@ -209,6 +209,10 @@
   scrollbar-color: #7697c1 #d5e5ef;
   scrollbar-width: thin;
   border-radius: 11px;
+  background: #fff;
+}
+.table-wrap > table {
+  background: #d5e5ef;
 }
 .table-wrap .table-th-wrap th {
   background: #ffffff;
@@ -235,16 +239,16 @@
   justify-content: start;
 }
 .table-wrap .table-th-wrap th.th-col-1 {
-  width: 10%;
+  width: 8%;
 }
 .table-wrap .table-th-wrap th.th-col-2 {
-  width: 10%;
+  width: 8%;
 }
 .table-wrap .table-th-wrap th.th-col-3 {
-  width: 10%;
+  width: 8%;
 }
 .table-wrap .table-th-wrap th.th-col-4 {
-  width: 10%;
+  width: 8%;
 }
 .table-wrap .table-th-wrap th.th-col-5 {
   width: 10%;
@@ -253,13 +257,13 @@
   width: 20%;
 }
 .table-wrap .table-th-wrap th.th-col-7 {
-  width: 10%;
+  width: 12%;
 }
 .table-wrap .table-th-wrap th.th-col-8 {
-  width: 10%;
+  width: 12%;
 }
 .table-wrap .table-th-wrap th.th-col-9 {
-  width: 10%;
+  width: 14%;
 }
 .table-wrap .table-th-wrap th:first-child {
   border-radius: 11px 0 0 11px;
