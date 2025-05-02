@@ -1,6 +1,7 @@
 @import "partials";
 .table-wrap {
     &.tag-table-wrap {
+        >table{min-width: 100%;}
         .table-th-wrap {
             th {
                 border-radius: 11px;
