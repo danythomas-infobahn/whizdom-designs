@@ -17,11 +17,19 @@
   border: 0;
   background: none;
 }
+.popup-modal-wrap.edittag .modal-dialog {
+  max-width: 630px;
+}
 
 .popup-wrap {
   padding: 60px 70px;
   background: #fff;
   border-radius: 20px;
+}
+.popup-wrap .close {
+  position: absolute;
+  right: 15px;
+  top: 15px;
 }
 .popup-wrap .title {
   font-size: 24px;
@@ -35,51 +43,102 @@
 }
 .popup-wrap .field-wrap .label {
   font-size: 14px;
-  color: #4F4D5F;
+  color: #4f4d5f;
   font-weight: 400;
   padding: 0 0 10px 0;
   margin: 0;
 }
 .popup-wrap .field-wrap .input-wrap input {
+  font-size: 14px;
   background: #fff;
-  border: 1px solid #E8E6FE;
+  border: 1px solid #e8e6fe;
   outline: 0;
   height: 52px;
   border-radius: 30px;
   width: 100%;
   padding: 10px 20px;
-  color: #0C234C;
+  color: #0c234c;
 }
 .popup-wrap .field-wrap .input-wrap input::placeholder {
   opacity: 1;
-  color: #0C234C;
+  color: #0c234c;
 }
-.popup-wrap .field-wrap .input-wrap.error input {
-  border-color: #BC2036;
+.popup-wrap .field-wrap .input-wrap.error input, .popup-wrap .field-wrap .input-wrap.error select, .popup-wrap .field-wrap .input-wrap.error textarea {
+  border-color: #bc2036;
 }
 .popup-wrap .field-wrap .select-wrap select {
+  font-size: 14px;
   background: #fff;
-  border: 1px solid #E8E6FE;
+  border: 1px solid #e8e6fe;
   outline: 0;
   height: 52px;
   border-radius: 30px;
   width: 100%;
   padding: 10px 20px;
-  color: #0C234C;
+  color: #0c234c;
 }
 .popup-wrap .field-wrap .textarea-wrap textarea {
+  font-size: 14px;
   background: #fff;
-  border: 1px solid #E8E6FE;
+  border: 1px solid #e8e6fe;
   outline: 0;
   height: 155px;
   border-radius: 12px;
   width: 100%;
   padding: 10px 20px;
-  color: #0C234C;
+  color: #0c234c;
+}
+.popup-wrap .field-wrap .form-check {
+  margin: 0;
+  padding: 0;
+  position: relative;
+}
+.popup-wrap .field-wrap .form-check .form-check-label {
+  margin: 0;
+  padding: 0;
+  font-size: 14px;
+  background: #fff;
+  border: 1px solid #e8e6fe;
+  outline: 0;
+  height: 52px;
+  border-radius: 30px;
+  width: 100%;
+  padding: 10px 20px;
+  cursor: pointer;
+  color: #0c234c;
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 15px;
+}
+.popup-wrap .field-wrap .form-check .form-check-label .checkmark {
+  width: 15px;
+  height: 15px;
+  border: 1px solid #e8e6fe;
+  border-radius: 50%;
+}
+.popup-wrap .field-wrap .form-check .form-check-label .form-check-input {
+  margin: 0;
+  padding: 0;
+  opacity: 0;
+  position: absolute;
+}
+.popup-wrap .field-wrap .form-check .form-check-label .form-check-input:checked ~ .checkmark {
+  position: relative;
+}
+.popup-wrap .field-wrap .form-check .form-check-label .form-check-input:checked ~ .checkmark:after {
+  width: 9px;
+  height: 9px;
+  background: #bc2036;
+  content: "";
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  border-radius: 50%;
 }
 .popup-wrap .browse-wrap {
   border-radius: 12px;
-  border: 1px dotted #BC2036;
+  border: 1px dotted #bc2036;
   padding: 15px 15px;
   text-align: center;
 }
@@ -89,23 +148,23 @@
 }
 .popup-wrap .browse-wrap .txt1 {
   font-size: 18px;
-  color: #292D32;
+  color: #292d32;
   font-weight: 500;
   line-height: 1.2;
   padding: 0 0 10px 0;
 }
 .popup-wrap .browse-wrap .txt2 {
   font-size: 12px;
-  color: #9C98B7;
+  color: #9c98b7;
   font-weight: 400;
   line-height: 1.2;
   padding: 0 0 10px 0;
 }
 .popup-wrap .browse-wrap .button {
   border-radius: 15px;
-  background: #FFE5E9;
+  background: #ffe5e9;
   font-size: 12px;
-  color: #BC2036;
+  color: #bc2036;
   font-weight: 500;
   height: 29px;
   border: 0;
@@ -124,18 +183,19 @@
   outline: 0;
   width: 145px;
   height: 42px;
-  border: 1px solid #9C98B7;
+  border: 1px solid #9c98b7;
   border-radius: 20px;
   font-size: 13px;
-  color: #4F4D5F;
+  color: #4f4d5f;
   font-weight: 500;
   display: flex;
   align-items: center;
   justify-content: center;
 }
 .popup-wrap .btn-wrap .btn.submit {
-  background: #BC2036;
-  color: #FFFFFF;
+  background: #bc2036;
+  color: #ffffff;
+  border: 0;
 }
 
 /*# sourceMappingURL=popup.css.map */
