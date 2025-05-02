@@ -49,6 +49,7 @@
   margin: 0;
 }
 .popup-wrap .field-wrap .input-wrap input {
+  font-size: 14px;
   background: #fff;
   border: 1px solid #e8e6fe;
   outline: 0;
@@ -62,10 +63,11 @@
   opacity: 1;
   color: #0c234c;
 }
-.popup-wrap .field-wrap .input-wrap.error input {
+.popup-wrap .field-wrap .input-wrap.error input, .popup-wrap .field-wrap .input-wrap.error select, .popup-wrap .field-wrap .input-wrap.error textarea {
   border-color: #bc2036;
 }
 .popup-wrap .field-wrap .select-wrap select {
+  font-size: 14px;
   background: #fff;
   border: 1px solid #e8e6fe;
   outline: 0;
@@ -76,6 +78,7 @@
   color: #0c234c;
 }
 .popup-wrap .field-wrap .textarea-wrap textarea {
+  font-size: 14px;
   background: #fff;
   border: 1px solid #e8e6fe;
   outline: 0;
@@ -84,6 +87,54 @@
   width: 100%;
   padding: 10px 20px;
   color: #0c234c;
+}
+.popup-wrap .field-wrap .form-check {
+  margin: 0;
+  padding: 0;
+  position: relative;
+}
+.popup-wrap .field-wrap .form-check .form-check-label {
+  margin: 0;
+  padding: 0;
+  font-size: 14px;
+  background: #fff;
+  border: 1px solid #e8e6fe;
+  outline: 0;
+  height: 52px;
+  border-radius: 30px;
+  width: 100%;
+  padding: 10px 20px;
+  cursor: pointer;
+  color: #0c234c;
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 15px;
+}
+.popup-wrap .field-wrap .form-check .form-check-label .checkmark {
+  width: 15px;
+  height: 15px;
+  border: 1px solid #e8e6fe;
+  border-radius: 50%;
+}
+.popup-wrap .field-wrap .form-check .form-check-label .form-check-input {
+  margin: 0;
+  padding: 0;
+  opacity: 0;
+  position: absolute;
+}
+.popup-wrap .field-wrap .form-check .form-check-label .form-check-input:checked ~ .checkmark {
+  position: relative;
+}
+.popup-wrap .field-wrap .form-check .form-check-label .form-check-input:checked ~ .checkmark:after {
+  width: 9px;
+  height: 9px;
+  background: #bc2036;
+  content: "";
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  border-radius: 50%;
 }
 .popup-wrap .browse-wrap {
   border-radius: 12px;
