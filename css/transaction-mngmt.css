@@ -1,0 +1,34 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap");
+/*** all Mobile Screen (iphone 6,7,8) ***/
+/*** all Mobile Screen (iphone 6,7,8) ***/
+/*** mobile Landscape Size ***/
+/*** medium devices (tablets, less than 992px) ***/
+/*** iPad in landscape ***/
+/**** smaller than desktop 1200 (devices and browsers) ***/
+/*** laptop with MDPI (medium density per inch) resolution ***/
+/*** SP developers resolution ***/
+/*** laptop with HiDPI (High Dots Per Inch) resolution ***/
+/*** WSXGA (Wide Super Extended Graphics Array) resolution ***/
+.transctn-tabl.table-wrap .table-th-wrap .th-colm-1, .transctn-tabl.table-wrap .table-th-wrap .th-colm-2 {
+  min-width: 180px;
+}
+.transctn-tabl.table-wrap .table-th-wrap .th-colm-3 {
+  min-width: 160px;
+}
+.transctn-tabl.table-wrap .table-th-wrap .th-colm-4 {
+  min-width: 180px;
+}
+.transctn-tabl.table-wrap .table-th-wrap .th-colm-6 {
+  min-width: 180px;
+}
+.transctn-tabl.table-wrap .table-th-wrap .th-colm-7 {
+  min-width: 200px;
+}
+.transctn-tabl.table-wrap .table-th-wrap .th-colm-8 {
+  min-width: 160px;
+}
+.transctn-tabl.table-wrap .table-th-wrap .th-colm-9 {
+  min-width: 200px;
+}
+
+/*# sourceMappingURL=transaction-mngmt.css.map */

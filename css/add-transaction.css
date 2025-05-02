@@ -1,0 +1,393 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap");
+/*** all Mobile Screen (iphone 6,7,8) ***/
+/*** all Mobile Screen (iphone 6,7,8) ***/
+/*** mobile Landscape Size ***/
+/*** medium devices (tablets, less than 992px) ***/
+/*** iPad in landscape ***/
+/**** smaller than desktop 1200 (devices and browsers) ***/
+/*** laptop with MDPI (medium density per inch) resolution ***/
+/*** SP developers resolution ***/
+/*** laptop with HiDPI (High Dots Per Inch) resolution ***/
+/*** WSXGA (Wide Super Extended Graphics Array) resolution ***/
+.transaction-modal .modal-dialog {
+  max-width: 1165px;
+}
+.transaction-modal .modal-dialog .modal-header {
+  padding-bottom: 51px;
+  border: none;
+  padding-top: 49px;
+  padding-left: 63px;
+  padding-right: 63px;
+}
+@media (max-width: 1679px) {
+  .transaction-modal .modal-dialog .modal-header {
+    padding: 40px 53px;
+  }
+}
+@media (max-width: 1441px) {
+  .transaction-modal .modal-dialog .modal-header {
+    padding: 30px 43px;
+  }
+}
+@media (max-width: 1199px) {
+  .transaction-modal .modal-dialog .modal-header {
+    padding: 20px 20px;
+  }
+}
+.transaction-modal .modal-dialog .modal-title {
+  font-family: "Raleway", sans-serif;
+  font-weight: 700;
+  font-size: 23px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #0D295B;
+}
+@media (max-width: 1679px) {
+  .transaction-modal .modal-dialog .modal-title {
+    font-size: 20px;
+  }
+}
+@media (max-width: 1441px) {
+  .transaction-modal .modal-dialog .modal-title {
+    font-size: 18px;
+  }
+}
+@media (max-width: 1199px) {
+  .transaction-modal .modal-dialog .modal-title {
+    font-size: 16px;
+  }
+}
+@media (max-width: 991px) {
+  .transaction-modal .modal-dialog .modal-title {
+    font-size: 14px;
+  }
+}
+.transaction-modal .modal-dialog .form-label {
+  color: #4F4D5F;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  font-family: "Inter", sans-serif;
+  padding-bottom: 13px;
+}
+@media (max-width: 1679px) {
+  .transaction-modal .modal-dialog .form-label {
+    font-size: 13px;
+    padding-bottom: 10px;
+  }
+}
+@media (max-width: 1441px) {
+  .transaction-modal .modal-dialog .form-label {
+    font-size: 12px;
+    padding-bottom: 8px;
+  }
+}
+@media (max-width: 767px) {
+  .transaction-modal .modal-dialog .form-label {
+    padding-bottom: 0px;
+  }
+}
+.transaction-modal .modal-dialog .form-control {
+  height: 52px;
+  border-radius: 30px;
+  border-width: 1px;
+  border: 1px solid #E8E6FE;
+  padding-left: 27px;
+  color: #0C234C;
+}
+@media (max-width: 1679px) {
+  .transaction-modal .modal-dialog .form-control {
+    height: 48px;
+  }
+}
+@media (max-width: 1441px) {
+  .transaction-modal .modal-dialog .form-control {
+    height: 44px;
+  }
+}
+@media (max-width: 1199px) {
+  .transaction-modal .modal-dialog .form-control {
+    height: 42px;
+  }
+}
+.transaction-modal .modal-dialog .form-control.text-area {
+  min-height: 163px;
+  border-radius: 12px;
+  padding-top: 15px;
+}
+@media (max-width: 1679px) {
+  .transaction-modal .modal-dialog .form-control.text-area {
+    min-height: 143px;
+  }
+}
+.transaction-modal .modal-dialog .form-control:focus {
+  box-shadow: none;
+  outline: none;
+}
+.transaction-modal .modal-dialog .input-row {
+  padding-bottom: 48px;
+}
+@media (max-width: 1679px) {
+  .transaction-modal .modal-dialog .input-row {
+    padding-bottom: 38px;
+  }
+}
+@media (max-width: 1441px) {
+  .transaction-modal .modal-dialog .input-row {
+    padding-bottom: 30px;
+  }
+}
+@media (max-width: 1199px) {
+  .transaction-modal .modal-dialog .input-row {
+    padding-bottom: 20px;
+  }
+}
+@media (max-width: 767px) {
+  .transaction-modal .modal-dialog .input-row {
+    padding-bottom: 0px;
+  }
+  .transaction-modal .modal-dialog .input-row .col-md-4 {
+    padding-bottom: 15px;
+  }
+}
+.transaction-modal .modal-dialog .upload-box {
+  border: 2px dashed #BC2036;
+  border-radius: 10px;
+  padding: 30px;
+  text-align: center;
+  color: #999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+@media (max-width: 1679px) {
+  .transaction-modal .modal-dialog .upload-box {
+    padding: 20px;
+  }
+}
+.transaction-modal .modal-dialog .upload-box .title {
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #292D32;
+}
+@media (max-width: 1679px) {
+  .transaction-modal .modal-dialog .upload-box .title {
+    font-size: 16px;
+  }
+}
+@media (max-width: 1441px) {
+  .transaction-modal .modal-dialog .upload-box .title {
+    font-size: 14px;
+  }
+}
+.transaction-modal .modal-dialog .upload-box .sub-content {
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #9C98B7;
+  margin: 0;
+}
+@media (max-width: 1679px) {
+  .transaction-modal .modal-dialog .upload-box .sub-content {
+    font-size: 11px;
+  }
+}
+@media (max-width: 1441px) {
+  .transaction-modal .modal-dialog .upload-box .sub-content {
+    font-size: 10px;
+  }
+}
+.transaction-modal .modal-dialog .upload-box .browse {
+  background-color: #FFE5E9;
+  height: 29px;
+  width: 107px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #BC2036;
+  border: none;
+}
+@media (max-width: 1679px) {
+  .transaction-modal .modal-dialog .upload-box .browse {
+    font-size: 11px;
+    height: 26px;
+  }
+}
+@media (max-width: 1441px) {
+  .transaction-modal .modal-dialog .upload-box .browse {
+    font-size: 10px;
+  }
+}
+.transaction-modal .modal-footer {
+  border: none;
+  padding-top: 34px;
+  padding-bottom: 50px;
+}
+.transaction-modal .btn {
+  width: 146px;
+  height: 42px;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #9C98B7;
+  color: #4F4D5F;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  font-size: 13px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+@media (max-width: 1679px) {
+  .transaction-modal .btn {
+    height: 38px;
+    font-size: 12px;
+  }
+}
+.transaction-modal .btn-submit {
+  background-color: #BC2036;
+  color: #fff;
+}
+.transaction-modal .modal-body {
+  padding: 0px 53px 0px 53px;
+}
+@media (max-width: 1679px) {
+  .transaction-modal .modal-body {
+    padding: 0px 43px 0px 43px;
+  }
+}
+@media (max-width: 1441px) {
+  .transaction-modal .modal-body {
+    padding: 0px 33px;
+  }
+}
+@media (max-width: 1199px) {
+  .transaction-modal .modal-body {
+    padding: 0px 20px;
+  }
+}
+.transaction-modal .radio-group {
+  display: flex;
+  gap: 20px;
+}
+@media (max-width: 1441px) {
+  .transaction-modal .radio-group {
+    gap: 7px;
+  }
+}
+.transaction-modal .custom-radio {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.transaction-modal .custom-radio input[type=radio] {
+  display: none;
+}
+.transaction-modal .custom-radio label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 25px;
+  border: 1px solid #E8E6FE;
+  border-radius: 40px;
+  box-shadow: 0px 4px 4px 0px rgba(232, 230, 254, 0.1803921569);
+  background: linear-gradient(90deg, #FFFFFF -13.25%, #F6F5FF 100%);
+  cursor: pointer;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-transform: capitalize;
+  transition: all 0.3s ease;
+  height: 52px;
+  width: 160px;
+}
+@media (max-width: 1679px) {
+  .transaction-modal .custom-radio label {
+    height: 48px;
+    font-size: 13px;
+  }
+}
+@media (max-width: 1441px) {
+  .transaction-modal .custom-radio label {
+    height: 42px;
+    font-size: 12px;
+    width: 120px;
+    gap: 8px;
+  }
+}
+.transaction-modal .custom-radio label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 25px;
+  border: 1px solid #E8E6FE;
+  border-radius: 40px;
+  box-shadow: 0px 4px 4px 0px rgba(232, 230, 254, 0.1803921569);
+  cursor: pointer;
+  font-weight: 600;
+  color: #000;
+  transition: all 0.3s ease;
+}
+.transaction-modal .custom-radio label::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  background-color: #BC2036;
+  flex-shrink: 0;
+  border-radius: 50%;
+  display: inline-block;
+  position: relative;
+  transition: all 0.3s ease;
+}
+.transaction-modal .custom-radio label::after {
+  content: "";
+  width: 15px;
+  height: 15px;
+  border: 1px solid #BAB8CC;
+  border-radius: 50px;
+  left: 23px;
+  position: absolute;
+}
+.transaction-modal .input-group .input-group-text {
+  border-bottom-left-radius: 50px;
+  border-top-left-radius: 50px;
+  width: 48px;
+  justify-content: center;
+  background-color: transparent;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #0C234C;
+}
+@media (max-width: 579px) {
+  .transaction-modal .modal-footer .modal-ft-inner {
+    flex-wrap: wrap;
+    width: 100%;
+  }
+  .transaction-modal .modal-footer .modal-ft-inner .btn {
+    width: 100%;
+    margin-bottom: 10px;
+    margin-right: 0px !important;
+  }
+}
+
+/*# sourceMappingURL=add-transaction.css.map */

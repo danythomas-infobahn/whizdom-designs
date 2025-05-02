@@ -152,10 +152,17 @@
     .title-wrap {
         display: flex;
         align-items: center;
-        .icon-wrap {
+        .icon-wrap {   
             width: 44px;
             margin: 0 15px 0 0;
+            background: #D6E5FF;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 44px;
+            border-radius: 50px;
         }
+        
         .des-wrap {
             .title {
                 font-size: 16px;
