@@ -59,6 +59,9 @@
 .sidebar-wrap .menu-wrap .listing li.active .menu-list {
   background: linear-gradient(90deg, rgb(187, 31, 54) 0%, rgba(187, 31, 54, 0) 100%);
 }
+.sidebar-wrap .menu-wrap .listing li:hover .menu-list {
+  background: linear-gradient(90deg, rgb(187, 31, 54) 0%, rgba(187, 31, 54, 0) 100%);
+}
 .sidebar-wrap .menu-wrap .listing li.dropdown {
   position: relative;
   cursor: pointer;

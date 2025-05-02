@@ -1,0 +1,47 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap");
+/*** all Mobile Screen (iphone 6,7,8) ***/
+/*** all Mobile Screen (iphone 6,7,8) ***/
+/*** mobile Landscape Size ***/
+/*** medium devices (tablets, less than 992px) ***/
+/*** iPad in landscape ***/
+/**** smaller than desktop 1200 (devices and browsers) ***/
+/*** laptop with MDPI (medium density per inch) resolution ***/
+/*** SP developers resolution ***/
+/*** laptop with HiDPI (High Dots Per Inch) resolution ***/
+/*** WSXGA (Wide Super Extended Graphics Array) resolution ***/
+.table-wrap.people-management-table .table-th-wrap th.people-th-col-1 {
+  width: 10%;
+}
+.table-wrap.people-management-table .table-th-wrap th.people-th-col-2 {
+  width: 10%;
+}
+.table-wrap.people-management-table .table-th-wrap th.people-th-col-3 {
+  width: 10%;
+}
+.table-wrap.people-management-table .table-th-wrap th.people-th-col-4 {
+  width: 17%;
+}
+.table-wrap.people-management-table .table-th-wrap th.people-th-col-5 {
+  width: 15%;
+}
+.table-wrap.people-management-table .table-th-wrap th.people-th-col-6 {
+  width: 18%;
+}
+.table-wrap.people-management-table .table-th-wrap th.people-th-col-7 {
+  width: 12%;
+}
+.table-wrap.people-management-table .table-th-wrap th.people-th-col-8 {
+  width: 15%;
+}
+.table-wrap.people-management-table td .loggedin-wrap {
+  background: url(../img/logedin.svg) no-repeat top left;
+  min-height: 32px;
+  padding: 0 0 0 45px;
+  display: flex;
+  align-items: center;
+}
+.table-wrap.people-management-table td .action-wrap {
+  justify-content: start;
+}
+
+/*# sourceMappingURL=people-management.css.map */

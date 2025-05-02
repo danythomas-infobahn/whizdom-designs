@@ -240,30 +240,38 @@
 }
 .table-wrap .table-th-wrap th.th-col-1 {
   width: 8%;
+  min-width: 8%;
 }
 .table-wrap .table-th-wrap th.th-col-2 {
   width: 8%;
+  min-width: 8%;
 }
 .table-wrap .table-th-wrap th.th-col-3 {
   width: 8%;
+  min-width: 8%;
 }
 .table-wrap .table-th-wrap th.th-col-4 {
   width: 8%;
+  min-width: 8%;
 }
 .table-wrap .table-th-wrap th.th-col-5 {
   width: 10%;
 }
 .table-wrap .table-th-wrap th.th-col-6 {
   width: 20%;
+  min-width: 20%;
 }
 .table-wrap .table-th-wrap th.th-col-7 {
   width: 12%;
+  min-width: 12%;
 }
 .table-wrap .table-th-wrap th.th-col-8 {
   width: 12%;
+  min-width: 12%;
 }
 .table-wrap .table-th-wrap th.th-col-9 {
   width: 14%;
+  min-width: 14%;
 }
 .table-wrap .table-th-wrap th:first-child {
   border-radius: 11px 0 0 11px;
