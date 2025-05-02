@@ -1,0 +1,45 @@
+@import "partials";
+.table-wrap {
+    &.tag-table-wrap {
+        .table-th-wrap {
+            th {
+                border-radius: 11px;
+            }
+            .th-title-wrap {
+                justify-content: start;
+                padding: 18px 38px;
+            }
+        }
+        td {
+            padding: 26px 38px;
+        }
+        .tag-list-first-td {
+            td {
+                border-radius: 11px 11px 0 0;
+            }
+        }
+        .name-acion-wrap {
+            text-align: left;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            .name-wrap {
+                span {
+                }
+            }
+            .action-wrap {
+                .list {
+                    margin: 0;
+                    padding: 0;
+                    display: flex;
+                    gap: 10px;
+                    li {
+                        list-style: none;
+                        margin: 0;
+                        padding: 0;
+                    }
+                }
+            }
+        }
+    }
+}
