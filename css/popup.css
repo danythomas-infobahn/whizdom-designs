@@ -9,7 +9,7 @@
 /*** SP developers resolution ***/
 /*** laptop with HiDPI (High Dots Per Inch) resolution ***/
 /*** WSXGA (Wide Super Extended Graphics Array) resolution ***/
-.popup-modal-wrap .modal-dialog {
+.popup-modal-wrap .popup-modal-dialog {
   width: 100%;
   max-width: 1520px;
 }
@@ -17,10 +17,10 @@
   border: 0;
   background: none;
 }
-.popup-modal-wrap.edittag .modal-dialog {
+.popup-modal-wrap.edittag .popup-modal-dialog {
   max-width: 630px;
 }
-.popup-modal-wrap.paymentplan .modal-dialog {
+.popup-modal-wrap.paymentplan .popup-modal-dialog {
   max-width: 630px;
 }
 

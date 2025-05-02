@@ -1,7 +1,7 @@
 @import "partials";
 
 .popup-modal-wrap {
-    .modal-dialog {
+    .popup-modal-dialog {
         width: 100%;
         max-width: 1520px;
     }
@@ -10,12 +10,12 @@
         background: none;
     }
     &.edittag {
-        .modal-dialog {
+        .popup-modal-dialog {
             max-width: 630px;
         }
     }
     &.paymentplan {
-        .modal-dialog {
+        .popup-modal-dialog {
             max-width: 630px;
         }
     }
