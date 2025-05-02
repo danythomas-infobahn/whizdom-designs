@@ -215,6 +215,10 @@
   scrollbar-color: #7697c1 #d5e5ef;
   scrollbar-width: thin;
   border-radius: 11px;
+  background: #fff;
+}
+.table-wrap > table {
+  background: #d5e5ef;
 }
 .table-wrap .table-th-wrap th {
   background: #ffffff;
@@ -224,7 +228,7 @@
   align-items: center;
   justify-content: center;
   gap: 10px;
-  padding: 15px 5px;
+  padding: 15px 15px;
 }
 .table-wrap .table-th-wrap th .th-title-wrap span {
   font-size: 16px;
@@ -241,40 +245,39 @@
   justify-content: start;
 }
 .table-wrap .table-th-wrap th.th-col-1 {
-  width: 7%;
-  min-width: 7%;
+  width: 8%;
+  min-width: 8%;
 }
 .table-wrap .table-th-wrap th.th-col-2 {
+  width: 8%;
+  min-width: 8%;
+}
+.table-wrap .table-th-wrap th.th-col-3 {
+  width: 8%;
+  min-width: 8%;
+}
+.table-wrap .table-th-wrap th.th-col-4 {
+  width: 8%;
+  min-width: 8%;
+}
+.table-wrap .table-th-wrap th.th-col-5 {
+  width: 10%;
+}
+.table-wrap .table-th-wrap th.th-col-6 {
+  width: 20%;
+  min-width: 20%;
+}
+.table-wrap .table-th-wrap th.th-col-7 {
   width: 12%;
   min-width: 12%;
 }
-.table-wrap .table-th-wrap th.th-col-3 {
-  width: 7%;
-  min-width: 7%;
-}
-.table-wrap .table-th-wrap th.th-col-4 {
-  width: 7%;
-  min-width: 7%;
-}
-.table-wrap .table-th-wrap th.th-col-5 {
-  width: 15%;
-  min-width: 15%;
-}
-.table-wrap .table-th-wrap th.th-col-6 {
-  width: 13%;
-  min-width: 13%;
-}
-.table-wrap .table-th-wrap th.th-col-7 {
-  width: 13%;
-  min-width: 13%;
-}
 .table-wrap .table-th-wrap th.th-col-8 {
-  width: 10%;
-  min-width: 10%;
+  width: 12%;
+  min-width: 12%;
 }
 .table-wrap .table-th-wrap th.th-col-9 {
-  width: 16%;
-  min-width: 16%;
+  width: 14%;
+  min-width: 14%;
 }
 .table-wrap .table-th-wrap th:first-child {
   border-radius: 11px 0 0 11px;
@@ -309,34 +312,110 @@
   color: #0d295b;
   font-weight: 500;
 }
+.table-wrap td.align-left {
+  text-align: left;
+}
 .table-wrap tr:nth-child(odd) td {
   background: #f7faff;
 }
-.table-wrap .tag {
+.table-wrap .tag-list {
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+.table-wrap .tag-list > li {
+  list-style: none;
+  padding: 8px 18px 8px 15px;
+  margin: 0 0 0 -15px;
   background: #e1ecff;
-  border-radius: 14px;
-  font-size: 14px;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #fff;
+  line-height: 1;
+  position: relative;
+}
+.table-wrap .tag-list > li span {
   color: #3159a0;
+  font-size: 13px;
   font-weight: 500;
-  padding: 5px;
+}
+.table-wrap .tag-list > li:first-child {
+  margin: 0;
+}
+.table-wrap .tag-list > li:nth-child(2) {
+  background: #b2caf2;
+}
+.table-wrap .tag-list .tagdropdown-listing {
+  width: 170px;
+  border: 1px solid #d3e0f7;
+  filter: drop-shadow(0px 4px 4px rgba(213, 229, 239, 0.45));
+  background: #fff;
+  border-radius: 10px;
+  position: absolute;
+  z-index: 9;
+  list-style-type: none;
+  margin: 0;
+  padding: 15px 20px;
+  display: none;
+  left: 50px;
+}
+.table-wrap .tag-list .tagdropdown-listing li {
+  position: relative;
+  margin: 0;
+  padding: 7px 0 7px 20px;
+  list-style: none;
+  text-align: left;
+}
+.table-wrap .tag-list .tagdropdown-listing li span {
+  color: #3159a0;
+  font-size: 11px;
+  font-weight: 500;
+  display: block;
+}
+.table-wrap .tag-list .tagdropdown-listing li:before {
+  position: absolute;
+  inset: 0 auto 0 0;
+  margin: auto;
+  width: 7px;
+  height: 7px;
+  background: rgba(188, 32, 54, 0.1);
+  border-radius: 50%;
+  content: "";
+}
+.table-wrap .tag-list .tag-dropdown-wrap {
+  cursor: pointer;
+}
+.table-wrap .tag-list .tag-dropdown-wrap:hover .tagdropdown-listing {
+  display: block;
+  cursor: auto;
 }
 .table-wrap .status {
   text-align: left;
-  display: block;
-  width: 110px;
-  margin: 0 auto;
+  background: rgba(106, 121, 149, 0.2);
+  padding: 6px 14px;
+  border-radius: 20px;
+}
+.table-wrap .status span {
+  font-size: 12px;
+  font-weight: 500;
 }
 .table-wrap .status.partially-paid {
   color: #f88639;
+  background: rgba(248, 134, 57, 0.2);
 }
 .table-wrap .status.due {
   color: #fd4444;
+  background: rgba(253, 68, 68, 0.2);
 }
 .table-wrap .status.not {
   color: #6a7995;
+  background: rgba(106, 121, 149, 0.2);
 }
 .table-wrap .status.paid {
   color: #15b01a;
+  background: rgba(21, 176, 26, 0.2);
 }
 .table-wrap .action-wrap {
   display: flex;
