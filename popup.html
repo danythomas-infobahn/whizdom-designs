@@ -21,6 +21,9 @@
    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#edittag">
       Edit Tag
    </button>
+   <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#paymentplan">
+      Payment Plan
+   </button>
 
 
    <!-- Modal Edit Students -->
@@ -122,7 +125,7 @@
                               <div class="field-wrap">
                                  <label for="" class="label">City</label>
                                  <div class="select-wrap">
-                                    <select name="" id="">
+                                    <select name="" id="" class="form-select">
                                        <option value="">Middle East</option>
                                     </select>
                                  </div>
@@ -132,7 +135,7 @@
                               <div class="field-wrap">
                                  <label for="" class="label">State</label>
                                  <div class="select-wrap">
-                                    <select name="" id="">
+                                    <select name="" id="" class="form-select">
                                        <option value="">Israel</option>
                                     </select>
                                  </div>
@@ -142,7 +145,7 @@
                               <div class="field-wrap">
                                  <label for="" class="label">Zip code</label>
                                  <div class="select-wrap">
-                                    <select name="" id="">
+                                    <select name="" id="" class="form-select">
                                        <option value="">90686</option>
                                     </select>
                                  </div>
@@ -156,7 +159,7 @@
                         <div class="field-wrap">
                            <label for="" class="label">Israel</label>
                            <div class="select-wrap">
-                              <select name="" id="">
+                              <select name="" id="" class="form-select">
                                  <option value="">90686</option>
                               </select>
                            </div>
@@ -166,7 +169,7 @@
                         <div class="field-wrap">
                            <label for="" class="label">Link people</label>
                            <div class="select-wrap">
-                              <select name="" id="">
+                              <select name="" id="" class="form-select">
                                  <option value="">select</option>
                               </select>
                            </div>
@@ -184,7 +187,7 @@
                         <div class="field-wrap">
                            <label for="" class="label">Status</label>
                            <div class="select-wrap">
-                              <select name="" id="">
+                              <select name="" id="" class="form-select">
                                  <option value="">Paid</option>
                               </select>
                            </div>
@@ -248,6 +251,110 @@
                   <div class="btn-wrap">
                      <a href="#" class="btn"><span>Back</span></a>
                      <a href="#" class="btn submit"><span>Submit</span></a>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+
+   <!-- Payment Plan -->
+   <div class="modal fade popup-modal-wrap paymentplan" id="paymentplan" tabindex="-1"
+      aria-labelledby="paymentplan" aria-hidden="true">
+      <div class="modal-dialog">
+         <div class="modal-content">
+            <div class="popup-wrap"><img src="img/close.svg" alt="" class="close">
+               <div class="title">Payment Plan</div>
+               <div class="form-wrap">
+
+                  <div class="row">
+                     <div class="col-md-12">
+                        <div class="field-wrap">
+                           <label for="" class="label">Plan Name</label>
+                           <div class="input-wrap error">
+                              <input type="text" placeholder="Tuition 2025 ">
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+
+                  <div class="row">
+                     <div class="col-md-12">
+                        <div class="field-wrap">
+                           <label for="" class="label">Mode</label>
+                           <div class="row">
+                              <div class="col-md-6">
+                                 <div class="form-check">
+                                    <label class="form-check-label" for="radioDefault1">
+                                       <input class="form-check-input" type="radio" name="radioDefault"
+                                          id="radioDefault1">
+                                       <div class="checkmark"></div>
+                                       Online Plan
+                                    </label>
+                                 </div>
+                              </div>
+                              <div class="col-md-6">
+                                 <div class="form-check">
+                                    <label class="form-check-label" for="radioDefault2">
+                                       <input class="form-check-input" type="radio" name="radioDefault"
+                                          id="radioDefault2" checked>
+                                       <div class="checkmark"></div>
+                                       offline Plan
+                                    </label>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+
+                  <div class="row">
+                     <div class="col-md-6">
+                        <div class="field-wrap">
+                           <label for="" class="label">Interval Type</label>
+                           <div class="input-wrap error">
+                              <input type="text" placeholder="Tuition 2025 ">
+                           </div>
+                        </div>
+                     </div>
+                     <div class="col-md-3">
+                        <div class="field-wrap">
+                           <label for="" class="label">Frequency</label>
+                           <div class="select-wrap error">
+                              <select name="" id="" class="form-select">
+                                 <option value="">1</option>
+                              </select>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+
+
+                  <div class="row">
+                     <div class="col-md-6">
+                        <div class="field-wrap">
+                           <label for="" class="label">Start Date</label>
+                           <div class="input-wrap">
+                              <input type="date" placeholder="Select Date ">
+                           </div>
+                        </div>
+                     </div>
+                     <div class="col-md-6 fields-center-wrap">
+                        <div class="field-wrap">
+                           <div class="form-check formcheckbox">
+                              <label class="form-check-label" for="checkDefault">
+                                 <input class="form-check-input" type="checkbox" value="" id="checkDefault">
+                                 <span class="checkmark"></span>
+                                 Default checkbox
+                              </label>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+
+                  <div class="btn-wrap">
+                     <a href="#" class="btn"><span>Back</span></a>
+                     <a href="#" class="btn submit"><span>Next</span></a>
                   </div>
                </div>
             </div>

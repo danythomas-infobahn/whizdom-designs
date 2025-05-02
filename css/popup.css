@@ -20,6 +20,9 @@
 .popup-modal-wrap.edittag .modal-dialog {
   max-width: 630px;
 }
+.popup-modal-wrap.paymentplan .modal-dialog {
+  max-width: 630px;
+}
 
 .popup-wrap {
   padding: 60px 70px;
@@ -37,6 +40,13 @@
   font-weight: 500;
   padding: 0 0 50px 0;
   margin: 0;
+}
+.popup-wrap .fields-center-wrap {
+  display: flex;
+  align-items: center;
+}
+.popup-wrap .fields-center-wrap .field-wrap {
+  padding: 0;
 }
 .popup-wrap .field-wrap {
   padding: 0 0 40px 0;
@@ -68,13 +78,14 @@
 }
 .popup-wrap .field-wrap .select-wrap select {
   font-size: 14px;
-  background: #fff;
+  background-color: #fff;
   border: 1px solid #e8e6fe;
   outline: 0;
+  box-shadow: none;
   height: 52px;
   border-radius: 30px;
   width: 100%;
-  padding: 10px 20px;
+  padding: 10px 25px 10px 20px;
   color: #0c234c;
 }
 .popup-wrap .field-wrap .textarea-wrap textarea {
@@ -135,6 +146,21 @@
   inset: 0;
   margin: auto;
   border-radius: 50%;
+}
+.popup-wrap .field-wrap .form-check.formcheckbox .form-check-label {
+  padding: 0;
+  margin: 0;
+  border: 0;
+  color: #938FAD;
+}
+.popup-wrap .field-wrap .form-check.formcheckbox .form-check-label .checkmark {
+  border-radius: 2px;
+}
+.popup-wrap .field-wrap .form-check.formcheckbox .form-check-label .form-check-input:checked ~ .checkmark:after {
+  background: url(../img/tick.svg) no-repeat;
+  width: 9px;
+  height: 6px;
+  border-radius: 0;
 }
 .popup-wrap .browse-wrap {
   border-radius: 12px;
