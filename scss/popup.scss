@@ -12,11 +12,17 @@
     &.edittag {
         .popup-modal-dialog {
             max-width: 630px;
+            @media ($sm-1679) {max-width: 530px;}
+            @media ($sm-991) {max-width: 500px;}
+            @media ($sm-579) {max-width: 90%; margin-left: auto; margin-right: auto;}
         }
     }
     &.paymentplan {
         .popup-modal-dialog {
             max-width: 630px;
+            @media ($sm-1679) {max-width: 530px;}
+            @media ($sm-991) {max-width: 500px;}
+            @media ($sm-579) {max-width: 90%; margin-left: auto; margin-right: auto;}
         }
     }
 }
@@ -25,11 +31,15 @@
     padding: 60px 70px;
     background: #fff;
     border-radius: 20px;
+    @media ($sm-1679) { padding: 40px;}
+    @media ($sm-991) { padding: 30px 25px;}
     .close {
         position: absolute;
         right: 15px;
         top: 15px;
         cursor: pointer;
+        width: 30px;
+        @media ($sm-1679) {width: 28px;}
     }
     .title {
         font-size: 24px;
@@ -38,12 +48,17 @@
         padding: 0 0 50px 0;
         margin: 0;
         font-weight: 700;
+        @media ($sm-1679) {font-size: 20px; padding-bottom: 30px;}
+        @media ($sm-991) {font-size: 18px;}
     }
     .fields-center-wrap{display: flex; align-items: center;
         .field-wrap{padding: 0;}
     }
     .field-wrap {
         padding: 0 0 40px 0;
+        @media ($sm-1679) { padding-bottom: 30px;}
+        @media ($sm-767) { padding-bottom: 20px;}
+        .form-check{min-height: inherit;}
         .label {
             font-size: 14px;
             color: #4f4d5f;
@@ -62,6 +77,8 @@
                 width: 100%;
                 padding: 10px 20px;
                 color: #0c234c;
+                @media ($sm-1679) { font-size: 12px; height: 48px; padding: 8px 15px;}
+                @media ($sm-479) { height: 42px;}
                 &::placeholder {
                     opacity: 1;
                     color: #0c234c;
@@ -111,7 +128,7 @@
                 background: #fff;
                 border: 1px solid #e8e6fe;
                 outline: 0;
-                height: 52px;
+                height: auto;
                 border-radius: 30px;
                 width: 100%;
                 padding: 10px 20px;
@@ -121,6 +138,8 @@
                 align-items: center;
                 justify-content: start;
                 gap: 15px;
+                @media ($sm-1679) { font-size: 12px; height: 48px; padding: 8px 15px; gap: 10px;}
+                @media ($sm-479) { height: 42px;}
                 .checkmark {
                     width: 15px;
                     height: 15px;
@@ -151,7 +170,7 @@
                 }
             }
             &.formcheckbox{
-                .form-check-label{padding: 0; margin: 0; border: 0; color: #938FAD;
+                .form-check-label{padding: 0; margin: 0; border: 0; color: #938FAD; height: auto;
                     .checkmark {border-radius: 2px;}
                     .form-check-input{
                         &:checked {
@@ -206,6 +225,7 @@
         display: flex;
         justify-content: end;
         gap: 20px;
+        padding: 20px 0 0 0;
         .btn {
             cursor: pointer;
             border: 0;
@@ -220,6 +240,7 @@
             display: flex;
             align-items: center;
             justify-content: center;
+            @media ($sm-1679) {font-size: 12px; width: 120px; height: 38px; gap: 10px;}
             &.submit {
                 background: #bc2036;
                 color: #ffffff;

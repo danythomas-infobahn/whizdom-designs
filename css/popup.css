@@ -20,8 +20,42 @@
 .popup-modal-wrap.edittag .popup-modal-dialog {
   max-width: 630px;
 }
+@media (max-width: 1679px) {
+  .popup-modal-wrap.edittag .popup-modal-dialog {
+    max-width: 530px;
+  }
+}
+@media (max-width: 991px) {
+  .popup-modal-wrap.edittag .popup-modal-dialog {
+    max-width: 500px;
+  }
+}
+@media (max-width: 579px) {
+  .popup-modal-wrap.edittag .popup-modal-dialog {
+    max-width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
 .popup-modal-wrap.paymentplan .popup-modal-dialog {
   max-width: 630px;
+}
+@media (max-width: 1679px) {
+  .popup-modal-wrap.paymentplan .popup-modal-dialog {
+    max-width: 530px;
+  }
+}
+@media (max-width: 991px) {
+  .popup-modal-wrap.paymentplan .popup-modal-dialog {
+    max-width: 500px;
+  }
+}
+@media (max-width: 579px) {
+  .popup-modal-wrap.paymentplan .popup-modal-dialog {
+    max-width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+  }
 }
 
 .popup-wrap {
@@ -29,11 +63,27 @@
   background: #fff;
   border-radius: 20px;
 }
+@media (max-width: 1679px) {
+  .popup-wrap {
+    padding: 40px;
+  }
+}
+@media (max-width: 991px) {
+  .popup-wrap {
+    padding: 30px 25px;
+  }
+}
 .popup-wrap .close {
   position: absolute;
   right: 15px;
   top: 15px;
   cursor: pointer;
+  width: 30px;
+}
+@media (max-width: 1679px) {
+  .popup-wrap .close {
+    width: 28px;
+  }
 }
 .popup-wrap .title {
   font-size: 24px;
@@ -42,6 +92,17 @@
   padding: 0 0 50px 0;
   margin: 0;
   font-weight: 700;
+}
+@media (max-width: 1679px) {
+  .popup-wrap .title {
+    font-size: 20px;
+    padding-bottom: 30px;
+  }
+}
+@media (max-width: 991px) {
+  .popup-wrap .title {
+    font-size: 18px;
+  }
 }
 .popup-wrap .fields-center-wrap {
   display: flex;
@@ -52,6 +113,19 @@
 }
 .popup-wrap .field-wrap {
   padding: 0 0 40px 0;
+}
+@media (max-width: 1679px) {
+  .popup-wrap .field-wrap {
+    padding-bottom: 30px;
+  }
+}
+@media (max-width: 767px) {
+  .popup-wrap .field-wrap {
+    padding-bottom: 20px;
+  }
+}
+.popup-wrap .field-wrap .form-check {
+  min-height: inherit;
 }
 .popup-wrap .field-wrap .label {
   font-size: 14px;
@@ -70,6 +144,18 @@
   width: 100%;
   padding: 10px 20px;
   color: #0c234c;
+}
+@media (max-width: 1679px) {
+  .popup-wrap .field-wrap .input-wrap input {
+    font-size: 12px;
+    height: 48px;
+    padding: 8px 15px;
+  }
+}
+@media (max-width: 479px) {
+  .popup-wrap .field-wrap .input-wrap input {
+    height: 42px;
+  }
 }
 .popup-wrap .field-wrap .input-wrap input::placeholder {
   opacity: 1;
@@ -113,7 +199,7 @@
   background: #fff;
   border: 1px solid #e8e6fe;
   outline: 0;
-  height: 52px;
+  height: auto;
   border-radius: 30px;
   width: 100%;
   padding: 10px 20px;
@@ -123,6 +209,19 @@
   align-items: center;
   justify-content: start;
   gap: 15px;
+}
+@media (max-width: 1679px) {
+  .popup-wrap .field-wrap .form-check .form-check-label {
+    font-size: 12px;
+    height: 48px;
+    padding: 8px 15px;
+    gap: 10px;
+  }
+}
+@media (max-width: 479px) {
+  .popup-wrap .field-wrap .form-check .form-check-label {
+    height: 42px;
+  }
 }
 .popup-wrap .field-wrap .form-check .form-check-label .checkmark {
   width: 15px;
@@ -154,6 +253,7 @@
   margin: 0;
   border: 0;
   color: #938FAD;
+  height: auto;
 }
 .popup-wrap .field-wrap .form-check.formcheckbox .form-check-label .checkmark {
   border-radius: 2px;
@@ -204,6 +304,7 @@
   display: flex;
   justify-content: end;
   gap: 20px;
+  padding: 20px 0 0 0;
 }
 .popup-wrap .btn-wrap .btn {
   cursor: pointer;
@@ -219,6 +320,14 @@
   display: flex;
   align-items: center;
   justify-content: center;
+}
+@media (max-width: 1679px) {
+  .popup-wrap .btn-wrap .btn {
+    font-size: 12px;
+    width: 120px;
+    height: 38px;
+    gap: 10px;
+  }
 }
 .popup-wrap .btn-wrap .btn.submit {
   background: #bc2036;
