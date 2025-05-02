@@ -290,12 +290,6 @@
 .table-wrap .list-first-col td:last-child {
   border-radius: 0 11px 0 0;
 }
-.table-wrap .list-last-col td:first-child {
-  border-radius: 0 0 0 11px;
-}
-.table-wrap .list-last-col td:last-child {
-  border-radius: 0 0 11px 0;
-}
 .table-wrap td {
   text-align: center;
   background: #ffffff;
