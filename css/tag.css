@@ -9,6 +9,9 @@
 /*** SP developers resolution ***/
 /*** laptop with HiDPI (High Dots Per Inch) resolution ***/
 /*** WSXGA (Wide Super Extended Graphics Array) resolution ***/
+.table-wrap.tag-table-wrap > table {
+  min-width: 100%;
+}
 .table-wrap.tag-table-wrap .table-th-wrap th {
   border-radius: 11px;
 }

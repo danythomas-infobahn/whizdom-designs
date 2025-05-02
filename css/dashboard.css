@@ -220,6 +220,7 @@
 }
 .table-wrap > table {
   background: #d5e5ef;
+  min-width: 1640px;
 }
 .table-wrap .table-th-wrap th {
   background: #ffffff;
