@@ -332,8 +332,11 @@
         $('.side-menu-toggle').click(function(){
             $(this).toggleClass('close');
             $('.dashboard-wrap').toggleClass('nav-collapse');
-        })
-
+        });
+        $('.sidebar-wrap .menu-wrap .listing li.dropdown').click(function(){
+            $('.dashboard-wrap').removeClass('nav-collapse');
+            
+        });
     </script>
 </body>
 
