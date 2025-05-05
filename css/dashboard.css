@@ -43,12 +43,21 @@
     background: #fcfdff url(../img/search.svg) no-repeat 15px center;
     padding: 10px 15px 10px 50px;
     font-size: 13px;
-    color: #b8cef5;
+    color: #0d295b;
     font-weight: 500;
     font-family: "Raleway", sans-serif; }
     .dash-head-wrap .search-wrap .input-wrap .txt::placeholder {
       opacity: 1;
       color: #b8cef5; }
+    @media (max-width: 1679px) {
+      .dash-head-wrap .search-wrap .input-wrap .txt {
+        width: 380px; } }
+    @media (max-width: 1441px) {
+      .dash-head-wrap .search-wrap .input-wrap .txt {
+        width: 350px; } }
+    @media (max-width: 1199px) {
+      .dash-head-wrap .search-wrap .input-wrap .txt {
+        width: 300px; } }
   .dash-head-wrap .right-wrap {
     display: flex;
     align-items: center; }

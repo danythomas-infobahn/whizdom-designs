@@ -38,12 +38,21 @@
                 background: #fcfdff url(../img/search.svg) no-repeat 15px center;
                 padding: 10px 15px 10px 50px;
                 font-size: 13px;
-                color: #b8cef5;
+                color: #0d295b;
                 font-weight: 500;
                 font-family: $ralewayFont;
                 &::placeholder {
                     opacity: 1;
                     color: #b8cef5;
+                }
+                @media ($sm-1679) {
+                    width: 380px;
+                }
+                @media ($sm-1441) {
+                    width: 350px;
+                }
+                @media ($sm-1199) {
+                    width: 300px;
                 }
             }
         }
