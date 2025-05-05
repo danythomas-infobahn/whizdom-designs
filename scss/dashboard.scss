@@ -153,17 +153,17 @@
     .title-wrap {
         display: flex;
         align-items: center;
-        .icon-wrap {   
+        .icon-wrap {
             width: 44px;
             margin: 0 15px 0 0;
-            background: #D6E5FF;
+            background: #d6e5ff;
             display: flex;
             align-items: center;
             justify-content: center;
             height: 44px;
             border-radius: 50px;
         }
-        
+
         .des-wrap {
             .title {
                 font-size: 16px;
@@ -216,6 +216,17 @@
     padding: 0 5px 0 0;
 }
 
+.content-listing-wrap {
+    width: 100%;
+    margin: 15px 0 15px 0;
+    height: calc(100vh - 315px);
+    overflow: auto;
+    scrollbar-color: #7697c1 #d5e5ef;
+    scrollbar-width: thin;
+    border-radius: 11px;
+    background: #fff;
+}
+
 .table-wrap {
     width: 100%;
     margin: 15px 0 15px 0;
@@ -225,7 +236,10 @@
     scrollbar-width: thin;
     border-radius: 11px;
     background: #fff;
-    >table{background: #d5e5ef; min-width: 1640px;}
+    > table {
+        background: #d5e5ef;
+        min-width: 1640px;
+    }
     .table-th-wrap {
         th {
             background: #ffffff;

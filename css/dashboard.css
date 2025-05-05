@@ -155,7 +155,7 @@
 .header-white-wrap .title-wrap .icon-wrap {
   width: 44px;
   margin: 0 15px 0 0;
-  background: #D6E5FF;
+  background: #d6e5ff;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -206,6 +206,17 @@
 
 .table-scroll-wrap {
   padding: 0 5px 0 0;
+}
+
+.content-listing-wrap {
+  width: 100%;
+  margin: 15px 0 15px 0;
+  height: calc(100vh - 315px);
+  overflow: auto;
+  scrollbar-color: #7697c1 #d5e5ef;
+  scrollbar-width: thin;
+  border-radius: 11px;
+  background: #fff;
 }
 
 .table-wrap {
