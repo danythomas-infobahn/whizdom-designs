@@ -15,113 +15,157 @@
   height: 100vh;
   border-radius: 0 30px 30px 0;
   padding: 20px 20px 40px 20px;
-  position: relative;
-}
-.sidebar-wrap .logo-wrap {
-  margin: 0 0 40px 0;
-  padding: 0;
-}
-.sidebar-wrap .menu-wrap {
-  height: calc(100vh - 190px);
-  overflow: auto;
-  scrollbar-color: #7697c1 #0b224b;
-  scrollbar-width: thin;
-}
-.sidebar-wrap .menu-wrap .listing {
-  margin: 0;
-  padding: 0;
-  display: flex;
-  gap: 10px;
-  flex-direction: column;
-}
-.sidebar-wrap .menu-wrap .listing li {
-  list-style: none;
-}
-.sidebar-wrap .menu-wrap .listing li .menu-list {
-  display: flex;
-  align-items: center;
-  justify-content: start;
-  height: 44px;
-  width: 100%;
-  border-radius: 30px;
-  padding: 5px 15px;
-}
-.sidebar-wrap .menu-wrap .listing li .menu-list .icon {
-  width: 17px;
-  margin-right: 10px;
-}
-.sidebar-wrap .menu-wrap .listing li .menu-list span {
-  font-size: 14px;
-  color: #ffffff;
-  font-weight: 500;
-  font-family: "Raleway", sans-serif;
-}
-.sidebar-wrap .menu-wrap .listing li.active .menu-list {
-  background: linear-gradient(90deg, rgb(187, 31, 54) 0%, rgba(187, 31, 54, 0) 100%);
-}
-.sidebar-wrap .menu-wrap .listing li:hover .menu-list {
-  background: linear-gradient(90deg, rgb(187, 31, 54) 0%, rgba(187, 31, 54, 0) 100%);
-}
-.sidebar-wrap .menu-wrap .listing li.dropdown {
-  position: relative;
-  cursor: pointer;
-}
-.sidebar-wrap .menu-wrap .listing li.dropdown:before {
-  position: absolute;
-  right: 0;
-  top: 18px;
-  background: url(../img/arrow.svg) no-repeat;
-  width: 16px;
-  height: 10px;
-  content: "";
-  pointer-events: none;
-}
-.sidebar-wrap .menu-wrap .listing li.dropdown.active-dropdown:before {
-  transform: rotate(180deg);
-}
-.sidebar-wrap .menu-wrap .listing li.dropdown.active-dropdown .sublist {
-  opacity: 1 !important;
-  height: auto !important;
-}
-.sidebar-wrap .menu-wrap .listing li .sublist {
-  opacity: 0;
-  height: 0;
-  margin: 0;
-  padding: 0 0 0 40px;
-}
-.sidebar-wrap .menu-wrap .listing li .sublist li {
-  list-style: none;
-  position: relative;
-  font-size: 12px;
-  font-weight: 400;
-  padding: 10px 0 10px 15px;
-}
-.sidebar-wrap .menu-wrap .listing li .sublist li:before {
-  position: absolute;
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: #113065;
-  opacity: 0.99;
-  content: "";
-  inset: 0 auto 0 0;
-  margin: auto;
-  pointer-events: none;
-}
-.sidebar-wrap .menu-wrap .listing li .sublist li a {
-  color: rgba(255, 255, 255, 0.5);
-}
-.sidebar-wrap .footer-sidebar {
-  position: absolute;
-  inset: auto 20px 20px 20px;
-}
-.sidebar-wrap .footer-sidebar .text {
-  font-size: 12px;
-  color: #ffffff;
-  margin: 0;
-  padding: 0;
-  line-height: 1.6;
-  opacity: 0.2;
-}
+  position: relative; }
+  .sidebar-wrap .logo-wrap {
+    margin: 0 0 40px 0;
+    padding: 0; }
+  .sidebar-wrap .menu-wrap {
+    height: calc(100vh - 190px);
+    overflow-x: hidden;
+    overflow-y: auto;
+    scrollbar-color: #7697c1 #0b224b;
+    scrollbar-width: thin; }
+    .sidebar-wrap .menu-wrap .listing {
+      margin: 0;
+      padding: 0;
+      display: flex;
+      gap: 10px;
+      flex-direction: column; }
+      .sidebar-wrap .menu-wrap .listing li {
+        list-style: none; }
+        .sidebar-wrap .menu-wrap .listing li .menu-list {
+          display: flex;
+          align-items: center;
+          justify-content: start;
+          height: 44px;
+          width: 100%;
+          border-radius: 30px;
+          padding: 5px 15px; }
+          .sidebar-wrap .menu-wrap .listing li .menu-list .icon {
+            width: 17px;
+            margin-right: 10px; }
+          .sidebar-wrap .menu-wrap .listing li .menu-list span {
+            font-size: 14px;
+            color: #ffffff;
+            font-weight: 500;
+            font-family: "Raleway", sans-serif; }
+        .sidebar-wrap .menu-wrap .listing li.active .menu-list {
+          background: linear-gradient(90deg, #bb1f36 0%, rgba(187, 31, 54, 0) 100%); }
+        .sidebar-wrap .menu-wrap .listing li:hover .menu-list {
+          background: linear-gradient(90deg, #bb1f36 0%, rgba(187, 31, 54, 0) 100%); }
+        .sidebar-wrap .menu-wrap .listing li.dropdown {
+          position: relative;
+          cursor: pointer; }
+          .sidebar-wrap .menu-wrap .listing li.dropdown:before {
+            position: absolute;
+            right: 0;
+            top: 18px;
+            background: url(../img/arrow.svg) no-repeat;
+            width: 16px;
+            height: 10px;
+            content: "";
+            pointer-events: none; }
+          .sidebar-wrap .menu-wrap .listing li.dropdown.active-dropdown:before {
+            transform: rotate(180deg); }
+          .sidebar-wrap .menu-wrap .listing li.dropdown.active-dropdown .sublist {
+            opacity: 1 !important;
+            height: auto !important; }
+        .sidebar-wrap .menu-wrap .listing li .sublist {
+          opacity: 0;
+          height: 0;
+          margin: 0;
+          padding: 0 0 0 40px; }
+          .sidebar-wrap .menu-wrap .listing li .sublist li {
+            list-style: none;
+            position: relative;
+            font-size: 12px;
+            font-weight: 400;
+            padding: 10px 0 10px 15px; }
+            .sidebar-wrap .menu-wrap .listing li .sublist li:before {
+              position: absolute;
+              width: 7px;
+              height: 7px;
+              border-radius: 50%;
+              background: #113065;
+              opacity: 0.99;
+              content: "";
+              inset: 0 auto 0 0;
+              margin: auto;
+              pointer-events: none; }
+            .sidebar-wrap .menu-wrap .listing li .sublist li a {
+              color: rgba(255, 255, 255, 0.5); }
+  .sidebar-wrap .footer-sidebar {
+    position: absolute;
+    inset: auto 20px 20px 20px; }
+    .sidebar-wrap .footer-sidebar .text {
+      font-size: 12px;
+      color: #ffffff;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      opacity: 0.2; }
+
+.sidebar-wrap {
+  transition: .3s; }
+
+.nav-collapse .sidebar-wrap {
+  width: 80px;
+  padding: 20px 10px 36px 10px; }
+  .nav-collapse .sidebar-wrap .logo-wrap {
+    width: 40px;
+    overflow: hidden; }
+  .nav-collapse .sidebar-wrap .menu-wrap .listing li .menu-list span {
+    display: none; }
+  .nav-collapse .sidebar-wrap .menu-wrap .listing li.dropdown:before {
+    background-size: 10px;
+    right: -4px; }
+  .nav-collapse .sidebar-wrap .footer-sidebar {
+    display: none; }
+
+.menu-btn-block {
+  margin: auto 0;
+  margin-right: 10px; }
+  .menu-btn-block .side-menu-toggle {
+    width: 32px;
+    height: 40px;
+    background-color: transparent;
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+    padding: 0;
+    justify-content: center;
+    border: none; }
+    .menu-btn-block .side-menu-toggle span {
+      display: inline-block;
+      background: #0b224b;
+      border-radius: 10px;
+      height: 4px;
+      margin: 3px 0;
+      transition: 0.4s cubic-bezier(0.68, -0.6, 0.32, 1.6); }
+      .menu-btn-block .side-menu-toggle span:nth-of-type(1) {
+        width: 50%; }
+      .menu-btn-block .side-menu-toggle span:nth-of-type(2) {
+        width: 100%; }
+      .menu-btn-block .side-menu-toggle span:nth-of-type(3) {
+        width: 75%; }
+    .menu-btn-block .side-menu-toggle:hover span:nth-of-type(1) {
+      transform-origin: bottom;
+      transform: rotatez(45deg) translate(3px, 0px); }
+    .menu-btn-block .side-menu-toggle:hover span:nth-of-type(2) {
+      transform-origin: top;
+      transform: rotatez(-45deg); }
+    .menu-btn-block .side-menu-toggle:hover span:nth-of-type(3) {
+      transform-origin: bottom;
+      width: 50%;
+      transform: translate(14px, -6px) rotatez(45deg); }
+
+.nav-collapse .menu-btn-block .side-menu-toggle:hover span {
+  transform: none; }
+  .nav-collapse .menu-btn-block .side-menu-toggle:hover span:nth-of-type(1) {
+    width: 100%; }
+  .nav-collapse .menu-btn-block .side-menu-toggle:hover span:nth-of-type(2) {
+    width: 75%; }
+  .nav-collapse .menu-btn-block .side-menu-toggle:hover span:nth-of-type(3) {
+    width: 50%; }
 
 /*# sourceMappingURL=side-nav.css.map */

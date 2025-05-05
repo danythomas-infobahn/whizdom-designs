@@ -15,7 +15,8 @@
   padding: 0; }
 
 .transaction-det-wrap {
-  height: calc(100vh - 220px); }
+  height: calc(100vh - 220px);
+  background-color: transparent; }
   .transaction-det-wrap .trans-det-wrapper {
     padding-bottom: 10px; }
     @media (max-width: 991px) {

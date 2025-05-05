@@ -131,9 +131,18 @@
         </div>
         <div class="dash-content-wrap">
             <div class="dash-head-wrap">
-                <div class="search-wrap">
-                    <div class="input-wrap">
-                        <input type="text" class="txt" placeholder="Search">
+                <div class="d-flex">
+                    <div class="menu-btn-block">
+                        <button class="side-menu-toggle">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </button>
+                    </div>
+                    <div class="search-wrap">
+                        <div class="input-wrap">
+                            <input type="text" class="txt" placeholder="Search">
+                        </div>
                     </div>
                 </div>
                 <div class="right-wrap">
@@ -318,6 +327,15 @@
                     dropdown.classList.toggle('active-dropdown', !isOpen);
                 });
             });
+        });
+
+        $('.side-menu-toggle').click(function(){
+            $(this).toggleClass('close');
+            $('.dashboard-wrap').toggleClass('nav-collapse');
+        });
+        $('.sidebar-wrap .menu-wrap .listing li.dropdown').click(function(){
+            $('.dashboard-wrap').removeClass('nav-collapse');
+            
         });
     </script>
 </body>

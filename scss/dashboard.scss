@@ -10,6 +10,15 @@
     flex: 1;
     padding: 20px 45px 40px 45px;
     width: calc(100% - 290px);
+    @media ($sm-1679) {
+        padding: 20px 25px 30px;
+    }
+    @media ($sm-1441) {
+        padding: 20px 20px 25px;
+    }
+    @media ($sm-1199) {
+        padding: 20px 15px 25px;
+    }
 }
 
 .dash-head-wrap {
@@ -29,12 +38,21 @@
                 background: #fcfdff url(../img/search.svg) no-repeat 15px center;
                 padding: 10px 15px 10px 50px;
                 font-size: 13px;
-                color: #b8cef5;
+                color: #0d295b;
                 font-weight: 500;
                 font-family: $ralewayFont;
                 &::placeholder {
                     opacity: 1;
                     color: #b8cef5;
+                }
+                @media ($sm-1679) {
+                    width: 380px;
+                }
+                @media ($sm-1441) {
+                    width: 350px;
+                }
+                @media ($sm-1199) {
+                    width: 300px;
                 }
             }
         }
@@ -150,6 +168,14 @@
     border-radius: 50px;
     height: 76px;
     padding: 15px 25px;
+    @media ($sm-1679) {
+        height: 70px;
+        padding: 10px 20px;
+    }
+    @media ($sm-1441) {
+        height: 66px;
+        padding: 8px 15px;
+    }
     .title-wrap {
         display: flex;
         align-items: center;
@@ -162,6 +188,10 @@
             justify-content: center;
             height: 44px;
             border-radius: 50px;
+            @media ($sm-1441) {
+                width: 38px;
+                height: 38px;
+            }
         }
 
         .des-wrap {
