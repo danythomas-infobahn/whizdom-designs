@@ -4,6 +4,9 @@
         td{
             text-align: left;
             padding: 15px 30px;
+            @media ($sm-1679) {
+                padding: 15px 10px;
+            }
         }
     }
     .table-th-wrap{
@@ -11,19 +14,28 @@
             .th-title-wrap {
                 justify-content: left;
                 padding: 15px 30px;
+                @media ($sm-1679) {
+                    padding: 15px 10px;
+                }
             }
         }
         .th-action-charge{
             width: 150px;
         }
-        .th-colm-1 , .th-colm-2{
+        .th-colm-1 {
+            min-width: 180px;
+            @media ($sm-1199) {min-width: 150px;}
+        }
+        .th-colm-2{
             min-width: 180px;
         }
         .th-colm-3{
             min-width: 180px;
+            @media ($sm-1199) {min-width: 130px;}
         }
         .th-colm-4{
             min-width: 180px;
+            @media ($sm-1199) {min-width: 150px;}
         }
         .th-colm-6{
             min-width: 226px;

@@ -34,11 +34,17 @@
   width: 15%;
 }
 .table-wrap.people-management-table td .loggedin-wrap {
-  background: url(../img/logedin.svg) no-repeat top left;
+  background: url(../img/logedin.svg) no-repeat center left;
   min-height: 32px;
   padding: 0 0 0 45px;
   display: flex;
   align-items: center;
+}
+@media (max-width: 1679px) {
+  .table-wrap.people-management-table td .loggedin-wrap {
+    background-size: 25px;
+    padding: 0 0 0 35px;
+  }
 }
 .table-wrap.people-management-table td .action-wrap {
   justify-content: start;
