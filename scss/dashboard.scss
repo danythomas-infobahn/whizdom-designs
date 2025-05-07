@@ -530,6 +530,7 @@
         }
         &.align-left {
             text-align: left;
+            .action-wrap{justify-content: start;}
         }
     }
     tr {

@@ -547,6 +547,9 @@
 .table-wrap td.align-left {
   text-align: left;
 }
+.table-wrap td.align-left .action-wrap {
+  justify-content: start;
+}
 .table-wrap tr:nth-child(even) td {
   background: #f7faff;
 }
