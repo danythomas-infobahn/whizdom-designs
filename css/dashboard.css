@@ -56,20 +56,8 @@
   padding: 0 0 20px 0;
   margin: 0 0 20px 0;
 }
-@media (max-width: 991px) {
-  .dash-head-wrap {
-    flex-direction: column;
-  }
-}
-@media (max-width: 991px) {
-  .dash-head-wrap .search-wrap {
-    width: 100%;
-  }
-}
-@media (max-width: 991px) {
-  .dash-head-wrap .search-wrap .input-wrap {
-    width: 100%;
-  }
+.dash-head-wrap .d-flex {
+  align-items: center;
 }
 .dash-head-wrap .search-wrap .input-wrap .txt {
   width: 430px;
@@ -105,26 +93,34 @@
 }
 @media (max-width: 991px) {
   .dash-head-wrap .search-wrap .input-wrap .txt {
-    width: 100%;
     height: 34px;
+    width: 250px;
+  }
+}
+@media (max-width: 479px) {
+  .dash-head-wrap .search-wrap .input-wrap .txt {
+    background-size: 12px;
+    height: 30px;
+    background-position: 10px center;
+    padding: 6px 15px 6px 31px;
+    width: 160px;
   }
 }
 .dash-head-wrap .right-wrap {
   display: flex;
   align-items: center;
 }
-@media (max-width: 991px) {
-  .dash-head-wrap .right-wrap {
-    align-items: center;
-    justify-content: center;
-    padding: 15px 0 0 0;
-  }
-}
 .dash-head-wrap .right-wrap .alert-wrap {
   position: relative;
 }
 .dash-head-wrap .right-wrap .alert-wrap .link {
   display: block;
+}
+@media (max-width: 991px) {
+  .dash-head-wrap .right-wrap .alert-wrap .link img {
+    max-width: 18px;
+    margin: -1px 2px 0 0;
+  }
 }
 .dash-head-wrap .right-wrap .alert-wrap .num {
   width: 11px;
@@ -149,6 +145,11 @@
     padding-left: 20px;
   }
 }
+@media (max-width: 479px) {
+  .dash-head-wrap .right-wrap .user-header {
+    padding-left: 10px;
+  }
+}
 .dash-head-wrap .right-wrap .user-header button {
   display: flex;
   align-items: center;
@@ -168,6 +169,13 @@
     height: 35px;
   }
 }
+@media (max-width: 991px) {
+  .dash-head-wrap .right-wrap .user-header button .user {
+    margin-right: 5px;
+    width: 25px;
+    height: 25px;
+  }
+}
 .dash-head-wrap .right-wrap .user-header button h4 {
   font-size: 13px;
   letter-spacing: 0px;
@@ -177,6 +185,11 @@
   font-weight: 700;
   font-family: "Raleway", sans-serif;
   text-align: left;
+}
+@media (max-width: 991px) {
+  .dash-head-wrap .right-wrap .user-header button h4 {
+    display: none;
+  }
 }
 .dash-head-wrap .right-wrap .user-header button h4 span {
   display: block;

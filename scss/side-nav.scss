@@ -280,6 +280,7 @@
 .menu-btn-block {
     margin: auto 0;
     margin-right: 20px;
+    @media ($sm-479) { margin-right: 10px;}
     .side-menu-toggle {
         width: 32px;
         height: 40px;

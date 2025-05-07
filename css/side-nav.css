@@ -319,6 +319,11 @@
   margin: auto 0;
   margin-right: 20px;
 }
+@media (max-width: 479px) {
+  .menu-btn-block {
+    margin-right: 10px;
+  }
+}
 .menu-btn-block .side-menu-toggle {
   width: 32px;
   height: 40px;
