@@ -24,11 +24,11 @@
    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#editstudents1">
       Edit_Student Management_Paerent_Selected
    </button>
-   <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#editstudents2">
+   <!-- <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#editstudents2">
       Student_Profile
-   </button>
+   </button> -->
    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#editstudents3">
-      Edit_Student Management
+      Edit_Student Management Add Address
    </button>
    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#edittag">
       Edit Tag
@@ -42,7 +42,7 @@
    <!-- Modal Edit Students -->
 
 
-   
+
    <div class="modal fade popup-modal-wrap edit-student-wrap" id="editstudents" tabindex="-1"
       aria-labelledby="editstudents" aria-hidden="true">
       <div class="modal-dialog popup-modal-dialog">
@@ -205,7 +205,7 @@
                               </div>
                            </div>
                         </div>
-                        
+
                      </div>
                      <div class="btn-wrap">
                         <a href="#" class="btn"><span>Back</span></a>
@@ -290,10 +290,27 @@
                                  </div>
                               </div>
                            </div>
-                           <div class="col-12">
-                              <div class="border-wrap"></div>
+                        </div>
+                        <div class="row">
+                           <div class="col-md-4">
+                              <div class="field-wrap">
+                                 <label for="" class="label">Linked Parent <span class="mandatory">*</span></label>
+                                 <div class="in-parent-wrap">
+                                    <div class="img"><img src="img/alice.png" alt="" class="img"></div>
+                                    <div class="name">David Jhon</div>
+                                    <ul class="action-listing">
+                                       <li><a href="#"><img src="img/view.svg" alt=""></a></li>
+                                       <li><a href="#"><img src="img/delete.svg" alt=""></a></li>
+                                    </ul>
+                                    <div class="plus"><a href="#"><img src="img/plus.svg" alt=""></a></div>
+                                 </div>
+                              </div>
                            </div>
                         </div>
+                        <div class="col-12">
+                           <div class="border-wrap"></div>
+                        </div>
+
                         <div class="row">
                            <div class="col-md-4">
                               <div class="field-wrap">
@@ -381,7 +398,7 @@
                               </div>
                            </div>
                         </div>
-                        
+
                      </div>
                      <div class="btn-wrap">
                         <a href="#" class="btn"><span>Back</span></a>
@@ -394,7 +411,7 @@
       </div>
    </div>
    <!-- Modal Edit Students -->
-   <div class="modal fade popup-modal-wrap edit-student-wrap" id="editstudents2" tabindex="-1"
+   <!--<div class="modal fade popup-modal-wrap edit-student-wrap" id="editstudents2" tabindex="-1"
       aria-labelledby="editstudents2" aria-hidden="true">
       <div class="modal-dialog popup-modal-dialog">
          <div class="modal-content">
@@ -587,7 +604,7 @@
             </div>
          </div>
       </div>
-   </div>
+   </div>-->
    <!-- Modal Edit Students -->
    <div class="modal fade popup-modal-wrap edit-student-wrap" id="editstudents3" tabindex="-1"
       aria-labelledby="editstudents3" aria-hidden="true">
@@ -639,19 +656,23 @@
                         </div>
                      </div>
                      <div class="form-wrap add-address-form">
+
+
                         <div class="row add-adress-row">
                            <div class="col-md-4">
                               <div class="field-wrap">
-                                 <label for="" class="label">Address line</label>
-                                 <button class="primary-btn">
-                                    <svg width="11" height="11" viewBox="0 0 11 11" fill="none"
-                                       xmlns="http://www.w3.org/2000/svg">
-                                       <path
-                                          d="M7.97 3.845a.611.611 0 0 1 0 .866L5.117 7.563a.611.611 0 0 1-.866 0L3.03 6.341a.612.612 0 0 1 .865-.866l.79.789 2.42-2.42a.611.611 0 0 1 .864.001ZM11 5.5A5.5 5.5 0 1 1 5.5 0 5.506 5.506 0 0 1 11 5.5Zm-1.222 0a4.278 4.278 0 1 0-8.556 0 4.278 4.278 0 0 0 8.556 0Z"
-                                          fill="#4A6DAC" />
-                                    </svg>
-                                    <span>Primary</span>
-                                 </button>
+                                 <div class="label-wrap">
+                                    <label for="" class="label">Address</label>
+                                    <button class="primary-btn active">
+                                       <svg width="11" height="11" viewBox="0 0 11 11" fill="none"
+                                          xmlns="http://www.w3.org/2000/svg">
+                                          <path
+                                             d="M7.97 3.845a.611.611 0 0 1 0 .866L5.117 7.563a.611.611 0 0 1-.866 0L3.03 6.341a.612.612 0 0 1 .865-.866l.79.789 2.42-2.42a.611.611 0 0 1 .864.001ZM11 5.5A5.5 5.5 0 1 1 5.5 0 5.506 5.506 0 0 1 11 5.5Zm-1.222 0a4.278 4.278 0 1 0-8.556 0 4.278 4.278 0 0 0 8.556 0Z"
+                                             fill="#4A6DAC" />
+                                       </svg>
+                                       <span>Primary</span>
+                                    </button>
+                                 </div>
                                  <div class="input-wrap">
                                     <input type="text" placeholder="6495 Tremblay Track, West Albinshire">
                                  </div>
@@ -705,23 +726,25 @@
                                  </div>
                               </div>
                            </div>
-                           <div class="close-add">
-                              <img src="img/address-close.svg" alt="">
-                           </div>
+                           <img src="img/address-close.svg" alt="" class="close-add">
                         </div>
+
+
                         <div class="row add-adress-row">
                            <div class="col-md-4">
                               <div class="field-wrap">
-                                 <label for="" class="label">Address line</label>
-                                 <button class="primary-btn">
-                                    <svg width="11" height="11" viewBox="0 0 11 11" fill="none"
-                                       xmlns="http://www.w3.org/2000/svg">
-                                       <path
-                                          d="M7.97 3.845a.611.611 0 0 1 0 .866L5.117 7.563a.611.611 0 0 1-.866 0L3.03 6.341a.612.612 0 0 1 .865-.866l.79.789 2.42-2.42a.611.611 0 0 1 .864.001ZM11 5.5A5.5 5.5 0 1 1 5.5 0 5.506 5.506 0 0 1 11 5.5Zm-1.222 0a4.278 4.278 0 1 0-8.556 0 4.278 4.278 0 0 0 8.556 0Z"
-                                          fill="#4A6DAC" />
-                                    </svg>
-                                    <span>Primary</span>
-                                 </button>
+                                 <div class="label-wrap">
+                                    <label for="" class="label">Address</label>
+                                    <button class="primary-btn">
+                                       <svg width="11" height="11" viewBox="0 0 11 11" fill="none"
+                                          xmlns="http://www.w3.org/2000/svg">
+                                          <path
+                                             d="M7.97 3.845a.611.611 0 0 1 0 .866L5.117 7.563a.611.611 0 0 1-.866 0L3.03 6.341a.612.612 0 0 1 .865-.866l.79.789 2.42-2.42a.611.611 0 0 1 .864.001ZM11 5.5A5.5 5.5 0 1 1 5.5 0 5.506 5.506 0 0 1 11 5.5Zm-1.222 0a4.278 4.278 0 1 0-8.556 0 4.278 4.278 0 0 0 8.556 0Z"
+                                             fill="#4A6DAC" />
+                                       </svg>
+                                       <span>Primary</span>
+                                    </button>
+                                 </div>
                                  <div class="input-wrap">
                                     <input type="text" placeholder="6495 Tremblay Track, West Albinshire">
                                  </div>
@@ -775,23 +798,25 @@
                                  </div>
                               </div>
                            </div>
-                           <div class="close-add">
-                              <img src="img/address-close.svg" alt="">
-                           </div>
+                           <img src="img/address-close.svg" alt="" class="close-add">
                         </div>
+
+
                         <div class="row add-adress-row">
                            <div class="col-md-4">
                               <div class="field-wrap">
-                                 <label for="" class="label">Address line</label>
-                                 <button class="primary-btn active">
-                                    <svg width="11" height="11" viewBox="0 0 11 11" fill="none"
-                                       xmlns="http://www.w3.org/2000/svg">
-                                       <path
-                                          d="M7.97 3.845a.611.611 0 0 1 0 .866L5.117 7.563a.611.611 0 0 1-.866 0L3.03 6.341a.612.612 0 0 1 .865-.866l.79.789 2.42-2.42a.611.611 0 0 1 .864.001ZM11 5.5A5.5 5.5 0 1 1 5.5 0 5.506 5.506 0 0 1 11 5.5Zm-1.222 0a4.278 4.278 0 1 0-8.556 0 4.278 4.278 0 0 0 8.556 0Z"
-                                          fill="#4A6DAC" />
-                                    </svg>
-                                    <span>Primary</span>
-                                 </button>
+                                 <div class="label-wrap">
+                                    <label for="" class="label">Address</label>
+                                    <button class="primary-btn">
+                                       <svg width="11" height="11" viewBox="0 0 11 11" fill="none"
+                                          xmlns="http://www.w3.org/2000/svg">
+                                          <path
+                                             d="M7.97 3.845a.611.611 0 0 1 0 .866L5.117 7.563a.611.611 0 0 1-.866 0L3.03 6.341a.612.612 0 0 1 .865-.866l.79.789 2.42-2.42a.611.611 0 0 1 .864.001ZM11 5.5A5.5 5.5 0 1 1 5.5 0 5.506 5.506 0 0 1 11 5.5Zm-1.222 0a4.278 4.278 0 1 0-8.556 0 4.278 4.278 0 0 0 8.556 0Z"
+                                             fill="#4A6DAC" />
+                                       </svg>
+                                       <span>Primary</span>
+                                    </button>
+                                 </div>
                                  <div class="input-wrap">
                                     <input type="text" placeholder="6495 Tremblay Track, West Albinshire">
                                  </div>
@@ -845,12 +870,13 @@
                                  </div>
                               </div>
                            </div>
-                           <div class="close-add">
-                              <img src="img/address-close.svg" alt="">
-                           </div>
+                           <img src="img/address-close.svg" alt="" class="close-add">
                         </div>
-                        
-                     </div><div class="btn-wrap">
+
+
+
+                     </div>
+                     <div class="btn-wrap">
                         <a href="#" class="btn"><span>Back</span></a>
                         <a href="#" class="btn submit"><span>Submit</span></a>
                      </div>
