@@ -60,6 +60,9 @@
 .popup-modal-wrap.edit-student-wrap .popup-modal-dialog {
   max-width: 1470px;
 }
+.popup-modal-wrap.edit-user-modal .custom-dialog {
+  max-width: 970px;
+}
 
 .popup-wrap {
   padding: 60px 70px;
@@ -417,6 +420,21 @@
   color: #ffffff;
   border: 0;
 }
+.popup-wrap .user-wrap {
+  width: 177px;
+  height: 177px;
+  position: relative;
+}
+.popup-wrap .user-wrap .img {
+  width: 100%;
+  height: 100%;
+  border-radius: 28px;
+}
+.popup-wrap .user-wrap .edit {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
 
 .add-custom-tag-modal {
   background-color: #ddd;
@@ -646,6 +664,11 @@
   padding: 10px 10px;
   display: flex;
   align-items: center;
+  position: relative;
+}
+.student-popup-wrap .right-box-wrap .content-wrap .in-parent-wrap .plus {
+  position: absolute;
+  right: -50px;
 }
 .student-popup-wrap .right-box-wrap .content-wrap .in-parent-wrap .img {
   width: 35px;
@@ -681,8 +704,8 @@
   align-items: center;
   justify-content: space-between;
   border-bottom: 1px solid rgba(135, 160, 187, 0.27);
-  padding: 0 0 30px 0;
-  margin: 0 0 30px 0;
+  padding: 0 0 12px 0;
+  margin: 0 0 20px 0;
 }
 .student-popup-wrap .right-box-wrap .content-wrap .add-adress-wrap .subtitle {
   font-size: 15px;
@@ -714,7 +737,9 @@
 }
 .student-popup-wrap .right-box-wrap .content-wrap .add-adress-row {
   position: relative;
-  padding-right: 55px;
+  border-radius: 10px;
+  background: #eef2f9;
+  padding: 20px;
 }
 .student-popup-wrap .right-box-wrap .content-wrap .add-adress-row .close-add {
   position: absolute;
@@ -722,13 +747,21 @@
   padding: 0;
   margin: 0;
   width: auto;
-  top: 33px;
+  top: 10px;
+  right: 10px;
 }
 .student-popup-wrap .right-box-wrap .content-wrap .add-adress-row .close-add img {
   width: 53px;
 }
 .student-popup-wrap .right-box-wrap .content-wrap .add-adress-row .field-wrap {
-  padding-bottom: 60px;
+  padding-bottom: 0;
+}
+.student-popup-wrap .right-box-wrap .content-wrap .add-adress-row .field-wrap .label-wrap {
+  display: flex;
+  gap: 8px;
+}
+.student-popup-wrap .right-box-wrap .content-wrap .add-adress-row + .add-adress-row {
+  margin-top: 15px;
 }
 .student-popup-wrap .right-box-wrap .content-wrap .primary-btn {
   cursor: pointer;
@@ -740,11 +773,8 @@
   align-items: center;
   gap: 5px;
   border-radius: 20px;
-  margin: 0;
+  margin: -1px 0 0 0;
   padding: 2px 10px;
-  position: absolute;
-  right: 0;
-  top: 0;
 }
 .student-popup-wrap .right-box-wrap .content-wrap .primary-btn svg {
   width: 11px;
