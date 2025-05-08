@@ -138,6 +138,16 @@
           padding: 2px 3px; }
           .years-col .years-card .card-title-block .right-block .dropdown-btn::after {
             display: none; }
+        .years-col .years-card .card-title-block .right-block .cntrl-btn {
+          display: inline-flex;
+          align-items: center;
+          justify-content: center;
+          background-color: #ECF3FF;
+          border-radius: 50%;
+          width: 33px;
+          height: 33px;
+          padding: 0;
+          border: none; }
         .years-col .years-card .card-title-block .right-block .dropdown-menu {
           border-color: #C2DAE8;
           border-radius: 12px; }
@@ -173,6 +183,9 @@
       border-top: 1px solid #D5E5EF;
       padding-top: 12px;
       align-items: center; }
+      @media (max-width: 1441px) {
+        .years-col .years-card .bottom-block {
+          padding-top: 10px; } }
       .years-col .years-card .bottom-block .label-block {
         font-size: 14px;
         color: #0D295B;
@@ -222,116 +235,10 @@
               height: 32px;
               padding: 5px 14px;
               font-size: 12px; } }
-
-.edit-acd-year-modal label sup {
-  color: #D9475C; }
-.edit-acd-year-modal .grade-list-cover .list-title-block {
-  justify-content: space-between;
-  padding-bottom: 15px;
-  border-bottom: solid 1px #6C7D8F2B;
-  margin-bottom: 30px; }
-  .edit-acd-year-modal .grade-list-cover .list-title-block h4 {
-    font-size: 16px;
-    font-weight: 600;
-    color: #0D295B;
-    margin-bottom: 0; }
-  .edit-acd-year-modal .grade-list-cover .list-title-block .btn-block .add-grade-btn {
-    display: inline-flex;
-    align-items: center;
-    font-size: 12px;
-    font-weight: 500;
-    color: #1E4690;
-    padding: 9px 20px;
-    border-radius: 25px;
-    border: none;
-    background-color: rgba(30, 70, 144, 0.1); }
-    .edit-acd-year-modal .grade-list-cover .list-title-block .btn-block .add-grade-btn img {
-      margin-right: 7px; }
-.edit-acd-year-modal .grade-list-cover .grade-list-block-outer .grade-list-tab-cover {
-  background-color: #EFF4FB;
-  border-radius: 10px;
-  margin-bottom: 3px;
-  padding: 14px 20px; }
-  .edit-acd-year-modal .grade-list-cover .grade-list-block-outer .grade-list-tab-cover .inp-right-block .input-group {
-    flex-wrap: nowrap !important;
-    font-size: 14px; }
-    .edit-acd-year-modal .grade-list-cover .grade-list-block-outer .grade-list-tab-cover .inp-right-block .input-group .input-group-text {
-      font-size: 14px;
-      border-radius: 30px 0 0 30px;
-      padding: 0 20px;
-      background-color: #fff;
-      color: #0C234C; }
-    .edit-acd-year-modal .grade-list-cover .grade-list-block-outer .grade-list-tab-cover .inp-right-block .input-group::placeholder {
-      color: #4F4D5F91; }
-    .edit-acd-year-modal .grade-list-cover .grade-list-block-outer .grade-list-tab-cover .inp-right-block .input-group input {
-      font-size: 13px;
-      box-shadow: none;
-      color: #0c234c;
-      width: auto;
-      background-color: #fff; }
-  .edit-acd-year-modal .grade-list-cover .grade-list-block-outer .grade-list-tab-cover .form-select {
-    width: 100%;
-    background-image: url("../img/select-drp.svg");
-    background-position: calc(100% - 20px) center;
-    background-repeat: no-repeat; }
-  .edit-acd-year-modal .grade-list-cover .grade-list-block-outer .grade-list-tab-cover .top-wrapper .col-right {
-    padding-left: 0;
-    display: flex; }
-  .edit-acd-year-modal .grade-list-cover .grade-list-block-outer .grade-list-tab-cover .top-wrapper .inp-right-block {
-    align-items: center;
-    margin-left: auto; }
-  .edit-acd-year-modal .grade-list-cover .grade-list-block-outer .grade-list-tab-cover .top-wrapper .input-group-fee {
-    max-width: 170px;
-    margin-right: 10px; }
-    .edit-acd-year-modal .grade-list-cover .grade-list-block-outer .grade-list-tab-cover .top-wrapper .input-group-fee input {
-      height: 45px; }
-  .edit-acd-year-modal .grade-list-cover .grade-list-block-outer .grade-list-tab-cover .top-wrapper .add-grade-btn {
-    margin-right: 10px;
-    display: inline-flex;
-    align-items: center;
-    font-size: 12px;
-    font-weight: 500;
-    color: #1E4690;
-    padding: 9px 20px;
-    border-radius: 25px;
-    border: none;
-    background-color: rgba(30, 70, 144, 0.1);
-    height: 33px; }
-    .edit-acd-year-modal .grade-list-cover .grade-list-block-outer .grade-list-tab-cover .top-wrapper .add-grade-btn img {
-      margin-right: 7px; }
-  .edit-acd-year-modal .grade-list-cover .grade-list-block-outer .grade-list-tab-cover .top-wrapper .del-btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    padding: 0;
-    border-radius: 50%;
-    border: none;
-    background-color: #DBE3F0;
-    width: 33px;
-    height: 33px; }
-  .edit-acd-year-modal .grade-list-cover .grade-list-block-outer .grade-list-tab-cover .bottom-wrapper {
-    padding-top: 10px; }
-    .edit-acd-year-modal .grade-list-cover .grade-list-block-outer .grade-list-tab-cover .bottom-wrapper .col-right {
-      padding-left: 0; }
-      .edit-acd-year-modal .grade-list-cover .grade-list-block-outer .grade-list-tab-cover .bottom-wrapper .col-right .inp-right-block {
-        align-items: flex-end; }
-    .edit-acd-year-modal .grade-list-cover .grade-list-block-outer .grade-list-tab-cover .bottom-wrapper .input-group-fee {
-      max-width: 150px;
-      margin-right: 10px; }
-    .edit-acd-year-modal .grade-list-cover .grade-list-block-outer .grade-list-tab-cover .bottom-wrapper .remove-btn {
-      display: inline-flex;
-      align-items: center;
-      font-size: 13px;
-      font-weight: 500;
-      color: #4F4D5F;
-      padding: 9px 20px;
-      border-radius: 25px;
-      border: none;
-      background-color: transparent;
-      border: 1px solid #C2C0CCA6;
-      width: 130px;
-      height: 48px; }
-      .edit-acd-year-modal .grade-list-cover .grade-list-block-outer .grade-list-tab-cover .bottom-wrapper .remove-btn img {
-        margin-right: 7px; }
+          @media (max-width: 1441px) {
+            .years-col .years-card .bottom-block .usr-img-block .num-block {
+              height: 32px;
+              padding: 4px 8px;
+              font-size: 12px; } }
 
 /*# sourceMappingURL=academic.css.map */
