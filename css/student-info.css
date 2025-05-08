@@ -53,6 +53,12 @@
 .popup-page-wrap .student-popup-wrap .left-box-wrap {
   border-radius: 10px;
 }
+.popup-page-wrap .student-popup-wrap .left-box-wrap .content-wrap {
+  overflow-y: auto;
+  scrollbar-color: #7697c1 #0d295b;
+  scrollbar-width: thin;
+  height: calc(100vh - 345px);
+}
 .popup-page-wrap .student-popup-wrap .right-box-wrap .content-wrap .form-wrap {
   overflow-y: auto;
   scrollbar-color: #7697c1 #fff;
@@ -114,6 +120,82 @@
 .address-view-wrap .view-label-wrap .primary span {
   font-size: 12px;
   color: #15b01a;
+  font-weight: 500;
+  line-height: 1;
+}
+
+/* People Management_Profile_Basic starts*/
+.popup-wrap .field-wrap .primary-group {
+  position: relative;
+  display: block;
+  padding: 15px 90px 15px 15px;
+}
+.popup-wrap .field-wrap .primary-group .field-content-wrap {
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+.popup-wrap .field-wrap .primary-group .primary {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  position: absolute;
+  inset: 0 20px 0 auto;
+  margin: auto;
+}
+.popup-wrap .field-wrap .primary-group .primary svg path {
+  fill: #15b01a;
+}
+.popup-wrap .field-wrap .primary-group .primary span {
+  font-size: 12px;
+  color: #15b01a;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.row-section .address-view-wrap {
+  height: auto;
+  padding-bottom: 30px;
+}
+.row-section .address-view-wrap .row-align + .row-align {
+  padding-top: 10px;
+}
+.row-section .tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.row-section .tag-list span {
+  font-size: 13px;
+  color: #3159a0;
+  font-weight: 500;
+  background: #e1ecff;
+  padding: 5px 15px;
+  border-radius: 15px;
+}
+
+.salutations-content-wrap {
+  display: flex;
+  gap: 10px;
+}
+.salutations-content-wrap .box-wrap {
+  background: #d5dff1;
+  border-radius: 8px;
+  height: 67px;
+  width: 25%;
+  padding: 14px 18px;
+  position: relative;
+}
+.salutations-content-wrap .box-wrap .label-name {
+  font-size: 14px;
+  color: #1e4690;
+  opacity: 0.5;
+  line-height: 1;
+  margin: 0 0 8px 0;
+}
+.salutations-content-wrap .box-wrap .label-value {
+  font-size: 14px;
+  color: #1e4690;
   font-weight: 500;
   line-height: 1;
 }
