@@ -380,7 +380,7 @@
     }
     > table {
         background: #d5e5ef;
-        min-width: 1640px;
+        width: 100%;
         @media ($sm-1679) {
             min-width: 1380px;
         }

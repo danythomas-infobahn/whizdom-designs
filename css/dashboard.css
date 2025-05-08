@@ -419,7 +419,7 @@
 }
 .table-wrap > table {
   background: #d5e5ef;
-  min-width: 1640px;
+  width: 100%;
 }
 @media (max-width: 1679px) {
   .table-wrap > table {

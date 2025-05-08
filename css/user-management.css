@@ -10,28 +10,28 @@
 /*** laptop with HiDPI (High Dots Per Inch) resolution ***/
 /*** WSXGA (Wide Super Extended Graphics Array) resolution ***/
 .table-wrap.user-management-table .table-th-wrap th.user-th-col-1 {
-  width: 10%;
+  min-width: 165px;
 }
 .table-wrap.user-management-table .table-th-wrap th.user-th-col-2 {
-  width: 10%;
+  min-width: 175px;
 }
 .table-wrap.user-management-table .table-th-wrap th.user-th-col-3 {
-  width: 10%;
+  min-width: 106px;
 }
 .table-wrap.user-management-table .table-th-wrap th.user-th-col-4 {
-  width: 17%;
+  min-width: 215px;
 }
 .table-wrap.user-management-table .table-th-wrap th.user-th-col-5 {
-  width: 13%;
+  min-width: 155px;
 }
 .table-wrap.user-management-table .table-th-wrap th.user-th-col-6 {
-  width: 16%;
+  min-width: 250px;
 }
 .table-wrap.user-management-table .table-th-wrap th.user-th-col-7 {
-  width: 12%;
+  min-width: 205px;
 }
 .table-wrap.user-management-table .table-th-wrap th.user-th-col-8 {
-  width: 12%;
+  min-width: 120px;
 }
 .table-wrap.user-management-table td .loggedin-wrap {
   background: url(../img/logedin.svg) no-repeat top left;
