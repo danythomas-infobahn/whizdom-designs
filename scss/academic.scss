@@ -1,0 +1,394 @@
+@import "partials";
+.sec-tab-btn-cover{
+    background-color: rgba($color: #7493A6, $alpha: 0.15);
+    border-radius: 10px;
+    margin-bottom: 15px;
+    padding: 5px;
+    @media (max-width: 400px) {
+        justify-content: space-between;
+        display: flex;
+    }
+    .sec-tab-btn{
+        text-align: center;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 12px 20px;
+        font-size: 16px;
+        color: #000000CC;
+        border-radius: 14px;
+        transition: .3s;
+        height: 55px;
+        width: 215px;
+        background-color: transparent;
+        border: none;
+        @media ($sm-1679) {
+            height: 50px;
+            width: 170px;
+            font-size: 14px;
+        }
+        @media ($sm-1481) {
+            height: 46px;
+            width: 150px;
+            border-radius: 12px;
+        }
+        @media ($sm-1199) {
+            height: 42px;
+            width: 130px;
+        }
+        @media ($sm-767) {
+            height: auto;
+            width: 130px;
+            padding: 10px 20px;
+        }
+        @media (max-width: 400px) {
+            width: 49%;
+        }
+        &.active, &:hover{
+            background-color: #fff;
+        }
+    }
+}
+.grades-wrapper{
+    padding: 90px 70px 40px;
+    .grades-col{
+        margin-bottom: 30px;
+    }
+    .grades-card{
+        align-items: center;
+        border: 1px solid #C2DAE8;
+        border-radius: 20px;
+        height: 100%;
+        width: 100%;
+        padding: 25px;
+        .icon{
+            margin-right: 15px;
+            flex-shrink: 0;
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #D6E5FF;
+        }
+        .grd-label{
+            font-weight: 500;
+            color: #0D295B;
+            font-size: 14px;
+        }
+    }
+}
+
+.years-wrapper{
+    padding: 50px 45px 40px;
+    @media ($sm-1679) {
+        padding: 35px 30px 30px;
+    }
+    @media ($sm-1679) {
+        padding: 30px 25px;
+    }
+    @media ($sm-579) {
+        padding: 20px 15px;
+    }
+}
+.years-col{
+    margin-bottom: 25px;
+    .years-card{
+        border: 1px solid #C2DAE8;
+        border-radius: 20px;
+        height: 100%;
+        width: 100%;
+        padding: 15px 20px;
+        @media ($sm-1481) {
+            padding: 15px;
+        }
+        .card-title-block{
+            margin-bottom: 15px;
+            .left-block{
+                align-items: center;
+                .icon{
+                    margin-right: 15px;
+                    flex-shrink: 0;
+                    width: 35px;
+                    height: 35px;
+                    border-radius: 50%;
+                    display: inline-flex;
+                    align-items: center;
+                    justify-content: center;
+                    background-color: #D6E5FF;
+                }
+                .grd-label{
+                    font-weight: 500;
+                    color: #0D295B;
+                    font-size: 19px;
+                    @media ($sm-1679) {
+                        font-size: 16px;
+                    }
+                    @media ($sm-1481) {
+                        font-size: 15px;
+                    }
+                }               
+            }
+            .right-block{
+                margin-left: auto;
+                .dropdown-btn{
+                    outline: none;
+                    border: none;
+                    padding: 2px 3px;
+                    &::after{
+                        display: none;
+                    }
+                }
+                .dropdown-menu{
+                    border-color: #C2DAE8;
+                    border-radius: 12px;
+                }
+                .dropdown-item{
+                    color: #0D295B;
+                    font-size: 14px;
+                    @media ($sm-1679) {
+                        font-size: 13px;
+                    }
+                }
+            }
+        }
+        .date-cover{
+            margin-bottom: 18px;
+            @media ($sm-1679) {
+                margin-bottom: 15px;
+            }
+            .date-block{
+                width: 50%;
+                padding-right: 10px;
+                p{
+                    color: rgba($color: #0D295B, $alpha: 0.5);
+                    font-size: 13px;
+                    margin-bottom: 3px;
+                    @media ($sm-1679) {
+                        font-size: 12px;
+                    }
+                }
+                h4{
+                    margin-bottom: 0;
+                    font-size: 14px;
+                    color: #0D295B;
+                    @media ($sm-1679) {
+                        font-size: 13px;
+                    }
+                }
+            }
+        }
+        .bottom-block{
+            border-top: 1px solid #D5E5EF;
+            padding-top: 12px;
+            align-items: center;
+            .label-block{
+                font-size: 14px;
+                color: #0D295B;
+                font-weight: 600;
+                padding-right: 10px;
+                @media ($sm-1679) {
+                    font-size: 13px;
+                }
+                @media ($sm-1441) {
+                    font-size: 12px;
+                }
+            }
+            .usr-img-block{
+                margin-left: auto;
+                display: flex;
+                align-items: center;
+                .img-block{
+                    margin-left: -8px;
+                    img{
+                        width: 35px;
+                        height: 35px;
+                        border-radius: 50%;
+                        object-fit: cover;
+                        border: solid 3px #fff;
+                        @media ($sm-1679) {
+                            width: 32px;
+                            height: 32px;
+                        }
+                        @media ($sm-1441) {
+                            width: 30px;
+                            height: 30px;
+                        }
+                    }
+                }
+                .num-block{
+                    border: solid 3px #fff;
+                    font-size: 13px;
+                    color: #3159A0;
+                    font-weight: 500;
+                    background-color: #E1ECFF;
+                    border-radius: 30px;
+                    display: inline-flex;
+                    align-items: center;
+                    justify-content: center;
+                    height: 35px;
+                    padding: 5px 18px;
+                    margin-left: -8px;
+                    @media ($sm-1679) {
+                        height: 32px;
+                        padding: 5px 14px;
+                        font-size: 12px;
+                    }
+                }
+            }
+        }
+    }
+}
+
+.edit-acd-year-modal{
+    label{
+        sup{
+            color: #D9475C;
+        }
+    }
+    .grade-list-cover{
+        .list-title-block{
+            justify-content: space-between;
+            padding-bottom: 15px;
+            border-bottom: solid 1px #6C7D8F2B;
+            margin-bottom: 30px;
+            h4{
+                font-size: 16px;
+                font-weight: 600;
+                color: #0D295B;
+                margin-bottom: 0;
+            }
+            .btn-block{
+                .add-grade-btn{
+                    display: inline-flex;
+                    align-items: center;
+                    font-size: 12px;
+                    font-weight: 500;
+                    color: #1E4690;
+                    padding: 9px 20px;
+                    border-radius: 25px;
+                    border: none;
+                    background-color: rgba($color: #1E4690, $alpha: 0.1);
+                    img{
+                        margin-right: 7px;
+                    }
+                }
+            }
+        }
+        .grade-list-block-outer{
+            
+            .grade-list-tab-cover{
+                background-color: #EFF4FB;
+                border-radius: 10px;
+                margin-bottom: 3px;
+                padding: 14px 20px;
+                .inp-right-block{
+                    .input-group {
+                        flex-wrap: nowrap !important;
+                        font-size: 14px;
+                        .input-group-text {
+                            font-size: 14px;
+                            border-radius: 30px 0 0 30px;
+                            padding: 0 20px;
+                            background-color: #fff;
+                            color: #0C234C;
+                        }
+                        &::placeholder {
+                            color: #4F4D5F91;
+                        }
+                        input {
+                            font-size: 13px;
+                            box-shadow: none;
+                            color: #0c234c;
+                            width: auto;
+                            background-color: #fff;
+                        }
+                    }
+                }
+                .form-select{
+                    width: 100%;
+                    background-image: url('../img/select-drp.svg');
+                    background-position: calc(100% - 20px) center;
+                    background-repeat: no-repeat;
+                }
+                .top-wrapper{
+                    .col-right{
+                        padding-left: 0;
+                        display: flex;
+                    }
+                    .inp-right-block{
+                        align-items: center;
+                        margin-left: auto;
+                    }
+                    .input-group-fee{
+                        max-width: 170px;
+                        margin-right: 10px;
+                        input{
+                            height: 45px;
+                        }
+                    }
+                    .add-grade-btn{
+                        margin-right: 10px;
+                        display: inline-flex;
+                        align-items: center;
+                        font-size: 12px;
+                        font-weight: 500;
+                        color: #1E4690;
+                        padding: 9px 20px;
+                        border-radius: 25px;
+                        border: none;
+                        background-color: rgba($color: #1E4690, $alpha: 0.1);
+                        height: 33px;
+                        img{
+                            margin-right: 7px;
+                        }
+                    }
+                    .del-btn{
+                        display: inline-flex;
+                        align-items: center;
+                        justify-content: center;
+                        padding: 0;
+                        border-radius: 50%;
+                        border: none;
+                        background-color: #DBE3F0;
+                        width: 33px;
+                        height: 33px;
+                    }
+                }
+
+                .bottom-wrapper{
+                    padding-top: 10px;
+                    .col-right{
+                        padding-left: 0;
+                        .inp-right-block{
+                            align-items: flex-end;
+                        }
+                    }
+                    .input-group-fee{
+                        max-width: 150px;
+                        margin-right: 10px;
+                    }
+                    .remove-btn{
+                        display: inline-flex;
+                        align-items: center;
+                        font-size: 13px;
+                        font-weight: 500;
+                        color: #4F4D5F;
+                        padding: 9px 20px;
+                        border-radius: 25px;
+                        border: none;
+                        background-color: transparent;
+                        border: 1px solid #C2C0CCA6;
+                        width: 130px;
+                        height: 48px;
+                        img{
+                            margin-right: 7px;
+                        }
+
+                    }
+                }
+            }
+        }
+    }
+}
