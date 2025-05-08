@@ -20,8 +20,13 @@
         overflow: hidden;
         position: absolute;
         left: 0;
-        top: 0;
-        bottom: 0;
+        top: 79px;
+        bottom: 0; border-radius: 0px;
+    }
+    .sidebar-content{ 
+        @media ($sm-767) {
+            padding: 20px 10px 0 10px;
+        }
     }
     .side-menu-toggle {
         width: 32px;
@@ -100,6 +105,9 @@
         overflow-y: auto;
         scrollbar-color: #7697c1 #0b224b;
         scrollbar-width: thin;
+        @media ($sm-767) {
+            height: calc(100vh - 250px);
+        }
         .listing {
             margin: 0;
             padding: 0;
@@ -246,8 +254,8 @@
         padding: 20px 10px 36px 10px;
         z-index: 9;
         @media ($sm-767) {
-            width: 260px;
-            padding: 20px 10px 36px 10px;
+            width: 100%;
+            padding: 0;
         }
         .logo-wrap {
             width: 40px;

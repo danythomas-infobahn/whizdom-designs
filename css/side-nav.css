@@ -36,8 +36,14 @@
     overflow: hidden;
     position: absolute;
     left: 0;
-    top: 0;
+    top: 79px;
     bottom: 0;
+    border-radius: 0px;
+  }
+}
+@media (max-width: 767px) {
+  .sidebar-wrap .sidebar-content {
+    padding: 20px 10px 0 10px;
   }
 }
 .sidebar-wrap .side-menu-toggle {
@@ -127,6 +133,11 @@
   overflow-y: auto;
   scrollbar-color: #7697c1 #0b224b;
   scrollbar-width: thin;
+}
+@media (max-width: 767px) {
+  .sidebar-wrap .menu-wrap {
+    height: calc(100vh - 250px);
+  }
 }
 .sidebar-wrap .menu-wrap .listing {
   margin: 0;
@@ -277,8 +288,8 @@
 }
 @media (max-width: 767px) {
   .nav-collapse .sidebar-wrap {
-    width: 260px;
-    padding: 20px 10px 36px 10px;
+    width: 100%;
+    padding: 0;
   }
 }
 .nav-collapse .sidebar-wrap .logo-wrap {
