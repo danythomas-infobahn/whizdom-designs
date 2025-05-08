@@ -1,0 +1,277 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap");
+/*** all Mobile Screen (iphone 6,7,8) ***/
+/*** all Mobile Screen (iphone 6,7,8) ***/
+/*** mobile Landscape Size ***/
+/*** medium devices (tablets, less than 992px) ***/
+/*** iPad in landscape ***/
+/**** smaller than desktop 1200 (devices and browsers) ***/
+/*** laptop with MDPI (medium density per inch) resolution ***/
+/*** SP developers resolution ***/
+/*** laptop with HiDPI (High Dots Per Inch) resolution ***/
+/*** WSXGA (Wide Super Extended Graphics Array) resolution ***/
+.login-wrap {
+  background: #0c234c url(../img/login-bg.svg) no-repeat top center/cover;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px;
+}
+@media (max-width: 1679px) {
+  .login-wrap {
+    padding: 30px 20px;
+  }
+}
+.login-wrap .left-wrap {
+  display: flex;
+  align-items: start;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  height: 100%;
+}
+.login-wrap .left-wrap .logo-wrap {
+  max-width: 210px;
+  position: absolute;
+  top: 0;
+}
+@media (max-width: 1679px) {
+  .login-wrap .left-wrap .logo-wrap {
+    max-width: 190px;
+  }
+}
+.login-wrap .left-wrap .logo-wrap img {
+  max-width: 100%;
+}
+.login-wrap .left-wrap .content-wrap {
+  max-width: 410px;
+}
+.login-wrap .left-wrap .content-wrap .title {
+  font-family: "Raleway", sans-serif;
+  font-size: 43px;
+  color: #ffffff;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0;
+  padding: 0 0 20px 0;
+}
+@media (max-width: 1679px) {
+  .login-wrap .left-wrap .content-wrap .title {
+    font-size: 38px;
+    padding-bottom: 15px;
+  }
+}
+.login-wrap .left-wrap .content-wrap .title span {
+  font-weight: 400;
+  display: block;
+}
+.login-wrap .left-wrap .content-wrap .des {
+  font-size: 18px;
+  color: #ffffff;
+  line-height: 1.4;
+  font-weight: 300;
+  font-family: "Raleway", sans-serif;
+  margin: 0;
+  padding: 0 60px 0 0;
+}
+@media (max-width: 1679px) {
+  .login-wrap .left-wrap .content-wrap .des {
+    font-size: 16px;
+  }
+}
+.login-wrap .form-wrap {
+  width: 740px;
+  border-radius: 30px;
+  background: #ffffff;
+  display: flex;
+  justify-content: center;
+  padding: 60px 20px;
+}
+@media (max-width: 1679px) {
+  .login-wrap .form-wrap {
+    width: 550px;
+    padding: 30px 20px;
+  }
+}
+.login-wrap .form-wrap .content-wrap {
+  width: 470px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+@media (max-width: 1679px) {
+  .login-wrap .form-wrap .content-wrap {
+    width: 410px;
+  }
+}
+.login-wrap .form-wrap .content-wrap .logo-wrap {
+  max-width: 200px;
+  padding-bottom: 80px;
+}
+@media (max-width: 1679px) {
+  .login-wrap .form-wrap .content-wrap .logo-wrap {
+    max-width: 180px;
+    padding-bottom: 40px;
+  }
+}
+.login-wrap .form-wrap .content-wrap .logo-wrap img {
+  max-width: 100%;
+}
+.login-wrap .form-wrap .content-wrap .head-wrap {
+  padding-bottom: 40px;
+  text-align: center;
+}
+@media (max-width: 1679px) {
+  .login-wrap .form-wrap .content-wrap .head-wrap {
+    padding-bottom: 30px;
+  }
+}
+.login-wrap .form-wrap .content-wrap .head-wrap .title {
+  font-family: "Raleway", sans-serif;
+  font-size: 35px;
+  color: #0c234c;
+  font-weight: 600;
+  line-height: 1.2;
+  margin: 0;
+  padding: 0 0 15px 0;
+}
+@media (max-width: 1679px) {
+  .login-wrap .form-wrap .content-wrap .head-wrap .title {
+    font-size: 30px;
+    padding: 0 0 10px 0;
+  }
+}
+.login-wrap .form-wrap .content-wrap .head-wrap .title span {
+  font-weight: 400;
+}
+.login-wrap .form-wrap .content-wrap .head-wrap .des {
+  font-size: 18px;
+  color: #0c234c;
+  line-height: 1.4;
+  font-weight: 300;
+  font-family: "Raleway", sans-serif;
+  margin: 0;
+  padding: 0 0 0 0;
+  text-align: center;
+}
+@media (max-width: 1679px) {
+  .login-wrap .form-wrap .content-wrap .head-wrap .des {
+    font-size: 16px;
+  }
+}
+.login-wrap .form-wrap .content-wrap .form-content-wrap {
+  width: 100%;
+}
+.login-wrap .form-wrap .content-wrap .form-content-wrap .input-outer-wrap {
+  padding: 0 0 30px 0;
+}
+.login-wrap .form-wrap .content-wrap .form-content-wrap .input-outer-wrap .label {
+  font-size: 18px;
+  color: #0c234c;
+  font-weight: 400;
+  font-family: "Raleway", sans-serif;
+  margin: 0 0 5px 0;
+}
+@media (max-width: 1679px) {
+  .login-wrap .form-wrap .content-wrap .form-content-wrap .input-outer-wrap .label {
+    font-size: 16px;
+  }
+}
+.login-wrap .form-wrap .content-wrap .form-content-wrap .input-outer-wrap .input-wrap {
+  position: relative;
+}
+.login-wrap .form-wrap .content-wrap .form-content-wrap .input-outer-wrap .input-wrap .txt {
+  height: 60px;
+  border: 1px solid #a8b8d4;
+  border-radius: 30px;
+  font-size: 18px;
+  color: #a8b8d4;
+  font-weight: 300;
+  font-family: "Raleway", sans-serif;
+  width: 100%;
+  outline: 0;
+  padding: 10px 30px;
+}
+@media (max-width: 1679px) {
+  .login-wrap .form-wrap .content-wrap .form-content-wrap .input-outer-wrap .input-wrap .txt {
+    height: 50px;
+    font-size: 14px;
+    padding: 10px 20px;
+  }
+}
+.login-wrap .form-wrap .content-wrap .form-content-wrap .input-outer-wrap .input-wrap .txt::placeholder {
+  opacity: 1;
+  color: #a8b8d4;
+}
+.login-wrap .form-wrap .content-wrap .form-content-wrap .input-outer-wrap .input-wrap .error {
+  position: absolute;
+  bottom: -18px;
+  font-size: 10px;
+  color: #ff0000;
+}
+.login-wrap .form-wrap .content-wrap .btn-wrap {
+  width: 100%;
+  padding-bottom: 50px;
+}
+@media (max-width: 1679px) {
+  .login-wrap .form-wrap .content-wrap .btn-wrap {
+    padding-bottom: 30px;
+  }
+}
+.login-wrap .form-wrap .content-wrap .btn-wrap .btn-red {
+  background: #bc2036;
+  font-size: 20px;
+  color: #ffffff;
+  font-family: "Raleway", sans-serif;
+  font-weight: 500;
+  height: 60px;
+  border-radius: 30px;
+  display: block;
+  width: 100%;
+  outline: 0;
+  box-shadow: none;
+  border: 0;
+}
+@media (max-width: 1679px) {
+  .login-wrap .form-wrap .content-wrap .btn-wrap .btn-red {
+    height: 50px;
+    font-size: 16px;
+  }
+}
+.login-wrap .form-wrap .content-wrap .forgot-wrap {
+  padding-bottom: 70px;
+}
+@media (max-width: 1679px) {
+  .login-wrap .form-wrap .content-wrap .forgot-wrap {
+    padding-bottom: 30px;
+  }
+}
+.login-wrap .form-wrap .content-wrap .forgot-wrap .link {
+  font-size: 18px;
+  color: #0c234c;
+  text-decoration: none;
+  font-family: "Raleway", sans-serif;
+  font-weight: 400;
+}
+@media (max-width: 1679px) {
+  .login-wrap .form-wrap .content-wrap .forgot-wrap .link {
+    font-size: 16px;
+  }
+}
+.login-wrap .form-wrap .content-wrap .copy {
+  font-size: 18px;
+  color: #0c234c;
+  line-height: 1.4;
+  font-weight: 400;
+  font-family: "Raleway", sans-serif;
+  margin: 0;
+  padding: 0 0 0 0;
+  text-align: center;
+}
+@media (max-width: 1679px) {
+  .login-wrap .form-wrap .content-wrap .copy {
+    font-size: 16px;
+  }
+}
+
+/*# sourceMappingURL=login.css.map */
