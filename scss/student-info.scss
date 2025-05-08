@@ -48,6 +48,13 @@
         border-radius: 10px;
         .left-box-wrap {
             border-radius: 10px;
+
+            .content-wrap {
+                overflow-y: auto;
+                scrollbar-color: #7697c1 #0d295b;
+                scrollbar-width: thin;
+                height: calc(100vh - 345px);
+            }
         }
         .right-box-wrap {
             .content-wrap {
@@ -119,6 +126,92 @@
                 font-weight: 500;
                 line-height: 1;
             }
+        }
+    }
+}
+
+/* People Management_Profile_Basic starts*/
+.popup-wrap {
+    .field-wrap {
+        .primary-group {
+            position: relative;
+            display: block;
+            padding: 15px 90px 15px 15px;
+            .field-content-wrap {
+                display: flex;
+                align-items: center;
+                overflow: hidden;
+            }
+            .primary {
+                display: flex;
+                align-items: center;
+                gap: 5px;
+                position: absolute;
+                inset: 0 20px 0 auto;
+                margin: auto;
+                svg {
+                    path {
+                        fill: #15b01a;
+                    }
+                }
+                span {
+                    font-size: 12px;
+                    color: #15b01a;
+                    font-weight: 500;
+                    line-height: 1;
+                }
+            }
+        }
+    }
+}
+
+.row-section {
+    .address-view-wrap {
+        height: auto;
+        padding-bottom: 30px;
+        .row-align {
+            & + .row-align {
+                padding-top: 10px;
+            }
+        }
+    }
+    .tag-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 5px;
+        span {
+            font-size: 13px;
+            color: #3159a0;
+            font-weight: 500;
+            background: #e1ecff;
+            padding: 5px 15px;
+            border-radius: 15px;
+        }
+    }
+}
+
+.salutations-content-wrap {
+    display: flex;
+    gap: 10px;
+    .box-wrap {
+        background: #d5dff1;
+        border-radius: 8px;
+        height: 67px;
+        width: 25%;
+        padding: 14px 18px;
+        position: relative;
+        .label-name {
+            font-size: 14px;
+            color: #1e4690;
+            opacity: 0.5;
+            line-height: 1;
+            margin: 0 0 8px 0;
+        }
+        .label-value {
+            font-size: 14px;
+            color: #1e4690;
+            font-weight: 500;
+            line-height: 1;
         }
     }
 }

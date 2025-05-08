@@ -79,6 +79,36 @@
   padding: 45px;
 }
 
+.add-link-wrap {
+  display: flex;
+  gap: 10px;
+}
+.add-link-wrap .link {
+  border: 0;
+  cursor: pointer;
+  background: rgba(30, 70, 144, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 36px;
+  gap: 6px;
+  padding: 10px 23px;
+  border-radius: 20px;
+  outline: 0;
+}
+.add-link-wrap .link .img {
+  width: 12px;
+}
+.add-link-wrap .link .img img {
+  display: block;
+}
+.add-link-wrap .link span {
+  font-size: 12px;
+  color: #1e4690;
+  font-weight: 500;
+  font-family: "Raleway", sans-serif;
+}
+
 .popup-wrap {
   padding: 60px 70px;
   background: #fff;
@@ -231,8 +261,8 @@
   margin: 0 15px 0 0;
 }
 .popup-wrap .field-wrap .bg-info-wrap .img img {
-  width: 100%;
-  height: 100%;
+  width: 32px;
+  height: 32px;
   border-radius: 50%;
 }
 .popup-wrap .field-wrap .bg-info-wrap .name {
@@ -492,10 +522,12 @@
   padding: 50px 20px;
 }
 .student-popup-wrap .left-box-wrap .content-wrap {
-  width: 219px;
+  width: 230px;
   margin: 0 auto;
 }
 .student-popup-wrap .left-box-wrap .content-wrap .profile-wrap {
+  width: 219px;
+  margin: 0 auto;
   position: relative;
   margin: 0 0 60px 0;
 }
@@ -531,6 +563,8 @@
   margin: auto;
 }
 .student-popup-wrap .left-box-wrap .content-wrap .listing {
+  width: 219px;
+  margin: 0 auto;
   margin: 0;
   padding: 0;
 }
@@ -591,6 +625,15 @@
   padding: 0 0 20px 0;
   margin: 0;
   font-family: "Raleway", sans-serif;
+}
+.student-popup-wrap .right-box-wrap .content-wrap .sub-sub-title {
+  font-size: 16px;
+  color: #0d295b;
+  font-weight: 600;
+  padding: 0 0 15px 0;
+  margin: 0 0 25px 0;
+  font-family: "Raleway", sans-serif;
+  border-bottom: 1px solid #cfccea;
 }
 .student-popup-wrap .right-box-wrap .content-wrap .textarea-wrap textarea {
   height: 97px;
@@ -846,35 +889,6 @@
   font-size: 15px;
   color: #1e4690;
   font-weight: 500;
-}
-.add-section-wrap .add-title-wrap .add-link-wrap {
-  display: flex;
-  gap: 10px;
-}
-.add-section-wrap .add-title-wrap .add-link-wrap .link {
-  border: 0;
-  cursor: pointer;
-  background: rgba(30, 70, 144, 0.1);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  height: 36px;
-  gap: 6px;
-  padding: 10px 23px;
-  border-radius: 20px;
-  outline: 0;
-}
-.add-section-wrap .add-title-wrap .add-link-wrap .link .img {
-  width: 12px;
-}
-.add-section-wrap .add-title-wrap .add-link-wrap .link .img img {
-  display: block;
-}
-.add-section-wrap .add-title-wrap .add-link-wrap .link span {
-  font-size: 12px;
-  color: #1e4690;
-  font-weight: 500;
-  font-family: "Raleway", sans-serif;
 }
 .add-section-wrap .label-wrap {
   display: flex;
@@ -1132,35 +1146,6 @@
   justify-content: end;
   padding-bottom: 15px;
 }
-.additional-charge-wrap .charge-head .add-link-wrap {
-  display: flex;
-  gap: 10px;
-}
-.additional-charge-wrap .charge-head .add-link-wrap .link {
-  border: 0;
-  cursor: pointer;
-  background: rgba(30, 70, 144, 0.1);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  height: 36px;
-  gap: 6px;
-  padding: 10px 23px;
-  border-radius: 20px;
-  outline: 0;
-}
-.additional-charge-wrap .charge-head .add-link-wrap .link .img {
-  width: 12px;
-}
-.additional-charge-wrap .charge-head .add-link-wrap .link .img img {
-  display: block;
-}
-.additional-charge-wrap .charge-head .add-link-wrap .link span {
-  font-size: 12px;
-  color: #1e4690;
-  font-weight: 500;
-  font-family: "Raleway", sans-serif;
-}
 .additional-charge-wrap .charge-detail-wrap {
   position: relative;
   margin-bottom: 20px;
@@ -1255,31 +1240,6 @@
   color: #0d295b;
   font-weight: 700;
 }
-.donation-head-wrap .add-link-wrap {
-  display: flex;
-  gap: 10px;
-}
-.donation-head-wrap .add-link-wrap .link {
-  border: 0;
-  cursor: pointer;
-  background: rgba(30, 70, 144, 0.1);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  height: 36px;
-  gap: 6px;
-  padding: 10px 23px;
-  border-radius: 20px;
-  outline: 0;
-}
-.donation-head-wrap .add-link-wrap .link .img {
-  width: 12px;
-}
-.donation-head-wrap .add-link-wrap .link span {
-  font-size: 12px;
-  color: #1e4690;
-  font-weight: 500;
-}
 .donation-head-wrap .donation-box-wrap {
   padding: 20px 30px;
   background: #eef2f9;
@@ -1327,31 +1287,6 @@
   align-items: center;
 }
 
-.donation-accordian .add-link-wrap {
-  display: flex;
-  gap: 10px;
-}
-.donation-accordian .add-link-wrap .link {
-  border: 0;
-  cursor: pointer;
-  background: rgba(30, 70, 144, 0.1);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  height: 36px;
-  gap: 6px;
-  padding: 10px 23px;
-  border-radius: 20px;
-  outline: 0;
-}
-.donation-accordian .add-link-wrap .link .img {
-  width: 12px;
-}
-.donation-accordian .add-link-wrap .link span {
-  font-size: 12px;
-  color: #1e4690;
-  font-weight: 500;
-}
 .donation-accordian .custom-item {
   border: 0;
 }
@@ -1438,7 +1373,7 @@
   gap: 10px;
 }
 .edit-acd-year-modal label sup {
-  color: #D9475C;
+  color: #d9475c;
 }
 .edit-acd-year-modal .grade-list-cover .list-title-block {
   justify-content: space-between;
@@ -1449,7 +1384,7 @@
 .edit-acd-year-modal .grade-list-cover .list-title-block h4 {
   font-size: 16px;
   font-weight: 600;
-  color: #0D295B;
+  color: #0d295b;
   margin-bottom: 0;
 }
 .edit-acd-year-modal .grade-list-cover .list-title-block .btn-block .add-grade-btn {
@@ -1457,7 +1392,7 @@
   align-items: center;
   font-size: 12px;
   font-weight: 500;
-  color: #1E4690;
+  color: #1e4690;
   padding: 9px 20px;
   border-radius: 25px;
   border: none;
@@ -1467,7 +1402,7 @@
   margin-right: 7px;
 }
 .edit-acd-year-modal .grade-list-cover .grade-list-block-outer .grade-list-tab-cover {
-  background-color: #EFF4FB;
+  background-color: #eff4fb;
   border-radius: 10px;
   margin-bottom: 3px;
   padding: 14px 20px;
@@ -1481,7 +1416,7 @@
   border-radius: 30px 0 0 30px;
   padding: 0 20px;
   background-color: #fff;
-  color: #0C234C;
+  color: #0c234c;
 }
 .edit-acd-year-modal .grade-list-cover .grade-list-block-outer .grade-list-tab-cover .inp-right-block .input-group::placeholder {
   color: rgba(79, 77, 95, 0.568627451);
@@ -1520,7 +1455,7 @@
   align-items: center;
   font-size: 12px;
   font-weight: 500;
-  color: #1E4690;
+  color: #1e4690;
   padding: 9px 20px;
   border-radius: 25px;
   border: none;
@@ -1537,7 +1472,7 @@
   padding: 0;
   border-radius: 50%;
   border: none;
-  background-color: #DBE3F0;
+  background-color: #dbe3f0;
   width: 33px;
   height: 33px;
 }
@@ -1559,7 +1494,7 @@
   align-items: center;
   font-size: 13px;
   font-weight: 500;
-  color: #4F4D5F;
+  color: #4f4d5f;
   padding: 9px 20px;
   border-radius: 25px;
   border: none;

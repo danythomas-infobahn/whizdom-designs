@@ -87,6 +87,36 @@
     }
 }
 
+.add-link-wrap {
+    display: flex;
+    gap: 10px;
+    .link {
+        border: 0;
+        cursor: pointer;
+        background: rgba(30, 70, 144, 0.1);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 36px;
+        gap: 6px;
+        padding: 10px 23px;
+        border-radius: 20px;
+        outline: 0;
+        .img {
+            width: 12px;
+            img {
+                display: block;
+            }
+        }
+        span {
+            font-size: 12px;
+            color: #1e4690;
+            font-weight: 500;
+            font-family: $ralewayFont;
+        }
+    }
+}
+
 .popup-wrap {
     padding: 60px 70px;
     background: #fff;
@@ -225,8 +255,8 @@
                 height: 32px;
                 margin: 0 15px 0 0;
                 img {
-                    width: 100%;
-                    height: 100%;
+                    width: 32px;
+                    height: 32px;
                     border-radius: 50%;
                 }
             }
@@ -509,9 +539,11 @@
         background: #0d295b;
         padding: 50px 20px;
         .content-wrap {
-            width: 219px;
+            width: 230px;
             margin: 0 auto;
             .profile-wrap {
+                width: 219px;
+                margin: 0 auto;
                 position: relative;
                 margin: 0 0 60px 0;
                 .edit {
@@ -547,6 +579,8 @@
                 }
             }
             .listing {
+                width: 219px;
+                margin: 0 auto;
                 margin: 0;
                 padding: 0;
                 li {
@@ -616,6 +650,15 @@
                 padding: 0 0 20px 0;
                 margin: 0;
                 font-family: $ralewayFont;
+            }
+            .sub-sub-title {
+                font-size: 16px;
+                color: #0d295b;
+                font-weight: 600;
+                padding: 0 0 15px 0;
+                margin: 0 0 25px 0;
+                font-family: $ralewayFont;
+                border-bottom: 1px solid #cfccea;
             }
 
             .textarea-wrap {
@@ -886,35 +929,6 @@
             font-size: 15px;
             color: #1e4690;
             font-weight: 500;
-        }
-        .add-link-wrap {
-            display: flex;
-            gap: 10px;
-            .link {
-                border: 0;
-                cursor: pointer;
-                background: rgba(30, 70, 144, 0.1);
-                display: flex;
-                align-items: center;
-                justify-content: center;
-                height: 36px;
-                gap: 6px;
-                padding: 10px 23px;
-                border-radius: 20px;
-                outline: 0;
-                .img {
-                    width: 12px;
-                    img {
-                        display: block;
-                    }
-                }
-                span {
-                    font-size: 12px;
-                    color: #1e4690;
-                    font-weight: 500;
-                    font-family: $ralewayFont;
-                }
-            }
         }
     }
     .label-wrap {
@@ -1192,35 +1206,6 @@
         display: flex;
         justify-content: end;
         padding-bottom: 15px;
-        .add-link-wrap {
-            display: flex;
-            gap: 10px;
-            .link {
-                border: 0;
-                cursor: pointer;
-                background: rgba(30, 70, 144, 0.1);
-                display: flex;
-                align-items: center;
-                justify-content: center;
-                height: 36px;
-                gap: 6px;
-                padding: 10px 23px;
-                border-radius: 20px;
-                outline: 0;
-                .img {
-                    width: 12px;
-                    img {
-                        display: block;
-                    }
-                }
-                span {
-                    font-size: 12px;
-                    color: #1e4690;
-                    font-weight: 500;
-                    font-family: $ralewayFont;
-                }
-            }
-        }
     }
     .charge-detail-wrap {
         position: relative;
@@ -1319,32 +1304,6 @@
         }
     }
 
-    .add-link-wrap {
-        display: flex;
-        gap: 10px;
-        .link {
-            border: 0;
-            cursor: pointer;
-            background: rgba(30, 70, 144, 0.1);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            height: 36px;
-            gap: 6px;
-            padding: 10px 23px;
-            border-radius: 20px;
-            outline: 0;
-            .img {
-                width: 12px;
-            }
-            span {
-                font-size: 12px;
-                color: #1e4690;
-                font-weight: 500;
-            }
-        }
-    }
-
     .donation-box-wrap {
         padding: 20px 30px;
         background: #eef2f9;
@@ -1394,31 +1353,6 @@
 }
 
 .donation-accordian {
-    .add-link-wrap {
-        display: flex;
-        gap: 10px;
-        .link {
-            border: 0;
-            cursor: pointer;
-            background: rgba(30, 70, 144, 0.1);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            height: 36px;
-            gap: 6px;
-            padding: 10px 23px;
-            border-radius: 20px;
-            outline: 0;
-            .img {
-                width: 12px;
-            }
-            span {
-                font-size: 12px;
-                color: #1e4690;
-                font-weight: 500;
-            }
-        }
-    }
     .custom-item {
         border: 0;
     }
@@ -1511,52 +1445,48 @@
     }
 }
 
-
-
-
-.edit-acd-year-modal{
-    label{
-        sup{
-            color: #D9475C;
+.edit-acd-year-modal {
+    label {
+        sup {
+            color: #d9475c;
         }
     }
-    .grade-list-cover{
-        .list-title-block{
+    .grade-list-cover {
+        .list-title-block {
             justify-content: space-between;
             padding-bottom: 15px;
-            border-bottom: solid 1px #6C7D8F2B;
+            border-bottom: solid 1px #6c7d8f2b;
             margin-bottom: 30px;
-            h4{
+            h4 {
                 font-size: 16px;
                 font-weight: 600;
-                color: #0D295B;
+                color: #0d295b;
                 margin-bottom: 0;
             }
-            .btn-block{
-                .add-grade-btn{
+            .btn-block {
+                .add-grade-btn {
                     display: inline-flex;
                     align-items: center;
                     font-size: 12px;
                     font-weight: 500;
-                    color: #1E4690;
+                    color: #1e4690;
                     padding: 9px 20px;
                     border-radius: 25px;
                     border: none;
-                    background-color: rgba($color: #1E4690, $alpha: 0.1);
-                    img{
+                    background-color: rgba($color: #1e4690, $alpha: 0.1);
+                    img {
                         margin-right: 7px;
                     }
                 }
             }
         }
-        .grade-list-block-outer{
-            
-            .grade-list-tab-cover{
-                background-color: #EFF4FB;
+        .grade-list-block-outer {
+            .grade-list-tab-cover {
+                background-color: #eff4fb;
                 border-radius: 10px;
                 margin-bottom: 3px;
                 padding: 14px 20px;
-                .inp-right-block{
+                .inp-right-block {
                     .input-group {
                         flex-wrap: nowrap !important;
                         font-size: 14px;
@@ -1565,10 +1495,10 @@
                             border-radius: 30px 0 0 30px;
                             padding: 0 20px;
                             background-color: #fff;
-                            color: #0C234C;
+                            color: #0c234c;
                         }
                         &::placeholder {
-                            color: #4F4D5F91;
+                            color: #4f4d5f91;
                         }
                         input {
                             font-size: 13px;
@@ -1579,86 +1509,85 @@
                         }
                     }
                 }
-                .form-select{
+                .form-select {
                     width: 100%;
-                    background-image: url('../img/select-drp.svg');
+                    background-image: url("../img/select-drp.svg");
                     background-position: calc(100% - 20px) center;
                     background-repeat: no-repeat;
                 }
-                .top-wrapper{
-                    .col-right{
+                .top-wrapper {
+                    .col-right {
                         padding-left: 0;
                         display: flex;
                     }
-                    .inp-right-block{
+                    .inp-right-block {
                         align-items: center;
                         margin-left: auto;
                     }
-                    .input-group-fee{
+                    .input-group-fee {
                         max-width: 170px;
                         margin-right: 10px;
-                        input{
+                        input {
                             height: 45px;
                         }
                     }
-                    .add-grade-btn{
+                    .add-grade-btn {
                         margin-right: 10px;
                         display: inline-flex;
                         align-items: center;
                         font-size: 12px;
                         font-weight: 500;
-                        color: #1E4690;
+                        color: #1e4690;
                         padding: 9px 20px;
                         border-radius: 25px;
                         border: none;
-                        background-color: rgba($color: #1E4690, $alpha: 0.1);
+                        background-color: rgba($color: #1e4690, $alpha: 0.1);
                         height: 33px;
-                        img{
+                        img {
                             margin-right: 7px;
                         }
                     }
-                    .del-btn{
+                    .del-btn {
                         display: inline-flex;
                         align-items: center;
                         justify-content: center;
                         padding: 0;
                         border-radius: 50%;
                         border: none;
-                        background-color: #DBE3F0;
+                        background-color: #dbe3f0;
                         width: 33px;
                         height: 33px;
                     }
                 }
 
-                .bottom-wrapper{
+                .bottom-wrapper {
                     padding-top: 10px;
-                    .col-right{
+                    .col-right {
                         padding-left: 0;
-                        .inp-right-block{
+                        .inp-right-block {
                             align-items: flex-end;
                         }
                     }
-                    .input-group-fee{
+                    .input-group-fee {
                         max-width: 150px;
                         margin-right: 10px;
                     }
-                    .remove-btn{
+                    .remove-btn {
                         display: inline-flex;
                         align-items: center;
                         font-size: 13px;
                         font-weight: 500;
-                        color: #4F4D5F;
+                        color: #4f4d5f;
                         padding: 9px 20px;
                         border-radius: 25px;
                         border: none;
                         background-color: transparent;
-                        border: 1px solid #C2C0CCA6;
+                        border: 1px solid #c2c0cca6;
                         width: 130px;
                         height: 48px;
-                        img{
+                        img {
                             margin-right: 7px;
                         }
-
                     }
                 }
             }
