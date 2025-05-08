@@ -6,7 +6,8 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 50px;
+    padding: 40px;
+    @media ($sm-1679) { padding: 30px 20px;}
     .left-wrap {
         display: flex;
         align-items: start;
@@ -155,6 +156,10 @@
                                 height: 50px;
                                 font-size: 14px;
                                 padding: 10px 20px;
+                            }
+                            &::placeholder {
+                                opacity: 1;
+                                color: #a8b8d4;
                             }
                         }
                         .error {
