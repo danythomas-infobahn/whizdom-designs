@@ -80,6 +80,7 @@
                                         .in-parent-wrap{
                                             padding:0;
                                             padding-right: 10px;
+                                            min-width: 220px;
                                         }
                                         .field-wrap{
                                             &.auto{
@@ -110,11 +111,12 @@
                         }
                     }
                     .amt-blk{
-                        max-width: 250px;
+                        max-width: 300px;
                         width: 100%;
                         flex-shrink: 0;
                         @media ($sm-1679){
                             margin-right: 10px;
+                            max-width: 250px;
                         }
                         .input-group {
                             margin-right: 0;

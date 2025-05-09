@@ -81,6 +81,7 @@
 .popup-page-wrap .student-popup-wrap .right-box-wrap .content-wrap .donation-plan-ftl-wrp .student-accordian .custom-item .custom-header .acc-header-wrap .left-wrap .in-parent-wrap {
   padding: 0;
   padding-right: 10px;
+  min-width: 220px;
 }
 .popup-page-wrap .student-popup-wrap .right-box-wrap .content-wrap .donation-plan-ftl-wrp .student-accordian .custom-item .custom-header .acc-header-wrap .left-wrap .field-wrap.auto {
   width: 100%;
@@ -100,13 +101,14 @@
   font-family: "Inter", sans-serif;
 }
 .popup-page-wrap .student-popup-wrap .right-box-wrap .content-wrap .donation-plan-ftl-wrp .amt-blk {
-  max-width: 250px;
+  max-width: 300px;
   width: 100%;
   flex-shrink: 0;
 }
 @media (max-width: 1679px) {
   .popup-page-wrap .student-popup-wrap .right-box-wrap .content-wrap .donation-plan-ftl-wrp .amt-blk {
     margin-right: 10px;
+    max-width: 250px;
   }
 }
 .popup-page-wrap .student-popup-wrap .right-box-wrap .content-wrap .donation-plan-ftl-wrp .amt-blk .input-group {
