@@ -1,0 +1,124 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap");
+/*** all Mobile Screen (iphone 6,7,8) ***/
+/*** all Mobile Screen (iphone 6,7,8) ***/
+/*** mobile Landscape Size ***/
+/*** medium devices (tablets, less than 992px) ***/
+/*** iPad in landscape ***/
+/**** smaller than desktop 1200 (devices and browsers) ***/
+/*** laptop with MDPI (medium density per inch) resolution ***/
+/*** SP developers resolution ***/
+/*** laptop with HiDPI (High Dots Per Inch) resolution ***/
+/*** WSXGA (Wide Super Extended Graphics Array) resolution ***/
+.my-accont-head-wrap .listing {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+}
+.my-accont-head-wrap .listing li {
+  font-size: 16px;
+  color: rgba(13, 41, 91, 0.5);
+  font-family: "Raleway", sans-serif;
+  font-weight: 700;
+  margin: 0;
+  padding: 0;
+  padding: 0 30px;
+}
+.my-accont-head-wrap .listing li a {
+  color: rgba(13, 41, 91, 0.5);
+  position: relative;
+}
+.my-accont-head-wrap .listing li a:before {
+  position: absolute;
+  inset: auto 0 -29px 0;
+  height: 1px;
+  background: rgb(13, 41, 91);
+  content: "";
+  opacity: 0;
+}
+.my-accont-head-wrap .listing li a:hover {
+  color: rgb(13, 41, 91);
+}
+.my-accont-head-wrap .listing li a.active {
+  color: rgb(13, 41, 91);
+}
+.my-accont-head-wrap .listing li a.active:before {
+  opacity: 1;
+}
+
+.my-account-content-wrap {
+  background: #FFFFFF;
+  border-radius: 11px;
+  padding: 25px;
+  margin: 20px 0 0 0;
+}
+.my-account-content-wrap .account-details-wrap {
+  display: flex;
+}
+.my-account-content-wrap .account-details-wrap .left-wrap {
+  width: 515px;
+  border-radius: 18px;
+  border: 1px solid #D5E5EF;
+  padding: 36px;
+}
+.my-account-content-wrap .account-details-wrap .left-wrap .my-ac-head-wrap {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid rgba(30, 70, 144, 0.21);
+  padding-bottom: 35px;
+  margin-bottom: 35px;
+}
+.my-account-content-wrap .account-details-wrap .left-wrap .my-ac-head-wrap .img {
+  width: 94px;
+  height: 94px;
+}
+.my-account-content-wrap .account-details-wrap .left-wrap .my-ac-head-wrap .img img {
+  width: 94px;
+  height: 94px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+.my-account-content-wrap .account-details-wrap .left-wrap .my-ac-head-wrap .content-wrap {
+  padding: 0 0 0 30px;
+}
+.my-account-content-wrap .account-details-wrap .left-wrap .my-ac-head-wrap .content-wrap .name {
+  font-size: 23px;
+  color: #35475E;
+  font-weight: 600;
+  font-family: "Raleway", sans-serif;
+}
+.my-account-content-wrap .account-details-wrap .left-wrap .my-ac-head-wrap .content-wrap .des {
+  font-size: 13px;
+  color: #35475E;
+  font-weight: 500;
+  font-family: "Raleway", sans-serif;
+}
+.my-account-content-wrap .account-details-wrap .left-wrap .my-ac-detail-wrap .listing {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+}
+.my-account-content-wrap .account-details-wrap .left-wrap .my-ac-detail-wrap .listing li .label {
+  font-size: 16px;
+  color: #0D295B;
+  font-weight: 500;
+  opacity: 0.5;
+  padding: 0 0 10px 0;
+}
+.my-account-content-wrap .account-details-wrap .left-wrap .my-ac-detail-wrap .listing li .value {
+  font-size: 16px;
+  color: #0D295B;
+  font-weight: 600;
+}
+.my-account-content-wrap .account-details-wrap .left-wrap .my-ac-detail-wrap .listing li.li-first {
+  width: 70%;
+}
+.my-account-content-wrap .account-details-wrap .left-wrap .my-ac-detail-wrap .listing li.li-second {
+  width: 30%;
+}
+.my-account-content-wrap .account-details-wrap .right-wrap {
+  flex: 1;
+}
+
+/*# sourceMappingURL=my-account.css.map */
