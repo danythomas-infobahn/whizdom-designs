@@ -9,24 +9,61 @@
 /*** SP developers resolution ***/
 /*** laptop with HiDPI (High Dots Per Inch) resolution ***/
 /*** WSXGA (Wide Super Extended Graphics Array) resolution ***/
+.header-white-wrap.account-header-wrap {
+  flex-direction: row;
+  justify-content: space-between; }
+
 .header-white-wrap .button-wrap .btn.edit-btn {
   width: 33px;
-  height: 33px; }
+  height: 33px;
+  padding: 0; }
 
 .my-account-wrap {
-  height: calc(100vh - 200px);
-  padding: 25px; }
+  height: calc(100vh - 220px);
+  padding: 25px;
+  border-bottom: solid 10px #fff; }
+  @media (max-width: 1679px) {
+    .my-account-wrap {
+      height: calc(100vh - 210px); } }
   .my-account-wrap .my-account-cover {
     max-width: 830px;
     border: 1px solid #D5E5EF;
     margin: 0 auto;
     padding: 30px 50px; }
+    @media (max-width: 1679px) {
+      .my-account-wrap .my-account-cover {
+        max-width: 800px; } }
+    @media (max-width: 991px) {
+      .my-account-wrap .my-account-cover {
+        padding: 25px 30px; } }
+    @media (max-width: 479px) {
+      .my-account-wrap .my-account-cover {
+        padding: 20px; } }
+    @media (max-width: 370px) {
+      .my-account-wrap .my-account-cover {
+        padding: 15px; } }
     .my-account-wrap .my-account-cover .det-top-block {
       display: flex;
       align-items: center;
       border-bottom: 1px solid #1E469036;
       padding-bottom: 35px;
       margin-bottom: 60px; }
+      @media (max-width: 1679px) {
+        .my-account-wrap .my-account-cover .det-top-block {
+          padding-bottom: 25px;
+          margin-bottom: 35px; } }
+      @media (max-width: 1480px) {
+        .my-account-wrap .my-account-cover .det-top-block {
+          padding-bottom: 20px;
+          margin-bottom: 30px; } }
+      @media (max-width: 479px) {
+        .my-account-wrap .my-account-cover .det-top-block {
+          margin-bottom: 20px; } }
+      @media (max-width: 370px) {
+        .my-account-wrap .my-account-cover .det-top-block {
+          flex-wrap: wrap;
+          flex-direction: column;
+          justify-content: center; } }
       .my-account-wrap .my-account-cover .det-top-block .img-block {
         position: relative;
         flex-shrink: 0; }
@@ -35,6 +72,18 @@
           height: 95px;
           border-radius: 50%;
           object-fit: cover; }
+          @media (max-width: 1679px) {
+            .my-account-wrap .my-account-cover .det-top-block .img-block .usr-img {
+              width: 86px;
+              height: 86px; } }
+          @media (max-width: 1480px) {
+            .my-account-wrap .my-account-cover .det-top-block .img-block .usr-img {
+              width: 78px;
+              height: 78px; } }
+          @media (max-width: 579px) {
+            .my-account-wrap .my-account-cover .det-top-block .img-block .usr-img {
+              width: 60px;
+              height: 60px; } }
         .my-account-wrap .my-account-cover .det-top-block .img-block .img-edit-btn {
           width: 31px;
           height: 31px;
@@ -49,14 +98,38 @@
           position: absolute;
           background-color: #fff;
           box-shadow: 0px 2px 6px 4px #00000017; }
+          .my-account-wrap .my-account-cover .det-top-block .img-block .img-edit-btn img {
+            width: 100%; }
+          @media (max-width: 1679px) {
+            .my-account-wrap .my-account-cover .det-top-block .img-block .img-edit-btn {
+              width: 28px;
+              height: 28px; } }
       .my-account-wrap .my-account-cover .det-top-block .name-info {
         color: #35475E;
         font-family: "Raleway", sans-serif;
         padding-left: 30px; }
+        @media (max-width: 579px) {
+          .my-account-wrap .my-account-cover .det-top-block .name-info {
+            padding-left: 20px; } }
+        @media (max-width: 370px) {
+          .my-account-wrap .my-account-cover .det-top-block .name-info {
+            padding-left: 0;
+            width: 100%;
+            text-align: center;
+            padding-top: 15px; } }
         .my-account-wrap .my-account-cover .det-top-block .name-info h4 {
           font-size: 23px;
           font-weight: 600;
           margin-bottom: 5px; }
+          @media (max-width: 1679px) {
+            .my-account-wrap .my-account-cover .det-top-block .name-info h4 {
+              font-size: 20px; } }
+          @media (max-width: 1480px) {
+            .my-account-wrap .my-account-cover .det-top-block .name-info h4 {
+              font-size: 18px; } }
+          @media (max-width: 579px) {
+            .my-account-wrap .my-account-cover .det-top-block .name-info h4 {
+              font-size: 16px; } }
         .my-account-wrap .my-account-cover .det-top-block .name-info p {
           color: #35475E;
           font-size: 13px;
@@ -66,24 +139,47 @@
       border-bottom: 1px solid #1E469036; }
       .my-account-wrap .my-account-cover .more-det-cover .more-det-col {
         margin-bottom: 50px; }
+        @media (max-width: 1679px) {
+          .my-account-wrap .my-account-cover .more-det-cover .more-det-col {
+            margin-bottom: 30px; } }
+        @media (max-width: 579px) {
+          .my-account-wrap .my-account-cover .more-det-cover .more-det-col {
+            margin-bottom: 20px; } }
         .my-account-wrap .my-account-cover .more-det-cover .more-det-col p {
           font-weight: 500;
           font-family: "Raleway", sans-serif;
           margin-bottom: 10px;
           color: rgba(13, 41, 91, 0.5); }
+          @media (max-width: 1679px) {
+            .my-account-wrap .my-account-cover .more-det-cover .more-det-col p {
+              font-size: 14px;
+              margin-bottom: 5px; } }
         .my-account-wrap .my-account-cover .more-det-cover .more-det-col h5 {
           margin-bottom: 0;
           font-size: 16px;
           font-weight: 600;
           color: #0D295B; }
+          @media (max-width: 1679px) {
+            .my-account-wrap .my-account-cover .more-det-cover .more-det-col h5 {
+              font-size: 14px; } }
     .my-account-wrap .my-account-cover .social-links-cover {
       padding-top: 35px; }
+      @media (max-width: 1679px) {
+        .my-account-wrap .my-account-cover .social-links-cover {
+          padding-top: 25px; } }
       .my-account-wrap .my-account-cover .social-links-cover h2 {
         font-size: 20px;
         font-weight: 700;
         color: #0D295B;
         margin-bottom: 25px;
         font-family: "Raleway", sans-serif; }
+        @media (max-width: 1679px) {
+          .my-account-wrap .my-account-cover .social-links-cover h2 {
+            margin-bottom: 20px;
+            font-size: 18px; } }
+        @media (max-width: 1480px) {
+          .my-account-wrap .my-account-cover .social-links-cover h2 {
+            font-size: 16px; } }
       .my-account-wrap .my-account-cover .social-links-cover .social-links-block {
         margin-bottom: 10px; }
         .my-account-wrap .my-account-cover .social-links-cover .social-links-block .social-links-card {
@@ -103,6 +199,9 @@
             width: 34px;
             height: 38px;
             background-color: #F6F5F5; }
+            @media (max-width: 579px) {
+              .my-account-wrap .my-account-cover .social-links-cover .social-links-block .social-links-card .icon {
+                margin-right: 15px; } }
           .my-account-wrap .my-account-cover .social-links-cover .social-links-block .social-links-card h5 {
             text-decoration: underline;
             padding-right: 40px;
@@ -110,6 +209,13 @@
             color: #0D295B;
             font-size: 16px;
             font-weight: 600; }
+            @media (max-width: 1679px) {
+              .my-account-wrap .my-account-cover .social-links-cover .social-links-block .social-links-card h5 {
+                font-size: 14px; } }
+            @media (max-width: 579px) {
+              .my-account-wrap .my-account-cover .social-links-cover .social-links-block .social-links-card h5 {
+                font-size: 13px;
+                padding-right: 15px; } }
             .my-account-wrap .my-account-cover .social-links-cover .social-links-block .social-links-card h5 a {
               color: #0D295B; }
 
