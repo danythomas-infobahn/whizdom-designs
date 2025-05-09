@@ -22,9 +22,15 @@
    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#deleteConfirm">
       Delete
    </button>
+   <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#editProfileModal">
+      Edit Profile
+   </button>
+   <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#addSchool">
+      Add School
+   </button>
    
 
-   <!-- Edit tag -->
+   <!-- Update photo -->
    <div class="modal fade popup-modal-wrap update-photo-modal" id="updatePropfilePic" tabindex="-1" aria-labelledby="updatePropfilePic"
       aria-hidden="true">
       <div class="modal-dialog modal-lg modal-dialog-centered">
@@ -46,7 +52,6 @@
          </div>
       </div>
    </div>
-
    
    <!-- Delete confirm -->
    <div class="modal fade popup-modal-wrap confirm-modal" id="deleteConfirm" tabindex="-1" aria-labelledby="deleteConfirm"
@@ -65,6 +70,128 @@
                   <div class="btn-wrap">
                      <a href="#" data-bs-dismiss="modal" aria-label="Close" class="btn"><span>No</span></a>
                      <a href="#" class="btn submit"><span>Yes, Sure</span></a>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+
+   <!-- Edit Profile -->
+   <div class="modal fade popup-modal-wrap edit-profile-modal" id="editProfileModal" tabindex="-1"
+      aria-labelledby="editProfileModal" aria-hidden="true">
+      <div class="modal-dialog modal-lg">
+         <div class="modal-content">
+            <div class="popup-wrap">
+               <img src="img/close.svg" alt="" class="close" data-bs-dismiss="modal" aria-label="Close">
+               <div class="title">Edit Profile</div>
+               <div class="form-wrap">
+                  <div class="row">
+                     <div class="col-md-6">
+                        <div class="field-wrap">
+                           <label for="" class="label">Phone Number</label>
+                           <div class="input-wrap">
+                              <input type="text" placeholder="Phone Number">
+                           </div>
+                        </div>
+                     </div>
+                     <div class="col-md-6">
+                        <div class="field-wrap">
+                           <label for="" class="label">Email Address</label>
+                           <div class="input-wrap">
+                              <input type="email" placeholder="Email Address">
+                           </div>
+                        </div>
+                     </div>
+                     <div class="col-md-6">
+                        <div class="field-wrap">
+                           <label for="" class="label">Address</label>
+                           <div class="input-wrap">
+                              <input type="text" placeholder="Address">
+                           </div>
+                        </div>
+                     </div>
+                     <div class="col-md-6">
+                        <div class="field-wrap">
+                           <label for="" class="label">Country</label>
+                           <div class="input-wrap">
+                              <input type="text" placeholder="Country">
+                           </div>
+                        </div>
+                     </div>
+                     <div class="col-md-6">
+                        <div class="field-wrap">
+                           <label for="" class="label">City</label>
+                           <div class="input-wrap">
+                              <input type="text" placeholder="City">
+                           </div>
+                        </div>
+                     </div>
+                     <div class="col-md-6">
+                        <div class="field-wrap">
+                           <label for="" class="label">State</label>
+                           <div class="input-wrap">
+                              <input type="text" placeholder="State">
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="btn-wrap">
+                     <a href="#" class="btn"><span>Back</span></a>
+                     <a href="#" class="btn submit"><span>Save</span></a>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+
+   <!-- Add School -->
+   <div class="modal fade popup-modal-wrap add-school-modal" id="addSchool" tabindex="-1"
+      aria-labelledby="addSchool" aria-hidden="true">
+      <div class="modal-dialog modal-lg">
+         <div class="modal-content">
+            <div class="popup-wrap">
+               <img src="img/close.svg" alt="" class="close" data-bs-dismiss="modal" aria-label="Close">
+               <div class="title">Add School</div>
+               <div class="form-wrap">
+                  <div class="row">
+                     <div class="col-md-6">
+                        <div class="field-wrap">
+                           <label for="" class="label">School Name</label>
+                           <div class="input-wrap">
+                              <input type="text" placeholder="School Name">
+                           </div>
+                        </div>
+                     </div>
+                     <div class="col-md-6">
+                        <div class="field-wrap">
+                           <label for="" class="label">School Representative</label>
+                           <div class="input-wrap">
+                              <input type="text" placeholder="School Representative">
+                           </div>
+                        </div>
+                     </div>
+                     <div class="col-md-6">
+                        <div class="field-wrap">
+                           <label for="" class="label">Email</label>
+                           <div class="input-wrap">
+                              <input type="email" placeholder="Email">
+                           </div>
+                        </div>
+                     </div>
+                     <div class="col-md-6">
+                        <div class="field-wrap">
+                           <label for="" class="label">Phone</label>
+                           <div class="input-wrap">
+                              <input type="text" placeholder="Phone">
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="btn-wrap">
+                     <a href="#" class="btn"><span>Back</span></a>
+                     <a href="#" class="btn submit"><span>Save</span></a>
                   </div>
                </div>
             </div>
