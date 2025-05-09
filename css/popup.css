@@ -78,6 +78,12 @@
 .popup-modal-wrap.card-details .custom-dialog .popup-wrap {
   padding: 45px;
 }
+.popup-modal-wrap.payment-details-modal .custom-dialog {
+  max-width: 780px;
+}
+.popup-modal-wrap.payment-details-modal .custom-dialog .popup-wrap {
+  padding: 50px 60px;
+}
 
 .add-link-wrap {
   display: flex;
@@ -222,6 +228,33 @@
 .popup-wrap .field-wrap .input-wrap.error select,
 .popup-wrap .field-wrap .input-wrap.error textarea {
   border-color: #bc2036;
+}
+.popup-wrap .field-wrap .li-custom-chk {
+  display: inline-flex;
+  align-items: center;
+}
+.popup-wrap .field-wrap .li-custom-chk .form-check-label {
+  color: #3d547c;
+  font-size: 15px;
+  cursor: pointer;
+}
+.popup-wrap .field-wrap .li-custom-chk .form-check-input {
+  margin-top: -2px;
+  margin-right: 8px;
+  width: 20px;
+  height: 20px;
+  border-radius: 3px;
+  box-shadow: none;
+  outline: none;
+  border: solid 1px #cac7ee;
+  cursor: pointer;
+}
+.popup-wrap .field-wrap .li-custom-chk .form-check-input:checked {
+  background-color: #fff;
+}
+.popup-wrap .field-wrap .li-custom-chk .form-check-input:checked[type=checkbox] {
+  background-size: 12px;
+  background-image: url("../img/chk-red.svg");
 }
 .popup-wrap .field-wrap .select-wrap select {
   font-size: 14px;
@@ -1521,7 +1554,7 @@
 }
 
 .edit-acd-year-modal label sup {
-  color: #D9475C;
+  color: #d9475c;
 }
 .edit-acd-year-modal .grade-list-cover .list-title-block {
   justify-content: space-between;
@@ -1532,7 +1565,7 @@
 .edit-acd-year-modal .grade-list-cover .list-title-block h4 {
   font-size: 16px;
   font-weight: 600;
-  color: #0D295B;
+  color: #0d295b;
   margin-bottom: 0;
 }
 .edit-acd-year-modal .grade-list-cover .list-title-block .btn-block .add-grade-btn {
@@ -1540,7 +1573,7 @@
   align-items: center;
   font-size: 12px;
   font-weight: 500;
-  color: #1E4690;
+  color: #1e4690;
   padding: 9px 20px;
   border-radius: 25px;
   border: none;
@@ -1550,7 +1583,7 @@
   margin-right: 7px;
 }
 .edit-acd-year-modal .grade-list-cover .grade-list-block-outer .grade-list-tab-cover {
-  background-color: #EFF4FB;
+  background-color: #eff4fb;
   border-radius: 10px;
   margin-bottom: 3px;
   padding: 14px 20px;
@@ -1591,7 +1624,7 @@
   border-radius: 30px 0 0 30px;
   padding: 0 20px;
   background-color: #fff;
-  color: #0C234C;
+  color: #0c234c;
 }
 .edit-acd-year-modal .grade-list-cover .grade-list-block-outer .grade-list-tab-cover .inp-right-block .input-group::placeholder {
   color: rgba(79, 77, 95, 0.568627451);
@@ -1630,7 +1663,7 @@
   align-items: center;
   font-size: 12px;
   font-weight: 500;
-  color: #1E4690;
+  color: #1e4690;
   padding: 9px 20px;
   border-radius: 25px;
   border: none;
@@ -1647,7 +1680,7 @@
   padding: 0;
   border-radius: 50%;
   border: none;
-  background-color: #DBE3F0;
+  background-color: #dbe3f0;
   width: 33px;
   height: 33px;
 }
@@ -1669,7 +1702,7 @@
   align-items: center;
   font-size: 13px;
   font-weight: 500;
-  color: #4F4D5F;
+  color: #4f4d5f;
   padding: 9px 20px;
   border-radius: 25px;
   border: none;
@@ -1686,7 +1719,7 @@
   margin-bottom: 40px;
 }
 .acd-year-modal .title-wrapper .yr-title-card {
-  background-color: #E8EFFB;
+  background-color: #e8effb;
   border-radius: 8px;
   padding: 15px 20px;
 }
@@ -1698,7 +1731,7 @@
 .acd-year-modal .title-wrapper .yr-title-card h4 {
   font-size: 14px;
   font-weight: 500;
-  color: #1E4690;
+  color: #1e4690;
   margin-bottom: 0;
 }
 .acd-year-modal .grade-listing-outer .grade-listing-title {
@@ -1712,14 +1745,14 @@
   margin-bottom: 0;
   font-size: 16px;
   font-weight: 600;
-  color: #0D295B;
+  color: #0d295b;
 }
 .acd-year-modal .grade-listing-outer .grade-listing-title .btn-block .all-btn {
   display: inline-flex;
   align-items: center;
   font-size: 12px;
   font-weight: 500;
-  color: #1E4690;
+  color: #1e4690;
   padding: 9px 20px;
   border-radius: 25px;
   border: none;
@@ -1729,7 +1762,7 @@
   margin-right: 7px;
 }
 .acd-year-modal .grade-tab-cover {
-  border: 1px solid #E8EEF7;
+  border: 1px solid #e8eef7;
   border-radius: 10px;
   padding: 0 20px;
   margin-bottom: 15px;
@@ -1742,7 +1775,7 @@
 .acd-year-modal .grade-tab-cover .tab-btn-wrapper .tab-title {
   font-size: 16px;
   font-weight: 600;
-  color: #0D295B;
+  color: #0d295b;
   padding-right: 15px;
 }
 .acd-year-modal .grade-tab-cover .tab-btn-wrapper .btn-right-block {
@@ -1752,20 +1785,20 @@
   margin-right: 10px;
   display: flex;
   border-radius: 30px;
-  background-color: #E8EFFB;
+  background-color: #e8effb;
   align-items: center;
 }
 .acd-year-modal .grade-tab-cover .tab-btn-wrapper .btn-right-block .fee-block .fee-label {
   padding: 2px 14px;
-  color: #1E4690;
+  color: #1e4690;
   font-size: 14px;
 }
 .acd-year-modal .grade-tab-cover .tab-btn-wrapper .btn-right-block .fee-block .fee-amt {
-  border-left: solid 1px #C5D1E5;
+  border-left: solid 1px #c5d1e5;
   padding: 0 11px;
   min-width: 70px;
   height: 44px;
-  color: #0C234C;
+  color: #0c234c;
   font-size: 14px;
   display: inline-flex;
   align-items: center;
@@ -1778,7 +1811,7 @@
   align-items: center;
   font-size: 12px;
   font-weight: 500;
-  color: #B55D6A;
+  color: #b55d6a;
   padding: 9px 20px;
   border: none;
   background-color: #fff;
@@ -1792,7 +1825,7 @@
   align-items: center;
   font-size: 12px;
   font-weight: 500;
-  color: #1E4690;
+  color: #1e4690;
   padding: 9px 20px;
   border-radius: 25px;
   border: none;
@@ -1805,7 +1838,7 @@
   display: none;
 }
 .acd-year-modal .grade-tab-cover .tab-btn-wrapper .btn-right-block .upgrade-dropdown .dropdown-menu {
-  border: 1px solid #E5E5FA;
+  border: 1px solid #e5e5fa;
   border-radius: 10px;
   padding: 11px;
   max-height: 250px;
@@ -1818,10 +1851,10 @@
   width: 2px;
 }
 .acd-year-modal .grade-tab-cover .tab-btn-wrapper .btn-right-block .upgrade-dropdown .dropdown-menu::-webkit-scrollbar-track {
-  background: #EEEEEE;
+  background: #eeeeee;
 }
 .acd-year-modal .grade-tab-cover .tab-btn-wrapper .btn-right-block .upgrade-dropdown .dropdown-menu::-webkit-scrollbar-thumb {
-  background: #6E7C97;
+  background: #6e7c97;
 }
 .acd-year-modal .grade-tab-cover .tab-btn-wrapper .btn-right-block .upgrade-dropdown .dropdown-menu li {
   margin-bottom: 2px;
@@ -1835,7 +1868,7 @@
 }
 .acd-year-modal .grade-tab-cover .tab-btn-wrapper .btn-right-block .upgrade-dropdown .dropdown-menu .dropdown-item:hover {
   background: linear-gradient(90deg, rgba(187, 31, 54, 0.19) 0%, rgba(187, 31, 54, 0.057) 100%);
-  color: #BC2036;
+  color: #bc2036;
 }
 .acd-year-modal .grade-tab-cover .tab-btn-wrapper .btn-right-block .arw-btn {
   border: none;
@@ -1852,7 +1885,7 @@
   height: 100%;
   padding: 15px 20px;
   border-radius: 8px;
-  background-color: #E8EFFB;
+  background-color: #e8effb;
 }
 .acd-year-modal .grade-tab-cover .tab-body-item .grade-det-card p {
   font-size: 14px;
@@ -1862,7 +1895,7 @@
 .acd-year-modal .grade-tab-cover .tab-body-item .grade-det-card h4 {
   font-size: 14px;
   font-weight: 500;
-  color: #1E4690;
+  color: #1e4690;
   margin-bottom: 0;
 }
 
@@ -1877,7 +1910,7 @@
 .academic-upggrade-modal .modal-search-block .modal-search-inner {
   display: flex;
   align-items: center;
-  background-color: #F9FBFF;
+  background-color: #f9fbff;
   border-radius: 20px;
   padding: 15px;
   width: fit-content;
@@ -1890,7 +1923,7 @@
   height: 48px;
   border-radius: 30px;
   outline: 0;
-  border: 1px solid #E8E6FE;
+  border: 1px solid #e8e6fe;
   background: #fff url(../img/search.svg) no-repeat 15px center;
   padding: 10px 15px 10px 50px;
   box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.0901960784);
@@ -1904,7 +1937,7 @@
   color: #b8cef5;
 }
 .academic-upggrade-modal .modal-search-block .modal-filter .filter-btn {
-  background-color: #E6EFFF;
+  background-color: #e6efff;
   border-radius: 22px;
   height: 45px;
   padding: 12px 20px;
@@ -1920,7 +1953,7 @@
   align-items: center;
 }
 .academic-upggrade-modal .select-items-outer .li-custom-chk .form-check-label {
-  color: #3D547C;
+  color: #3d547c;
   font-size: 15px;
   cursor: pointer;
 }
@@ -1932,7 +1965,7 @@
   border-radius: 3px;
   box-shadow: none;
   outline: none;
-  border: solid 1px #CAC7EE;
+  border: solid 1px #cac7ee;
   cursor: pointer;
 }
 .academic-upggrade-modal .select-items-outer .li-custom-chk .form-check-input:checked {
@@ -1952,7 +1985,7 @@
   width: 100%;
   height: 100%;
   border-radius: 20px;
-  border: 1px solid #C3CAF7;
+  border: 1px solid #c3caf7;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -1969,7 +2002,7 @@
   object-fit: cover;
 }
 .academic-upggrade-modal .select-items-outer .select-card-cover .select-card-col .select-card-item .img-block p {
-  color: #0D295B;
+  color: #0d295b;
   font-size: 14px;
   margin: 0;
 }
@@ -1983,7 +2016,7 @@
   }
 }
 .add-role-modal .role-outer-block {
-  border-bottom: solid 1px #EEF2F9;
+  border-bottom: solid 1px #eef2f9;
   padding-bottom: 20px;
   margin-bottom: 15px;
 }
@@ -1997,25 +2030,25 @@
   }
 }
 .add-role-modal .role-outer-block .input-wrap input {
-  color: #0D295B;
+  color: #0d295b;
 }
 .add-role-modal .role-tab-cover .custom-switch {
   margin-bottom: 0;
 }
 .add-role-modal .role-tab-cover .custom-switch .form-check-input {
   box-shadow: none;
-  background-color: #C2CCDA;
+  background-color: #c2ccda;
   background-image: url("../img/switch-close.svg");
   outline: none;
   border: none;
 }
 .add-role-modal .role-tab-cover .custom-switch .form-check-input:checked {
-  background-color: #BC2036;
+  background-color: #bc2036;
   background-image: url("../img/switch-chk.svg");
 }
 .add-role-modal .role-tab-cover .role-tab-item {
   width: 100%;
-  background-color: #EEF2F9;
+  background-color: #eef2f9;
   border-radius: 20px;
   margin-bottom: 5px;
 }
@@ -2028,7 +2061,7 @@
 .add-role-modal .role-tab-cover .role-tab-item .role-tab-header h4 {
   font-family: "Raleway", sans-serif;
   font-size: 19px;
-  color: #0D295B;
+  color: #0d295b;
   font-weight: 600;
   margin-bottom: 0;
 }
@@ -2124,7 +2157,7 @@
   margin-bottom: 0;
   font-size: 15px;
   font-weight: 500;
-  color: #0D295B;
+  color: #0d295b;
 }
 @media (max-width: 1679px) {
   .add-role-modal .role-tab-cover .role-tab-item .role-body-item .role-item-col .role-item-card p {
@@ -2147,7 +2180,7 @@
   width: 100%;
   font-size: 23px;
   font-weight: 700;
-  color: #0D295B;
+  color: #0d295b;
   font-family: "Raleway", sans-serif;
   margin-bottom: 10px;
 }
@@ -2169,6 +2202,151 @@
   border-bottom: 0;
   padding: 0;
   margin: 0 0 10px 0;
+}
+
+.slct-form-block {
+  padding: 50px 0 0 20px;
+}
+.slct-form-block .li-custom-chk {
+  display: flex;
+  align-items: center;
+  padding: 0;
+  margin: 0;
+}
+.slct-form-block .li-custom-chk .form-check-label {
+  color: #3d547c;
+  font-size: 15px;
+  cursor: pointer;
+}
+.slct-form-block .li-custom-chk .form-check-input {
+  margin-top: -2px;
+  margin-right: 8px;
+  width: 20px;
+  height: 20px;
+  border-radius: 3px;
+  box-shadow: none;
+  outline: none;
+  border: solid 1px #cac7ee;
+  cursor: pointer;
+}
+.slct-form-block .li-custom-chk .form-check-input:checked {
+  background-color: #fff;
+}
+.slct-form-block .li-custom-chk .form-check-input:checked[type=checkbox] {
+  background-size: 12px;
+  background-image: url("../img/chk-red.svg");
+}
+.slct-form-block .li-custom-chk .form-check-label {
+  font-size: 14px;
+  color: #4f4d5f;
+}
+
+.payment-details-modal .input-wrap.input-group {
+  flex-wrap: nowrap !important;
+}
+.payment-details-modal .input-wrap.input-group .input-group-text {
+  border-radius: 30px 0 0 30px;
+  padding: 0 20px;
+  background-color: transparent;
+}
+.payment-details-modal .input-wrap.input-group input {
+  width: auto;
+}
+.payment-details-modal .input-wrap.input-group .form-control {
+  outline: 0;
+  box-shadow: none;
+}
+.payment-details-modal .label-switch-wrap {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.payment-details-modal .label-switch-wrap .field-outer-wrap {
+  display: flex;
+  background: #c2ccda;
+  border-radius: 30px;
+  margin: -10px 0 0 0;
+}
+.payment-details-modal .label-switch-wrap .field-outer-wrap .field-wrap {
+  margin: 0;
+  padding: 0;
+}
+.payment-details-modal .label-switch-wrap .field-outer-wrap .field-wrap .form-check .form-check-label {
+  height: 28px;
+  padding: 0;
+  background: #c2ccda;
+  border: 0px;
+  gap: 0;
+  padding: 0 10px;
+  position: relative;
+  z-index: 1;
+  cursor: pointer;
+}
+.payment-details-modal .label-switch-wrap .field-outer-wrap .field-wrap .form-check .form-check-label .checkmark {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+  border-radius: 30px;
+  border: 0;
+  z-index: -1;
+}
+.payment-details-modal .label-switch-wrap .field-outer-wrap .field-wrap .form-check .form-check-label .checkmark:after {
+  width: 100%;
+  height: 100%;
+  border-radius: 30px;
+  border: 0;
+}
+.payment-details-modal .label-switch-wrap .field-outer-wrap .field-wrap .form-check .form-check-label .form-check-input:checked ~ .name {
+  color: #fff !important;
+}
+.payment-details-modal .label-switch-wrap .field-outer-wrap .field-wrap .form-check .form-check-label .name {
+  font-size: 10px;
+  color: #4f4d5f;
+}
+.payment-details-modal .add-adress-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 0 15px 0;
+}
+.payment-details-modal .add-adress-wrap .subtitle {
+  font-size: 16px;
+  color: #1e4690;
+  font-weight: 500;
+  font-family: "Raleway", sans-serif;
+}
+.payment-details-modal .row-align + .row-align {
+  margin-top: 10px;
+}
+.payment-details-modal .charge-detail-wrap {
+  position: relative;
+  margin-bottom: 20px;
+  background: #e3ebfa;
+  border-radius: 10px;
+  padding: 10px 20px 15px 20px;
+}
+.payment-details-modal .charge-detail-wrap .close-btn {
+  width: 29px;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+.payment-details-modal .charge-detail-wrap .field-wrap {
+  padding: 0;
+}
+.payment-details-modal .charge-detail-wrap .input-wrap.input-group {
+  flex-wrap: nowrap !important;
+}
+.payment-details-modal .charge-detail-wrap .input-wrap.input-group .input-group-text {
+  border-radius: 30px 0 0 30px;
+  padding: 0 20px;
+  background-color: #fff;
+}
+.payment-details-modal .charge-detail-wrap .input-wrap.input-group input {
+  width: auto;
+  outline: 0;
+  box-shadow: none;
 }
 
 /*# sourceMappingURL=popup.css.map */
