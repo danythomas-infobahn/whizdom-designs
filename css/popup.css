@@ -914,6 +914,7 @@
   outline: none;
   background-color: #D5DFF1;
   border-color: rgba(12, 35, 76, 0.1215686275);
+  padding-left: 20px;
 }
 .student-popup-wrap .right-box-wrap .content-wrap .amt-blk .input-group .form-control:focus {
   box-shadow: none;
@@ -1145,6 +1146,7 @@
   display: flex;
   align-items: center;
   gap: 10px;
+  margin-right: 20px;
 }
 .student-accordian .custom-item .custom-header .acc-header-wrap .left-wrap .field-wrap {
   width: 311px;
