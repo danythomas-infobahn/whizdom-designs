@@ -1,0 +1,41 @@
+@import "partials";
+.my-accont-head-wrap{
+    .listing{ display: flex; margin: 0; padding: 0;  list-style-type: none;
+        li{ font-size: 16px; color: rgba(13, 41, 91, 0.5); font-family:$ralewayFont; font-weight: 700; margin: 0; padding: 0; padding: 0 30px;
+            a{color: rgba(13, 41, 91, 0.5); position: relative; 
+                &:before{position: absolute; inset: auto 0 -29px 0; height: 1px; background: rgba(13, 41, 91, 1); content: ''; opacity: 0;}
+                &:hover{color: rgba(13, 41, 91, 1);}
+                &.active{color: rgba(13, 41, 91, 1);
+                    &:before{opacity: 1;}
+                }
+            }
+        }
+    }
+}
+
+.my-account-content-wrap{ background:#FFFFFF; border-radius: 11px; padding: 25px;margin: 20px 0 0 0;
+    .account-details-wrap{ display: flex;  
+        .left-wrap{ width: 515px; border-radius: 18px; border: 1px solid #D5E5EF; padding: 36px;
+            .my-ac-head-wrap{ display: flex; align-items: center; border-bottom: 1px solid rgba(30, 70, 144, 0.21); padding-bottom: 35px; margin-bottom: 35px;
+                .img{width: 94px; height: 94px;
+                    img{width: 94px; height: 94px; object-fit: cover; border-radius: 50%;}
+                }
+                .content-wrap{ padding: 0 0 0 30px;
+                    .name{ font-size: 23px; color: #35475E; font-weight: 600; font-family: $ralewayFont;}
+                    .des{font-size: 13px; color: #35475E; font-weight:500; font-family: $ralewayFont;}
+                }
+            }
+            .my-ac-detail-wrap{
+                .listing{display: flex; margin: 0; padding: 0;  list-style-type: none;
+                    li{
+                        .label{font-size: 16px; color: #0D295B; font-weight: 500; opacity: .5; padding: 0 0 10px 0;}
+                        .value{font-size: 16px; color: #0D295B; font-weight: 600; }
+                        &.li-first{ width: 70%;}
+                        &.li-second{width: 30%;}
+                    }
+                }
+            }
+        }
+        .right-wrap{ flex: 1;}
+    }
+}
