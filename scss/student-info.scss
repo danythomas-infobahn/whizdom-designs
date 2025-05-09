@@ -80,7 +80,8 @@
                                         .in-parent-wrap{
                                             padding:0;
                                             padding-right: 10px;
-                                            min-width: 220px;
+                                            max-width: 220px;
+                                            width: 100%;
                                         }
                                         .field-wrap{
                                             &.auto{
@@ -146,6 +147,24 @@
                                 }
                             }
                         }
+                    }
+                }
+                .linked-student-wrp{
+                    padding-left: 0;
+                    padding-right: 0;
+                    display: flex;
+                    flex-direction: column;
+                    .student-accordian {
+                        .custom-item {
+                            border: 1px solid #C9D4EA;
+                            background-color: #fff;
+                            .custom-header{
+                                background-color: #fff;
+                            }
+                        }
+                    }
+                    .grand-total-wrap{
+                        margin-top: auto;
                     }
                 }
             }
