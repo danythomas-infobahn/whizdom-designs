@@ -13,232 +13,308 @@
   background-color: rgba(116, 147, 166, 0.15);
   border-radius: 10px;
   margin-bottom: 15px;
-  padding: 5px; }
-  @media (max-width: 400px) {
-    .sec-tab-btn-cover {
-      justify-content: space-between;
-      display: flex; } }
+  padding: 5px;
+}
+@media (max-width: 400px) {
+  .sec-tab-btn-cover {
+    justify-content: space-between;
+    display: flex;
+  }
+}
+.sec-tab-btn-cover .sec-tab-btn {
+  text-align: center;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 20px;
+  font-size: 16px;
+  color: rgba(0, 0, 0, 0.8);
+  border-radius: 14px;
+  transition: 0.3s;
+  height: 55px;
+  width: 215px;
+  background-color: transparent;
+  border: none;
+}
+@media (max-width: 1679px) {
   .sec-tab-btn-cover .sec-tab-btn {
-    text-align: center;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    padding: 12px 20px;
-    font-size: 16px;
-    color: #000000CC;
-    border-radius: 14px;
-    transition: .3s;
-    height: 55px;
-    width: 215px;
-    background-color: transparent;
-    border: none; }
-    @media (max-width: 1679px) {
-      .sec-tab-btn-cover .sec-tab-btn {
-        height: 50px;
-        width: 170px;
-        font-size: 14px; } }
-    @media (max-width: 1480px) {
-      .sec-tab-btn-cover .sec-tab-btn {
-        height: 46px;
-        width: 150px;
-        border-radius: 12px; } }
-    @media (max-width: 1199px) {
-      .sec-tab-btn-cover .sec-tab-btn {
-        height: 42px;
-        width: 130px; } }
-    @media (max-width: 767px) {
-      .sec-tab-btn-cover .sec-tab-btn {
-        height: auto;
-        width: 130px;
-        padding: 10px 20px; } }
-    @media (max-width: 400px) {
-      .sec-tab-btn-cover .sec-tab-btn {
-        width: 49%; } }
-    .sec-tab-btn-cover .sec-tab-btn.active, .sec-tab-btn-cover .sec-tab-btn:hover {
-      background-color: #fff; }
+    height: 50px;
+    width: 170px;
+    font-size: 14px;
+  }
+}
+@media (max-width: 1480px) {
+  .sec-tab-btn-cover .sec-tab-btn {
+    height: 46px;
+    width: 150px;
+    border-radius: 12px;
+  }
+}
+@media (max-width: 1199px) {
+  .sec-tab-btn-cover .sec-tab-btn {
+    height: 42px;
+    width: 130px;
+  }
+}
+@media (max-width: 767px) {
+  .sec-tab-btn-cover .sec-tab-btn {
+    height: auto;
+    width: 130px;
+    padding: 10px 20px;
+  }
+}
+@media (max-width: 400px) {
+  .sec-tab-btn-cover .sec-tab-btn {
+    width: 49%;
+  }
+}
+.sec-tab-btn-cover .sec-tab-btn.active, .sec-tab-btn-cover .sec-tab-btn:hover {
+  background-color: #fff;
+}
 
 .grades-wrapper {
-  padding: 90px 70px 40px; }
-  .grades-wrapper .grades-col {
-    margin-bottom: 30px; }
-  .grades-wrapper .grades-card {
-    align-items: center;
-    border: 1px solid #C2DAE8;
-    border-radius: 20px;
-    height: 100%;
-    width: 100%;
-    padding: 25px; }
-    .grades-wrapper .grades-card .icon {
-      margin-right: 15px;
-      flex-shrink: 0;
-      width: 35px;
-      height: 35px;
-      border-radius: 50%;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      background-color: #D6E5FF; }
-    .grades-wrapper .grades-card .grd-label {
-      font-weight: 500;
-      color: #0D295B;
-      font-size: 14px; }
+  padding: 90px 70px 40px;
+}
+.grades-wrapper .grades-col {
+  margin-bottom: 30px;
+}
+.grades-wrapper .grades-card {
+  align-items: center;
+  border: 1px solid #C2DAE8;
+  border-radius: 20px;
+  height: 100%;
+  width: 100%;
+  padding: 25px;
+}
+.grades-wrapper .grades-card .icon {
+  margin-right: 15px;
+  flex-shrink: 0;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #D6E5FF;
+}
+.grades-wrapper .grades-card .grd-label {
+  font-weight: 500;
+  color: #0D295B;
+  font-size: 14px;
+}
 
 .years-wrapper {
-  padding: 50px 45px 40px; }
-  @media (max-width: 1679px) {
-    .years-wrapper {
-      padding: 35px 30px 30px; } }
-  @media (max-width: 1679px) {
-    .years-wrapper {
-      padding: 30px 25px; } }
-  @media (max-width: 579px) {
-    .years-wrapper {
-      padding: 20px 15px; } }
+  padding: 50px 45px 40px;
+}
+@media (max-width: 1679px) {
+  .years-wrapper {
+    padding: 35px 30px 30px;
+  }
+}
+@media (max-width: 1679px) {
+  .years-wrapper {
+    padding: 30px 25px;
+  }
+}
+@media (max-width: 579px) {
+  .years-wrapper {
+    padding: 20px 15px;
+  }
+}
 
 .years-col {
-  margin-bottom: 25px; }
+  margin-bottom: 25px;
+}
+.years-col .years-card {
+  border: 1px solid #C2DAE8;
+  border-radius: 20px;
+  height: 100%;
+  width: 100%;
+  padding: 15px 20px;
+}
+@media (max-width: 1480px) {
   .years-col .years-card {
-    border: 1px solid #C2DAE8;
-    border-radius: 20px;
-    height: 100%;
-    width: 100%;
-    padding: 15px 20px; }
-    @media (max-width: 1480px) {
-      .years-col .years-card {
-        padding: 15px; } }
-    .years-col .years-card .card-title-block {
-      margin-bottom: 15px; }
-      .years-col .years-card .card-title-block .left-block {
-        align-items: center; }
-        .years-col .years-card .card-title-block .left-block .icon {
-          margin-right: 15px;
-          flex-shrink: 0;
-          width: 35px;
-          height: 35px;
-          border-radius: 50%;
-          display: inline-flex;
-          align-items: center;
-          justify-content: center;
-          background-color: #D6E5FF; }
-        .years-col .years-card .card-title-block .left-block .grd-label {
-          font-weight: 500;
-          color: #0D295B;
-          font-size: 19px; }
-          @media (max-width: 1679px) {
-            .years-col .years-card .card-title-block .left-block .grd-label {
-              font-size: 16px; } }
-          @media (max-width: 1480px) {
-            .years-col .years-card .card-title-block .left-block .grd-label {
-              font-size: 15px; } }
-      .years-col .years-card .card-title-block .right-block {
-        margin-left: auto; }
-        .years-col .years-card .card-title-block .right-block .dropdown-btn {
-          outline: none;
-          border: none;
-          padding: 2px 3px; }
-          .years-col .years-card .card-title-block .right-block .dropdown-btn::after {
-            display: none; }
-        .years-col .years-card .card-title-block .right-block .cntrl-btn {
-          display: inline-flex;
-          align-items: center;
-          justify-content: center;
-          background-color: #ECF3FF;
-          border-radius: 50%;
-          width: 33px;
-          height: 33px;
-          padding: 0;
-          border: none; }
-        .years-col .years-card .card-title-block .right-block .dropdown-menu {
-          border-color: #C2DAE8;
-          border-radius: 12px; }
-        .years-col .years-card .card-title-block .right-block .dropdown-item {
-          color: #0D295B;
-          font-size: 14px; }
-          @media (max-width: 1679px) {
-            .years-col .years-card .card-title-block .right-block .dropdown-item {
-              font-size: 13px; } }
-    .years-col .years-card .date-cover {
-      margin-bottom: 18px; }
-      @media (max-width: 1679px) {
-        .years-col .years-card .date-cover {
-          margin-bottom: 15px; } }
-      .years-col .years-card .date-cover .date-block {
-        width: 50%;
-        padding-right: 10px; }
-        .years-col .years-card .date-cover .date-block p {
-          color: rgba(13, 41, 91, 0.5);
-          font-size: 13px;
-          margin-bottom: 3px; }
-          @media (max-width: 1679px) {
-            .years-col .years-card .date-cover .date-block p {
-              font-size: 12px; } }
-        .years-col .years-card .date-cover .date-block h4 {
-          margin-bottom: 0;
-          font-size: 14px;
-          color: #0D295B; }
-          @media (max-width: 1679px) {
-            .years-col .years-card .date-cover .date-block h4 {
-              font-size: 13px; } }
-    .years-col .years-card .bottom-block {
-      border-top: 1px solid #D5E5EF;
-      padding-top: 12px;
-      align-items: center; }
-      @media (max-width: 1441px) {
-        .years-col .years-card .bottom-block {
-          padding-top: 10px; } }
-      .years-col .years-card .bottom-block .label-block {
-        font-size: 14px;
-        color: #0D295B;
-        font-weight: 600;
-        padding-right: 10px; }
-        @media (max-width: 1679px) {
-          .years-col .years-card .bottom-block .label-block {
-            font-size: 13px; } }
-        @media (max-width: 1441px) {
-          .years-col .years-card .bottom-block .label-block {
-            font-size: 12px; } }
-      .years-col .years-card .bottom-block .usr-img-block {
-        margin-left: auto;
-        display: flex;
-        align-items: center; }
-        .years-col .years-card .bottom-block .usr-img-block .img-block {
-          margin-left: -8px; }
-          .years-col .years-card .bottom-block .usr-img-block .img-block img {
-            width: 35px;
-            height: 35px;
-            border-radius: 50%;
-            object-fit: cover;
-            border: solid 3px #fff; }
-            @media (max-width: 1679px) {
-              .years-col .years-card .bottom-block .usr-img-block .img-block img {
-                width: 32px;
-                height: 32px; } }
-            @media (max-width: 1441px) {
-              .years-col .years-card .bottom-block .usr-img-block .img-block img {
-                width: 30px;
-                height: 30px; } }
-        .years-col .years-card .bottom-block .usr-img-block .num-block {
-          border: solid 3px #fff;
-          font-size: 13px;
-          color: #3159A0;
-          font-weight: 500;
-          background-color: #E1ECFF;
-          border-radius: 30px;
-          display: inline-flex;
-          align-items: center;
-          justify-content: center;
-          height: 35px;
-          padding: 5px 18px;
-          margin-left: -8px; }
-          @media (max-width: 1679px) {
-            .years-col .years-card .bottom-block .usr-img-block .num-block {
-              height: 32px;
-              padding: 5px 14px;
-              font-size: 12px; } }
-          @media (max-width: 1441px) {
-            .years-col .years-card .bottom-block .usr-img-block .num-block {
-              height: 32px;
-              padding: 4px 8px;
-              font-size: 12px; } }
-
-/*# sourceMappingURL=academic.css.map */
+    padding: 15px;
+  }
+}
+.years-col .years-card .card-title-block {
+  margin-bottom: 15px;
+}
+.years-col .years-card .card-title-block .left-block {
+  align-items: center;
+}
+.years-col .years-card .card-title-block .left-block .icon {
+  margin-right: 15px;
+  flex-shrink: 0;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #D6E5FF;
+}
+.years-col .years-card .card-title-block .left-block .grd-label {
+  font-weight: 500;
+  color: #0D295B;
+  font-size: 19px;
+}
+@media (max-width: 1679px) {
+  .years-col .years-card .card-title-block .left-block .grd-label {
+    font-size: 16px;
+  }
+}
+@media (max-width: 1480px) {
+  .years-col .years-card .card-title-block .left-block .grd-label {
+    font-size: 15px;
+  }
+}
+.years-col .years-card .card-title-block .right-block {
+  margin-left: auto;
+}
+.years-col .years-card .card-title-block .right-block .dropdown-btn {
+  outline: none;
+  border: none;
+  padding: 2px 3px;
+}
+.years-col .years-card .card-title-block .right-block .dropdown-btn::after {
+  display: none;
+}
+.years-col .years-card .card-title-block .right-block .cntrl-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ECF3FF;
+  border-radius: 50%;
+  width: 33px;
+  height: 33px;
+  padding: 0;
+  border: none;
+}
+.years-col .years-card .card-title-block .right-block .dropdown-menu {
+  border-color: #C2DAE8;
+  border-radius: 12px;
+}
+.years-col .years-card .card-title-block .right-block .dropdown-item {
+  color: #0D295B;
+  font-size: 14px;
+}
+@media (max-width: 1679px) {
+  .years-col .years-card .card-title-block .right-block .dropdown-item {
+    font-size: 13px;
+  }
+}
+.years-col .years-card .date-cover {
+  margin-bottom: 18px;
+}
+@media (max-width: 1679px) {
+  .years-col .years-card .date-cover {
+    margin-bottom: 15px;
+  }
+}
+.years-col .years-card .date-cover .date-block {
+  width: 50%;
+  padding-right: 10px;
+}
+.years-col .years-card .date-cover .date-block p {
+  color: rgba(13, 41, 91, 0.5);
+  font-size: 13px;
+  margin-bottom: 3px;
+}
+@media (max-width: 1679px) {
+  .years-col .years-card .date-cover .date-block p {
+    font-size: 12px;
+  }
+}
+.years-col .years-card .date-cover .date-block h4 {
+  margin-bottom: 0;
+  font-size: 14px;
+  color: #0D295B;
+}
+@media (max-width: 1679px) {
+  .years-col .years-card .date-cover .date-block h4 {
+    font-size: 13px;
+  }
+}
+.years-col .years-card .bottom-block {
+  border-top: 1px solid #D5E5EF;
+  padding-top: 12px;
+  align-items: center;
+}
+@media (max-width: 1441px) {
+  .years-col .years-card .bottom-block {
+    padding-top: 10px;
+  }
+}
+.years-col .years-card .bottom-block .label-block {
+  font-size: 14px;
+  color: #0D295B;
+  font-weight: 600;
+  padding-right: 10px;
+}
+@media (max-width: 1679px) {
+  .years-col .years-card .bottom-block .label-block {
+    font-size: 13px;
+  }
+}
+@media (max-width: 1441px) {
+  .years-col .years-card .bottom-block .label-block {
+    font-size: 12px;
+  }
+}
+.years-col .years-card .bottom-block .usr-img-block {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+}
+.years-col .years-card .bottom-block .usr-img-block .img-block {
+  margin-left: -8px;
+}
+.years-col .years-card .bottom-block .usr-img-block .img-block img {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border: solid 3px #fff;
+}
+@media (max-width: 1679px) {
+  .years-col .years-card .bottom-block .usr-img-block .img-block img {
+    width: 32px;
+    height: 32px;
+  }
+}
+@media (max-width: 1441px) {
+  .years-col .years-card .bottom-block .usr-img-block .img-block img {
+    width: 30px;
+    height: 30px;
+  }
+}
+.years-col .years-card .bottom-block .usr-img-block .num-block {
+  border: solid 3px #fff;
+  font-size: 13px;
+  color: #3159A0;
+  font-weight: 500;
+  background-color: #E1ECFF;
+  border-radius: 30px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 35px;
+  padding: 5px 18px;
+  margin-left: -8px;
+}
+@media (max-width: 1679px) {
+  .years-col .years-card .bottom-block .usr-img-block .num-block {
+    height: 32px;
+    padding: 5px 14px;
+    font-size: 12px;
+  }
+}
+@media (max-width: 1441px) {
+  .years-col .years-card .bottom-block .usr-img-block .num-block {
+    height: 32px;
+    padding: 4px 8px;
+    font-size: 12px;
+  }
+}
