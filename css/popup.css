@@ -946,6 +946,7 @@
 .student-popup-wrap .right-box-wrap .content-wrap .in-parent-wrap .img {
   width: 35px;
   height: 35px;
+  margin-right: 10px;
 }
 .student-popup-wrap .right-box-wrap .content-wrap .in-parent-wrap .img img {
   width: 100%;
@@ -1331,6 +1332,11 @@
   font-size: 14px;
   color: #4f4d5f;
   padding: 0 20px;
+}
+@media (max-width: 1679px) {
+  .student-accordian .custom-item .custom-header .acc-header-wrap .right-wrap .box-num-wrap .num {
+    font-size: 12px;
+  }
 }
 .student-accordian .custom-item .custom-header .acc-header-wrap .right-wrap .acc-arrow {
   width: 40px;
