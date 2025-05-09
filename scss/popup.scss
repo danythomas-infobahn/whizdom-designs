@@ -110,6 +110,12 @@
         padding: 10px 23px;
         border-radius: 20px;
         outline: 0;
+        &.pmt-history{
+            background: #b9d0fb;
+            .img{
+                margin-right: 8px;
+            }
+        }
         .img {
             width: 12px;
             img {
@@ -672,7 +678,81 @@
                 height: calc(100vh - 400px);
             }
         }
-
+        .edit-donation-blk{
+            background: #eef2f9;
+            border-radius: 20px;
+            display: flex;
+            flex-wrap: wrap;
+            padding: 23px 27px;
+            .left-sec{
+                max-width: 495px;
+                width: 100%;
+                display: flex;
+                .title-inp{
+                    max-width: 260px;
+                    border-radius: 30px;
+                    height: 52px;
+                }
+                .input-group{
+                    max-width: 223px;
+                    margin-left: 10px;
+                    .input-group-text{
+                        width: 88px;
+                        border-radius: 30px 0 0 30px;
+                        background-color: #fff;
+                        color: #1e469045;
+                        font-size: 14px;
+                        padding-left: 22px;
+                        .exchange{
+                            margin-left: auto;
+                            color: #0C234C;
+                        }
+                    }
+                    .form-control{
+                        border-radius: 0px 30px 30px 0px;
+                        height: 52px;
+                        box-shadow: none;
+                        outline: none;
+                        &:focus{
+                            box-shadow: none;
+                            outline: none;
+                            border-color: #0C234C1F;
+                        }
+                    }
+                }
+            }
+            .add-link-wrap{
+                align-items: center;
+                margin-left: auto;
+            }
+            .link{
+                &.pmt-history{
+                    background: #b9d0fb;
+                    .img{
+                        margin-right: 8px;
+                    }
+                }
+            }
+            .btn-update{
+                padding: 0;
+                width: 40px;
+                height: 40px;
+                border-radius: 50%;
+                border: 1px solid #87C389;
+                background-color: #fff;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                align-self: center;
+                margin-left: 27px;
+                &:hover{
+                    background-color: #87C389;
+                    img{
+                        filter: brightness(20.5);
+                    }
+                }
+            }
+        }
         .content-wrap {
             padding: 50px;
             // overflow: auto;
@@ -786,6 +866,14 @@
                 align-items: center;
                 position: relative;
                 background: #fff;
+                &.updated{
+                    background-color: #d5dff1;
+                    max-width: 260px;
+
+                    .name{
+                        text-decoration: none;
+                    }
+                }
                 .plus {
                     position: absolute;
                     right: -50px;
@@ -816,6 +904,47 @@
                         list-style: none;
                         img {
                             width: 33px;
+                        }
+                    }
+                }
+            }
+            .amt-blk{
+                display: flex;
+                max-width: 300px;
+                margin-right: 20px;
+                .input-group{
+                    max-width: 148px;
+                    margin-left: 10px;
+                    &:first-child{
+                        margin-left: 0px;
+                    }
+                    .input-group-text{
+                        width: 68px;
+                        border-radius: 30px 0 0 30px;
+                        background-color: #D5DFF1;
+                        color: #1e469045;
+                        font-size: 14px;
+                        padding-left: 22px;
+                        position: relative;
+                        .exchange{
+                            margin-left: auto;
+                            color: #0C234C;
+                            position: absolute;
+                            left: 70px;
+                            z-index: 9;
+                        }
+                    }
+                    .form-control{
+                        border-radius: 0px 30px 30px 0px;
+                        height: 52px;
+                        box-shadow: none;
+                        outline: none;
+                        background-color: #D5DFF1;
+                        border-color: #0C234C1F;
+                        &:focus{
+                            box-shadow: none;
+                            outline: none;
+                            border-color: #0C234C1F;
                         }
                     }
                 }
@@ -967,6 +1096,10 @@
             color: #1e4690;
             font-weight: 500;
         }
+        &.no-border{
+            padding-bottom: 0px;
+            border: 0px;
+        }
     }
     .label-wrap {
         display: flex;
@@ -1064,6 +1197,9 @@
                     .field-wrap {
                         width: 311px;
                         padding: 0;
+                        &.auto{
+                            max-width: 260px;
+                        }
                     }
                     .grade-wrap {
                         background: #d8e2f3;
@@ -1249,6 +1385,24 @@
         }
         &.custom-item {
             margin-top: 15px;
+        }
+    }
+    &.donation-acc{
+        .custom-item {
+            .custom-body {
+                .custom-body-conent {
+                    .payment-info-wrap{
+                    padding-top: 0;
+                    .add-section-wrap{
+                        .add-title-wrap{
+                            border: none;
+                            padding-bottom: 0;
+                            margin-bottom: 17px;
+                        }
+                    }
+                    }
+                }
+            }
         }
     }
 }

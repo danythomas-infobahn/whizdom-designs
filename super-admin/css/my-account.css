@@ -1,0 +1,116 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap");
+/*** all Mobile Screen (iphone 6,7,8) ***/
+/*** all Mobile Screen (iphone 6,7,8) ***/
+/*** mobile Landscape Size ***/
+/*** medium devices (tablets, less than 992px) ***/
+/*** iPad in landscape ***/
+/**** smaller than desktop 1200 (devices and browsers) ***/
+/*** laptop with MDPI (medium density per inch) resolution ***/
+/*** SP developers resolution ***/
+/*** laptop with HiDPI (High Dots Per Inch) resolution ***/
+/*** WSXGA (Wide Super Extended Graphics Array) resolution ***/
+.header-white-wrap .button-wrap .btn.edit-btn {
+  width: 33px;
+  height: 33px; }
+
+.my-account-wrap {
+  height: calc(100vh - 200px);
+  padding: 25px; }
+  .my-account-wrap .my-account-cover {
+    max-width: 830px;
+    border: 1px solid #D5E5EF;
+    margin: 0 auto;
+    padding: 30px 50px; }
+    .my-account-wrap .my-account-cover .det-top-block {
+      display: flex;
+      align-items: center;
+      border-bottom: 1px solid #1E469036;
+      padding-bottom: 35px;
+      margin-bottom: 60px; }
+      .my-account-wrap .my-account-cover .det-top-block .img-block {
+        position: relative;
+        flex-shrink: 0; }
+        .my-account-wrap .my-account-cover .det-top-block .img-block .usr-img {
+          width: 95px;
+          height: 95px;
+          border-radius: 50%;
+          object-fit: cover; }
+        .my-account-wrap .my-account-cover .det-top-block .img-block .img-edit-btn {
+          width: 31px;
+          height: 31px;
+          border-radius: 50%;
+          padding: 0;
+          border: none;
+          display: inline-flex;
+          align-items: center;
+          justify-content: center;
+          bottom: 0;
+          right: 0;
+          position: absolute;
+          background-color: #fff;
+          box-shadow: 0px 2px 6px 4px #00000017; }
+      .my-account-wrap .my-account-cover .det-top-block .name-info {
+        color: #35475E;
+        font-family: "Raleway", sans-serif;
+        padding-left: 30px; }
+        .my-account-wrap .my-account-cover .det-top-block .name-info h4 {
+          font-size: 23px;
+          font-weight: 600;
+          margin-bottom: 5px; }
+        .my-account-wrap .my-account-cover .det-top-block .name-info p {
+          color: #35475E;
+          font-size: 13px;
+          font-weight: 500;
+          margin-bottom: 0; }
+    .my-account-wrap .my-account-cover .more-det-cover {
+      border-bottom: 1px solid #1E469036; }
+      .my-account-wrap .my-account-cover .more-det-cover .more-det-col {
+        margin-bottom: 50px; }
+        .my-account-wrap .my-account-cover .more-det-cover .more-det-col p {
+          font-weight: 500;
+          font-family: "Raleway", sans-serif;
+          margin-bottom: 10px;
+          color: rgba(13, 41, 91, 0.5); }
+        .my-account-wrap .my-account-cover .more-det-cover .more-det-col h5 {
+          margin-bottom: 0;
+          font-size: 16px;
+          font-weight: 600;
+          color: #0D295B; }
+    .my-account-wrap .my-account-cover .social-links-cover {
+      padding-top: 35px; }
+      .my-account-wrap .my-account-cover .social-links-cover h2 {
+        font-size: 20px;
+        font-weight: 700;
+        color: #0D295B;
+        margin-bottom: 25px;
+        font-family: "Raleway", sans-serif; }
+      .my-account-wrap .my-account-cover .social-links-cover .social-links-block {
+        margin-bottom: 10px; }
+        .my-account-wrap .my-account-cover .social-links-cover .social-links-block .social-links-card {
+          min-width: 50%;
+          display: inline-flex;
+          align-items: center;
+          border: 1px solid #E8E6FE;
+          border-radius: 30px;
+          padding: 6px; }
+          .my-account-wrap .my-account-cover .social-links-cover .social-links-block .social-links-card .icon {
+            margin-right: 25px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            flex-shrink: 0;
+            width: 34px;
+            height: 38px;
+            background-color: #F6F5F5; }
+          .my-account-wrap .my-account-cover .social-links-cover .social-links-block .social-links-card h5 {
+            text-decoration: underline;
+            padding-right: 40px;
+            margin-bottom: 0;
+            color: #0D295B;
+            font-size: 16px;
+            font-weight: 600; }
+            .my-account-wrap .my-account-cover .social-links-cover .social-links-block .social-links-card h5 a {
+              color: #0D295B; }
+
+/*# sourceMappingURL=my-account.css.map */

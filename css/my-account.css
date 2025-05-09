@@ -83,7 +83,8 @@
 .my-account-content-wrap .account-details-wrap .left-wrap .my-ac-head-wrap .img img {
   width: 94px;
   height: 94px;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
   border-radius: 50%;
 }
 .my-account-content-wrap .account-details-wrap .left-wrap .my-ac-head-wrap .content-wrap {
@@ -165,6 +166,7 @@
 }
 .my-account-content-wrap .account-details-wrap .right-wrap {
   flex: 1;
+<<<<<<< HEAD
 }
 .my-account-content-wrap .account-details-wrap .right-wrap .change-logo-wrap {
   border-radius: 12px;
@@ -257,3 +259,6 @@
 }
 
 /*# sourceMappingURL=my-account.css.map */
+=======
+}
+>>>>>>> 8af4e65fe6905eb97fbfd402059a2c5074f48b48
