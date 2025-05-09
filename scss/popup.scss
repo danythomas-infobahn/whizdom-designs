@@ -1638,6 +1638,31 @@
                 border-radius: 10px;
                 margin-bottom: 3px;
                 padding: 14px 20px;
+                display: flex;
+                .drag-block{
+                    margin-right: 10px;
+                    flex-shrink: 1;
+                    .darg-btn{
+                        border: none;
+                        width: 45px;
+                        height: 100%;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        border: none;
+                        background: #A6C1E64F;
+                        border-radius: 10px;
+                        @media ($sm-1679) {
+                            width: 40px;
+                            img{
+                                width: 8px;
+                            }
+                        }
+                    }
+                }
+                .right-lg{
+                    flex-grow: 1;
+                }
                 .inp-right-block{
                     .input-group {
                         flex-wrap: nowrap !important;
@@ -2205,6 +2230,33 @@
                     }
                 }
             }
+        }
+    }
+}
+
+.confirm-modal{
+    .confirm-data{
+        text-align: center;
+        .img-block{
+            margin-bottom: 30px;
+        }
+        h2{
+            width: 100%;
+            font-size: 23px;
+            font-weight: 700;
+            color: #0D295B;
+            font-family: $ralewayFont;
+            margin-bottom: 10px;
+        }
+        p{
+            color: rgba($color: #0D295B, $alpha: 0.5);
+        }
+    }
+    .popup-wrap .btn-wrap{
+        padding-top: 25px;
+        justify-content: center;
+        .btn{
+            width: 145px;
         }
     }
 }
