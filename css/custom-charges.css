@@ -14,9 +14,6 @@
     min-width: inherit;
   }
 }
-.table-wrap.custom-charge-table .table-th-wrap th.blank {
-  width: 30px;
-}
 .table-wrap.custom-charge-table .table-th-wrap th.people-th-col-1 {
   min-width: 400px;
 }
@@ -32,5 +29,3 @@
 .table-wrap.custom-charge-table .table-th-wrap th.people-th-col-5 {
   min-width: 140px;
 }
-
-/*# sourceMappingURL=custom-charges.css.map */
