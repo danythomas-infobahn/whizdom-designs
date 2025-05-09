@@ -12,8 +12,27 @@
         background: url('../../img/super-login-img.png') no-repeat bottom #0C234C;
         background-size: contain;
         padding: 70px 100px;
+        position: relative;
         @media ($sm-1679){
             padding: 50px;
+        }
+        &::after{
+            content: "";
+            width: 18px;
+            height: 617px;
+            background-color: #132E5E;
+            border-radius: 16px 0 0 16px;
+            position: absolute;
+            bottom: 231px;
+            right: 0px;
+            @media (max-width:1750px){
+                height: 500px;
+                bottom: 200px;
+            }
+            @media ($sm-1679){
+                height: 400px;
+                bottom: 180px;
+            }
         }
         .logo-sec{
             max-width: 210px;
@@ -270,6 +289,18 @@
                 .logo-wrp{
                     @media ($sm-1679){
                         padding-bottom: 80px;
+                    }
+                }
+                .input-outer-wrap{
+                    padding-bottom: 52px;
+                    @media ($sm-1679){
+                        padding-bottom: 40px;
+                    }
+                    @media ($sm-1441){
+                        padding-bottom: 35px;
+                    }
+                    @media ($sm-1199){
+                        padding-bottom: 30px;
                     }
                 }
                 .forgot-wrap{

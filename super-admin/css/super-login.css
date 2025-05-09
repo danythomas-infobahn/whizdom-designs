@@ -23,10 +23,33 @@
   background: url("../../img/super-login-img.png") no-repeat bottom #0C234C;
   background-size: contain;
   padding: 70px 100px;
+  position: relative;
 }
 @media (max-width: 1679px) {
   .outer-wrp .left-sec {
     padding: 50px;
+  }
+}
+.outer-wrp .left-sec::after {
+  content: "";
+  width: 18px;
+  height: 617px;
+  background-color: #132E5E;
+  border-radius: 16px 0 0 16px;
+  position: absolute;
+  bottom: 231px;
+  right: 0px;
+}
+@media (max-width: 1750px) {
+  .outer-wrp .left-sec::after {
+    height: 500px;
+    bottom: 200px;
+  }
+}
+@media (max-width: 1679px) {
+  .outer-wrp .left-sec::after {
+    height: 400px;
+    bottom: 180px;
   }
 }
 .outer-wrp .left-sec .logo-sec {
@@ -339,6 +362,24 @@
 @media (max-width: 1679px) {
   .outer-wrp .right-sec .content-wrap.forgot .logo-wrp {
     padding-bottom: 80px;
+  }
+}
+.outer-wrp .right-sec .content-wrap.forgot .input-outer-wrap {
+  padding-bottom: 52px;
+}
+@media (max-width: 1679px) {
+  .outer-wrp .right-sec .content-wrap.forgot .input-outer-wrap {
+    padding-bottom: 40px;
+  }
+}
+@media (max-width: 1441px) {
+  .outer-wrp .right-sec .content-wrap.forgot .input-outer-wrap {
+    padding-bottom: 35px;
+  }
+}
+@media (max-width: 1199px) {
+  .outer-wrp .right-sec .content-wrap.forgot .input-outer-wrap {
+    padding-bottom: 30px;
   }
 }
 .outer-wrp .right-sec .content-wrap.forgot .forgot-wrap {

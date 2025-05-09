@@ -72,6 +72,10 @@
    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#upgradeConfirm">
       Academic Upgrade Confirm
    </button>
+   <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#deleteConfirm">
+      Delete
+   </button>
+   
    
    <!-- Modal Edit Students -->
    <div class="modal fade popup-modal-wrap edit-student-wrap" id="editstudents" tabindex="-1"
@@ -3901,6 +3905,31 @@
          </div>
       </div>
    </div>
+   
+   <!-- Delete confirm -->
+   <div class="modal fade popup-modal-wrap confirm-modal" id="deleteConfirm" tabindex="-1" aria-labelledby="deleteConfirm"
+      aria-hidden="true">
+      <div class="modal-dialog modal-md modal-dialog-centered">
+         <div class="modal-content">
+            <div class="popup-wrap">
+               <div class="confirm-data">
+                  <div class="img-block">
+                     <img src="img/delete-md.svg" alt="">
+                  </div>
+                  <h2>Are You Sure?</h2>
+                  <p>Do you really want to delete these records?</p>
+               </div>
+               <div class="form-wrap">
+                  <div class="btn-wrap">
+                     <a href="#" data-bs-dismiss="modal" aria-label="Close" class="btn"><span>No</span></a>
+                     <a href="#" class="btn submit"><span>Yes, Sure</span></a>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+
    
 
    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
