@@ -2233,3 +2233,30 @@
         }
     }
 }
+
+.confirm-modal{
+    .confirm-data{
+        text-align: center;
+        .img-block{
+            margin-bottom: 30px;
+        }
+        h2{
+            width: 100%;
+            font-size: 23px;
+            font-weight: 700;
+            color: #0D295B;
+            font-family: $ralewayFont;
+            margin-bottom: 10px;
+        }
+        p{
+            color: rgba($color: #0D295B, $alpha: 0.5);
+        }
+    }
+    .popup-wrap .btn-wrap{
+        padding-top: 25px;
+        justify-content: center;
+        .btn{
+            width: 145px;
+        }
+    }
+}

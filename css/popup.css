@@ -1706,4 +1706,23 @@
             .add-role-modal .role-tab-cover .role-tab-item .role-body-item .role-item-col .role-item-card p {
               font-size: 14px; } }
 
+.confirm-modal .confirm-data {
+  text-align: center; }
+  .confirm-modal .confirm-data .img-block {
+    margin-bottom: 30px; }
+  .confirm-modal .confirm-data h2 {
+    width: 100%;
+    font-size: 23px;
+    font-weight: 700;
+    color: #0D295B;
+    font-family: "Raleway", sans-serif;
+    margin-bottom: 10px; }
+  .confirm-modal .confirm-data p {
+    color: rgba(13, 41, 91, 0.5); }
+.confirm-modal .popup-wrap .btn-wrap {
+  padding-top: 25px;
+  justify-content: center; }
+  .confirm-modal .popup-wrap .btn-wrap .btn {
+    width: 145px; }
+
 /*# sourceMappingURL=popup.css.map */
