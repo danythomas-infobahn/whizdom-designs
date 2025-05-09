@@ -220,6 +220,10 @@
     height: 42px;
   }
 }
+.popup-wrap .field-wrap .input-wrap input::-moz-placeholder {
+  opacity: 1;
+  color: #0c234c;
+}
 .popup-wrap .field-wrap .input-wrap input::placeholder {
   opacity: 1;
   color: #0c234c;
@@ -577,7 +581,8 @@
 .student-popup-wrap .left-box-wrap .content-wrap .profile-wrap .img-wrap img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
   border-radius: 28px;
 }
 .student-popup-wrap .left-box-wrap .content-wrap .profile-wrap .code {
@@ -647,6 +652,73 @@
 }
 .student-popup-wrap .right-box-wrap .form-wrap.add-address-form {
   height: calc(100vh - 400px);
+}
+.student-popup-wrap .right-box-wrap .edit-donation-blk {
+  background: #eef2f9;
+  border-radius: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  padding: 23px 30px;
+}
+.student-popup-wrap .right-box-wrap .edit-donation-blk .left-sec {
+  max-width: 495px;
+  width: 100%;
+  display: flex;
+}
+.student-popup-wrap .right-box-wrap .edit-donation-blk .left-sec .title-inp {
+  max-width: 260px;
+  border-radius: 30px;
+  height: 52px;
+}
+.student-popup-wrap .right-box-wrap .edit-donation-blk .left-sec .input-group {
+  max-width: 223px;
+  margin-left: 10px;
+}
+.student-popup-wrap .right-box-wrap .edit-donation-blk .left-sec .input-group .input-group-text {
+  width: 88px;
+  border-radius: 30px 0 0 30px;
+  background-color: #fff;
+  color: rgba(30, 70, 144, 0.2705882353);
+  font-size: 14px;
+  padding-left: 22px;
+}
+.student-popup-wrap .right-box-wrap .edit-donation-blk .left-sec .input-group .input-group-text .exchange {
+  margin-left: auto;
+  color: #0C234C;
+}
+.student-popup-wrap .right-box-wrap .edit-donation-blk .left-sec .input-group .form-control {
+  border-radius: 0px 30px 30px 0px;
+  height: 52px;
+  box-shadow: none;
+  outline: none;
+}
+.student-popup-wrap .right-box-wrap .edit-donation-blk .left-sec .input-group .form-control:focus {
+  box-shadow: none;
+  outline: none;
+  border-color: rgba(12, 35, 76, 0.1215686275);
+}
+.student-popup-wrap .right-box-wrap .edit-donation-blk .add-link-wrap {
+  align-items: center;
+  margin-left: auto;
+}
+.student-popup-wrap .right-box-wrap .edit-donation-blk .btn-update {
+  padding: 0;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid #87C389;
+  background-color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: center;
+  margin-left: 27px;
+}
+.student-popup-wrap .right-box-wrap .edit-donation-blk .btn-update:hover {
+  background-color: #87C389;
+}
+.student-popup-wrap .right-box-wrap .edit-donation-blk .btn-update:hover img {
+  filter: brightness(20.5);
 }
 .student-popup-wrap .right-box-wrap .content-wrap {
   padding: 50px;
@@ -1363,6 +1435,10 @@
   padding: 15px 20px;
   width: 260px;
 }
+.donation-accordian .custom-header .acc-header-wrap .left-wrap .input-txt-wrap .txt::-moz-placeholder {
+  opacity: 1;
+  color: #0c234c;
+}
 .donation-accordian .custom-header .acc-header-wrap .left-wrap .input-txt-wrap .txt::placeholder {
   opacity: 1;
   color: #0c234c;
@@ -1463,6 +1539,9 @@
   padding: 0 20px;
   background-color: #fff;
   color: #0c234c;
+}
+.edit-acd-year-modal .grade-list-cover .grade-list-block-outer .grade-list-tab-cover .inp-right-block .input-group::-moz-placeholder {
+  color: rgba(79, 77, 95, 0.568627451);
 }
 .edit-acd-year-modal .grade-list-cover .grade-list-block-outer .grade-list-tab-cover .inp-right-block .input-group::placeholder {
   color: rgba(79, 77, 95, 0.568627451);
@@ -1625,6 +1704,9 @@
   padding: 0 20px;
   background-color: #fff;
   color: #0c234c;
+}
+.edit-acd-year-modal .grade-list-cover .grade-list-block-outer .grade-list-tab-cover .inp-right-block .input-group::-moz-placeholder {
+  color: rgba(79, 77, 95, 0.568627451);
 }
 .edit-acd-year-modal .grade-list-cover .grade-list-block-outer .grade-list-tab-cover .inp-right-block .input-group::placeholder {
   color: rgba(79, 77, 95, 0.568627451);
@@ -1913,6 +1995,7 @@
   background-color: #f9fbff;
   border-radius: 20px;
   padding: 15px;
+  width: -moz-fit-content;
   width: fit-content;
 }
 .academic-upggrade-modal .modal-search-block .search-item {
@@ -1931,6 +2014,10 @@
   color: #0d295b;
   font-weight: 500;
   font-family: "Raleway", sans-serif;
+}
+.academic-upggrade-modal .modal-search-block .search-inp::-moz-placeholder {
+  opacity: 1;
+  color: #b8cef5;
 }
 .academic-upggrade-modal .modal-search-block .search-inp::placeholder {
   opacity: 1;
@@ -1999,7 +2086,8 @@
   width: 41px;
   height: 41px;
   border-radius: 50%;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
 }
 .academic-upggrade-modal .select-items-outer .select-card-cover .select-card-col .select-card-item .img-block p {
   color: #0d295b;
@@ -2348,5 +2436,3 @@
   outline: 0;
   box-shadow: none;
 }
-
-/*# sourceMappingURL=popup.css.map */
