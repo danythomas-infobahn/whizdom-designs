@@ -15,7 +15,7 @@
 
 .my-account-content-wrap{ background:#FFFFFF; border-radius: 11px; padding: 25px;margin: 20px 0 0 0;
     .sub-title{ color: #0D295B; font-size: 20px; font-weight: 700; font-family:$ralewayFont; padding: 0 0 20px 0;}
-    .account-details-wrap{ display: flex; gap: 70px;
+    .account-details-wrap{ display: flex; align-items: start; gap: 70px; height: calc(100vh - 275px); overflow-y: auto; scrollbar-color: #7697c1 #fff; scrollbar-width: thin; padding: 0 10px 0 0;
         .left-wrap{ width: 515px; border-radius: 18px; border: 1px solid #D5E5EF; padding: 36px;
             .my-ac-head-wrap{ display: flex; align-items: center; border-bottom: 1px solid rgba(30, 70, 144, 0.21); padding-bottom: 35px; margin-bottom: 35px;
                 .img{width: 94px; height: 94px;
@@ -56,7 +56,7 @@
             }
         }
     }
-    .payment-gateway-wrap{ padding: 20px 30px;
+    .payment-gateway-wrap{ padding: 20px 30px; height: calc(100vh - 275px); overflow-y: auto; scrollbar-color: #7697c1 #fff; scrollbar-width: thin;
         .sub-title{ padding-bottom: 35px;}
         .listing{margin: 0; padding: 0; list-style-type: none;
             li{

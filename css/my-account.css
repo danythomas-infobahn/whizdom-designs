@@ -61,7 +61,13 @@
 }
 .my-account-content-wrap .account-details-wrap {
   display: flex;
+  align-items: start;
   gap: 70px;
+  height: calc(100vh - 275px);
+  overflow-y: auto;
+  scrollbar-color: #7697c1 #fff;
+  scrollbar-width: thin;
+  padding: 0 10px 0 0;
 }
 .my-account-content-wrap .account-details-wrap .left-wrap {
   width: 515px;
@@ -83,8 +89,7 @@
 .my-account-content-wrap .account-details-wrap .left-wrap .my-ac-head-wrap .img img {
   width: 94px;
   height: 94px;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   border-radius: 50%;
 }
 .my-account-content-wrap .account-details-wrap .left-wrap .my-ac-head-wrap .content-wrap {
@@ -166,7 +171,6 @@
 }
 .my-account-content-wrap .account-details-wrap .right-wrap {
   flex: 1;
-<<<<<<< HEAD
 }
 .my-account-content-wrap .account-details-wrap .right-wrap .change-logo-wrap {
   border-radius: 12px;
@@ -188,6 +192,10 @@
 }
 .my-account-content-wrap .payment-gateway-wrap {
   padding: 20px 30px;
+  height: calc(100vh - 275px);
+  overflow-y: auto;
+  scrollbar-color: #7697c1 #fff;
+  scrollbar-width: thin;
 }
 .my-account-content-wrap .payment-gateway-wrap .sub-title {
   padding-bottom: 35px;
@@ -259,6 +267,3 @@
 }
 
 /*# sourceMappingURL=my-account.css.map */
-=======
-}
->>>>>>> 8af4e65fe6905eb97fbfd402059a2c5074f48b48

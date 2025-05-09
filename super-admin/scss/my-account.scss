@@ -1,23 +1,59 @@
 @import "partials";
+.header-white-wrap.account-header-wrap{
+    flex-direction: row;
+    justify-content: space-between;
+}
 .header-white-wrap .button-wrap .btn.edit-btn{
     width: 33px;
     height: 33px;
     padding: 0;
 }
 .my-account-wrap{
-    height: calc(100vh - 200px);
+    height: calc(100vh - 220px);
     padding: 25px;
+    border-bottom: solid 10px #fff;
+    @media ($sm-1679) {
+        height: calc(100vh - 210px);
+    }
     .my-account-cover{
         max-width: 830px;
         border: 1px solid #D5E5EF;
         margin: 0 auto;
         padding: 30px 50px;
+        @media ($sm-1679) {
+            max-width: 800px;
+        }
+        @media ($sm-991) {
+            padding: 25px 30px;
+        }
+        @media ($sm-479) {
+            padding: 20px;
+        }
+        @media (max-width: 370px) {
+            padding: 15px;
+        }
         .det-top-block{
             display: flex;
             align-items: center;
             border-bottom: 1px solid #1E469036;
             padding-bottom: 35px;
             margin-bottom: 60px;
+            @media ($sm-1679) {
+                padding-bottom: 25px;
+                margin-bottom: 35px;
+            }
+            @media ($sm-1481) {
+                padding-bottom: 20px;
+                margin-bottom: 30px;
+            }
+            @media ($sm-479) {
+                margin-bottom: 20px;
+            }
+            @media (max-width: 370px) {
+                flex-wrap: wrap;
+                flex-direction: column;
+                justify-content: center;
+            }
             .img-block{
                 position: relative;
                 flex-shrink: 0;
@@ -26,6 +62,18 @@
                     height: 95px;
                     border-radius: 50%;
                     object-fit: cover;
+                    @media ($sm-1679) {
+                        width: 86px;
+                        height: 86px;
+                    }
+                    @media ($sm-1481) {
+                        width: 78px;
+                        height: 78px;
+                    }
+                    @media ($sm-579) {
+                        width: 60px;
+                        height: 60px;
+                    }
                 }
                 .img-edit-btn{
                     width: 31px;
@@ -41,16 +89,41 @@
                     position: absolute;
                     background-color: #fff;
                     box-shadow: 0px 2px 6px 4px #00000017;
+                    img{
+                        width: 100%;
+                    }
+                    @media ($sm-1679) {
+                        width: 28px;
+                        height: 28px;
+                    }
                 }
             }
             .name-info{
                 color: #35475E;
                 font-family: $ralewayFont;
                 padding-left: 30px;
+                @media ($sm-579) {
+                    padding-left: 20px;
+                }
+                @media (max-width: 370px) {
+                    padding-left: 0;
+                    width: 100%;
+                    text-align: center;
+                    padding-top: 15px;
+                }
                 h4{
                     font-size: 23px;
                     font-weight: 600;
                     margin-bottom: 5px;
+                    @media ($sm-1679) {
+                        font-size: 20px;
+                    }
+                    @media ($sm-1481) {
+                        font-size: 18px;
+                    }
+                    @media ($sm-579) {
+                        font-size: 16px;
+                    }
                 }
                 p{
                     color: #35475E;
@@ -64,28 +137,51 @@
             border-bottom: 1px solid #1E469036;
             .more-det-col{
                 margin-bottom: 50px;
+                @media ($sm-1679) {
+                    margin-bottom: 30px;
+                }
+                @media ($sm-579) {
+                    margin-bottom: 20px;
+                }
                 p{
                     font-weight: 500;
                     font-family: $ralewayFont;
                     margin-bottom: 10px;
                     color: rgba($color: #0D295B, $alpha: 0.5);
+                    @media ($sm-1679) {
+                        font-size: 14px;
+                        margin-bottom: 5px;
+                    }
                 }
                 h5{
                     margin-bottom: 0;
                     font-size: 16px;
                     font-weight: 600;
                     color: #0D295B;
+                    @media ($sm-1679) {
+                        font-size: 14px;
+                    }
                 }
             }
         }
         .social-links-cover{
             padding-top: 35px;
+            @media ($sm-1679) {
+                padding-top: 25px;
+            }
             h2{
                 font-size: 20px;
                 font-weight: 700;
                 color: #0D295B;
                 margin-bottom: 25px;
                 font-family: $ralewayFont;
+                @media ($sm-1679) {
+                    margin-bottom: 20px;
+                    font-size: 18px;
+                }
+                @media ($sm-1481) {
+                    font-size: 16px;
+                }
             }
             .social-links-block{
                 margin-bottom: 10px;
@@ -106,6 +202,9 @@
                         width: 34px;
                         height: 38px;
                         background-color: #F6F5F5;
+                        @media ($sm-579) {
+                            margin-right: 15px;
+                        }
                     }
                     h5{
                         text-decoration: underline;
@@ -114,6 +213,13 @@
                         color: #0D295B;
                         font-size: 16px;
                         font-weight: 600;
+                        @media ($sm-1679) {
+                            font-size: 14px;
+                        }
+                        @media ($sm-579) {
+                            font-size: 13px;
+                            padding-right: 15px;
+                        }
                         a{
                             color: #0D295B;
                         }
