@@ -850,6 +850,9 @@
                 padding: 0 0 20px 0;
                 margin: 0;
                 font-family: $ralewayFont;
+                @media ($sm-1679){
+                    padding: 0 0 10px 0;
+                }
             }
             .sub-sub-title {
                 font-size: 16px;
@@ -1470,18 +1473,27 @@
                         width: calc(100% / 5);
                         padding: 14px 18px;
                         position: relative;
+                        @media ($sm-1679){
+                            padding: 10px;
+                        }
                         .label-name {
                             font-size: 14px;
                             color: #1e4690;
                             opacity: 0.5;
                             line-height: 1;
                             margin: 0 0 8px 0;
+                            @media ($sm-1679){
+                                font-size: 13px;
+                            }
                         }
                         .label-value {
                             font-size: 14px;
                             color: #1e4690;
                             font-weight: 500;
                             line-height: 1;
+                            @media ($sm-1679){
+                                font-size: 13px;
+                            }
                         }
                     }
                 }

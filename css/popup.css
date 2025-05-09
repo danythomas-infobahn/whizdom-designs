@@ -243,6 +243,10 @@
     height: 42px;
   }
 }
+.popup-wrap .field-wrap .input-wrap input::-moz-placeholder {
+  opacity: 1;
+  color: #0c234c;
+}
 .popup-wrap .field-wrap .input-wrap input::placeholder {
   opacity: 1;
   color: #0c234c;
@@ -661,7 +665,8 @@
 .student-popup-wrap .left-box-wrap .content-wrap .profile-wrap .img-wrap img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
   border-radius: 28px;
 }
 .student-popup-wrap .left-box-wrap .content-wrap .profile-wrap .code {
@@ -820,6 +825,11 @@
   padding: 0 0 20px 0;
   margin: 0;
   font-family: "Raleway", sans-serif;
+}
+@media (max-width: 1679px) {
+  .student-popup-wrap .right-box-wrap .content-wrap .sub-title {
+    padding: 0 0 10px 0;
+  }
 }
 .student-popup-wrap .right-box-wrap .content-wrap .sub-sub-title {
   font-size: 16px;
@@ -1426,6 +1436,11 @@
   padding: 14px 18px;
   position: relative;
 }
+@media (max-width: 1679px) {
+  .student-accordian .custom-item .custom-body .payment-info-wrap .payment-plan-wrap .box-wrap {
+    padding: 10px;
+  }
+}
 .student-accordian .custom-item .custom-body .payment-info-wrap .payment-plan-wrap .box-wrap .label-name {
   font-size: 14px;
   color: #1e4690;
@@ -1433,11 +1448,21 @@
   line-height: 1;
   margin: 0 0 8px 0;
 }
+@media (max-width: 1679px) {
+  .student-accordian .custom-item .custom-body .payment-info-wrap .payment-plan-wrap .box-wrap .label-name {
+    font-size: 13px;
+  }
+}
 .student-accordian .custom-item .custom-body .payment-info-wrap .payment-plan-wrap .box-wrap .label-value {
   font-size: 14px;
   color: #1e4690;
   font-weight: 500;
   line-height: 1;
+}
+@media (max-width: 1679px) {
+  .student-accordian .custom-item .custom-body .payment-info-wrap .payment-plan-wrap .box-wrap .label-value {
+    font-size: 13px;
+  }
 }
 .student-accordian .custom-item .custom-body .payment-info-wrap.payment-info-tution .add-section-wrap .add-title-wrap {
   border-bottom: 1px solid rgba(135, 160, 187, 0.27);
@@ -1635,6 +1660,10 @@
   padding: 15px 20px;
   width: 260px;
 }
+.donation-accordian .custom-header .acc-header-wrap .left-wrap .input-txt-wrap .txt::-moz-placeholder {
+  opacity: 1;
+  color: #0c234c;
+}
 .donation-accordian .custom-header .acc-header-wrap .left-wrap .input-txt-wrap .txt::placeholder {
   opacity: 1;
   color: #0c234c;
@@ -1735,6 +1764,9 @@
   padding: 0 20px;
   background-color: #fff;
   color: #0c234c;
+}
+.edit-acd-year-modal .grade-list-cover .grade-list-block-outer .grade-list-tab-cover .inp-right-block .input-group::-moz-placeholder {
+  color: rgba(79, 77, 95, 0.568627451);
 }
 .edit-acd-year-modal .grade-list-cover .grade-list-block-outer .grade-list-tab-cover .inp-right-block .input-group::placeholder {
   color: rgba(79, 77, 95, 0.568627451);
@@ -1897,6 +1929,9 @@
   padding: 0 20px;
   background-color: #fff;
   color: #0c234c;
+}
+.edit-acd-year-modal .grade-list-cover .grade-list-block-outer .grade-list-tab-cover .inp-right-block .input-group::-moz-placeholder {
+  color: rgba(79, 77, 95, 0.568627451);
 }
 .edit-acd-year-modal .grade-list-cover .grade-list-block-outer .grade-list-tab-cover .inp-right-block .input-group::placeholder {
   color: rgba(79, 77, 95, 0.568627451);
@@ -2185,6 +2220,7 @@
   background-color: #f9fbff;
   border-radius: 20px;
   padding: 15px;
+  width: -moz-fit-content;
   width: fit-content;
 }
 .academic-upggrade-modal .modal-search-block .search-item {
@@ -2203,6 +2239,10 @@
   color: #0d295b;
   font-weight: 500;
   font-family: "Raleway", sans-serif;
+}
+.academic-upggrade-modal .modal-search-block .search-inp::-moz-placeholder {
+  opacity: 1;
+  color: #b8cef5;
 }
 .academic-upggrade-modal .modal-search-block .search-inp::placeholder {
   opacity: 1;
@@ -2271,7 +2311,8 @@
   width: 41px;
   height: 41px;
   border-radius: 50%;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
 }
 .academic-upggrade-modal .select-items-outer .select-card-cover .select-card-col .select-card-item .img-block p {
   color: #0d295b;
@@ -2620,5 +2661,3 @@
   outline: 0;
   box-shadow: none;
 }
-
-/*# sourceMappingURL=popup.css.map */
