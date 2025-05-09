@@ -52,8 +52,16 @@
   padding: 25px;
   margin: 20px 0 0 0;
 }
+.my-account-content-wrap .sub-title {
+  color: #0D295B;
+  font-size: 20px;
+  font-weight: 700;
+  font-family: "Raleway", sans-serif;
+  padding: 0 0 20px 0;
+}
 .my-account-content-wrap .account-details-wrap {
   display: flex;
+  gap: 70px;
 }
 .my-account-content-wrap .account-details-wrap .left-wrap {
   width: 515px;
@@ -93,6 +101,11 @@
   font-weight: 500;
   font-family: "Raleway", sans-serif;
 }
+.my-account-content-wrap .account-details-wrap .left-wrap .my-ac-detail-wrap {
+  border-bottom: 1px solid rgba(30, 70, 144, 0.21);
+  padding: 0 0 35px 0;
+  margin: 0 0 50px 0;
+}
 .my-account-content-wrap .account-details-wrap .left-wrap .my-ac-detail-wrap .listing {
   display: flex;
   margin: 0;
@@ -117,8 +130,130 @@
 .my-account-content-wrap .account-details-wrap .left-wrap .my-ac-detail-wrap .listing li.li-second {
   width: 30%;
 }
+.my-account-content-wrap .account-details-wrap .left-wrap .my-ac-detail-wrap .listing.listing {
+  margin-top: 50px;
+}
+.my-account-content-wrap .account-details-wrap .left-wrap .social-link-wrap .listing {
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+}
+.my-account-content-wrap .account-details-wrap .left-wrap .social-link-wrap .listing li {
+  border: 1px solid #E8E6FE;
+  border-radius: 30px;
+  display: flex;
+  gap: 25px;
+  align-items: center;
+  padding: 6px;
+}
+.my-account-content-wrap .account-details-wrap .left-wrap .social-link-wrap .listing li .img {
+  width: 34px;
+  height: 34px;
+}
+.my-account-content-wrap .account-details-wrap .left-wrap .social-link-wrap .listing li .des {
+  font-size: 16px;
+  color: #0D295B;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.my-account-content-wrap .account-details-wrap .left-wrap .social-link-wrap .listing li .des a {
+  text-decoration: underline;
+  color: #0D295B;
+}
+.my-account-content-wrap .account-details-wrap .left-wrap .social-link-wrap .listing li + li {
+  margin-top: 10px;
+}
 .my-account-content-wrap .account-details-wrap .right-wrap {
   flex: 1;
+}
+.my-account-content-wrap .account-details-wrap .right-wrap .change-logo-wrap {
+  border-radius: 12px;
+  padding: 35px 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 10px;
+  background-image: url("data:image/svg+xml,%3csvg width='100%25' height='100%25' xmlns='http://www.w3.org/2000/svg'%3e%3crect width='100%25' height='100%25' fill='none' stroke='%23BC2036FF' rx='15' ry='15' stroke-width='4' stroke-dasharray='6%2c 14' stroke-dashoffset='0' stroke-linecap='square'/%3e%3c/svg%3e");
+}
+.my-account-content-wrap .account-details-wrap .right-wrap .change-logo-wrap .img {
+  max-width: 45px;
+}
+.my-account-content-wrap .account-details-wrap .right-wrap .change-logo-wrap .txt {
+  font-size: 20px;
+  color: #292D32;
+  font-weight: 500;
+}
+.my-account-content-wrap .payment-gateway-wrap {
+  padding: 20px 30px;
+}
+.my-account-content-wrap .payment-gateway-wrap .sub-title {
+  padding-bottom: 35px;
+}
+.my-account-content-wrap .payment-gateway-wrap .listing {
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+}
+.my-account-content-wrap .payment-gateway-wrap .listing li .form-check {
+  padding: 0;
+  margin: 0;
+  min-height: auto;
+  position: relative;
+}
+.my-account-content-wrap .payment-gateway-wrap .listing li .form-check .form-check-label {
+  display: block;
+  margin: 0;
+  padding: 0;
+  cursor: pointer;
+}
+.my-account-content-wrap .payment-gateway-wrap .listing li .form-check .check-mark {
+  width: 25px;
+  height: 25px;
+  background: #fff;
+  border: 1px solid #BCBFC4;
+  border-radius: 50%;
+  position: absolute;
+  margin: auto;
+  inset: 0 20px 0 auto;
+}
+.my-account-content-wrap .payment-gateway-wrap .listing li .form-check .check-mark:after {
+  width: 15px;
+  height: 15px;
+  border-radius: 100%;
+  position: absolute;
+  content: "";
+  inset: 0;
+  margin: auto;
+}
+.my-account-content-wrap .payment-gateway-wrap .listing li .form-check .form-check-input {
+  display: none;
+}
+.my-account-content-wrap .payment-gateway-wrap .listing li .form-check .form-check-input:checked ~ .check-mark:after {
+  background: #1E4690;
+}
+.my-account-content-wrap .payment-gateway-wrap .listing li .content-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #F2FAFF;
+  border-radius: 30px;
+  padding: 20px 55px 20px 30px;
+}
+.my-account-content-wrap .payment-gateway-wrap .listing li .content-wrap .logo-wrap .img {
+  max-width: 120px;
+  max-height: 50px;
+}
+.my-account-content-wrap .payment-gateway-wrap .listing li .content-wrap .settings-wrap .des {
+  background: url(../img/settings.svg) no-repeat left center;
+  font-size: 16px;
+  font-weight: 600;
+  color: rgba(13, 41, 91, 0.5);
+  font-family: "Raleway", sans-serif;
+  padding: 0 0 0 25px;
+}
+.my-account-content-wrap .payment-gateway-wrap .listing li + li {
+  margin-top: 15px;
 }
 
 /*# sourceMappingURL=my-account.css.map */
