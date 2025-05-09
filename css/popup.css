@@ -734,6 +734,11 @@
   padding: 0 15px;
   margin: 0 -15px;
 }
+@media (max-width: 1679px) {
+  .student-popup-wrap .right-box-wrap .form-wrap {
+    margin: 0px;
+  }
+}
 .student-popup-wrap .right-box-wrap .form-wrap.add-address-form {
   height: calc(100vh - 400px);
 }

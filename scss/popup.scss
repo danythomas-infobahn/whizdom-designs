@@ -754,6 +754,9 @@
             height: calc(100vh - 280px);
             padding: 0 15px;
             margin: 0 -15px;
+            @media ($sm-1679){
+                margin: 0px;
+            }
             &.add-address-form {
                 height: calc(100vh - 400px);
             }
