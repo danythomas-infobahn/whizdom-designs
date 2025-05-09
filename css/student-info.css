@@ -81,7 +81,8 @@
 .popup-page-wrap .student-popup-wrap .right-box-wrap .content-wrap .donation-plan-ftl-wrp .student-accordian .custom-item .custom-header .acc-header-wrap .left-wrap .in-parent-wrap {
   padding: 0;
   padding-right: 10px;
-  min-width: 220px;
+  max-width: 220px;
+  width: 100%;
 }
 .popup-page-wrap .student-popup-wrap .right-box-wrap .content-wrap .donation-plan-ftl-wrp .student-accordian .custom-item .custom-header .acc-header-wrap .left-wrap .field-wrap.auto {
   width: 100%;
@@ -146,6 +147,22 @@
     height: 40px;
     font-size: 12px;
   }
+}
+.popup-page-wrap .student-popup-wrap .right-box-wrap .content-wrap .linked-student-wrp {
+  padding-left: 0;
+  padding-right: 0;
+  display: flex;
+  flex-direction: column;
+}
+.popup-page-wrap .student-popup-wrap .right-box-wrap .content-wrap .linked-student-wrp .student-accordian .custom-item {
+  border: 1px solid #C9D4EA;
+  background-color: #fff;
+}
+.popup-page-wrap .student-popup-wrap .right-box-wrap .content-wrap .linked-student-wrp .student-accordian .custom-item .custom-header {
+  background-color: #fff;
+}
+.popup-page-wrap .student-popup-wrap .right-box-wrap .content-wrap .linked-student-wrp .grand-total-wrap {
+  margin-top: auto;
 }
 
 .add-sub-title {

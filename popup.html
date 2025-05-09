@@ -57,6 +57,10 @@
    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#card-details">
       Card Details
    </button>
+   <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#saved-cards">
+      Saved Cards
+   </button>
+  
    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#editAcademicYear">
       Edit Academic Year
    </button>
@@ -2129,10 +2133,6 @@
 
 
                      <div class="form-wrap">
-
-
-
-
                         <div class="accordion student-accordian" id="accordionExample">
                            <div class="accordion-item custom-item">
                               <div class="accordion-header custom-header" data-bs-toggle="collapse"
@@ -2939,7 +2939,59 @@
    </div>
 
 
-
+   <!-- Saved Cards -->
+   <div class="modal fade popup-modal-wrap card-details-saved" id="saved-cards" tabindex="-1" aria-labelledby="saved-cards"
+      aria-hidden="true">
+      <div class="modal-dialog custom-dialog">
+         <div class="modal-content">
+            <div class="popup-wrap">
+               <img src="img/close.svg" alt="" class="close" data-bs-dismiss="modal" aria-label="Close">
+               <div class="title">Saved Cards</div>
+               <div class="form-wrap">
+                  <div class="saved-card-list">
+                     <div class="list">
+                        <div class="icon">
+                           <img src="./img/saved-card-icon.svg" alt="">
+                        </div>
+                        <div class="digit-blk">
+                           XXX  5245 XXX 254
+                        </div>
+                        <div class="cvv-blk">
+                           25 /  24
+                        </div>
+                     </div>
+                     <div class="list">
+                        <div class="icon">
+                           <img src="./img/saved-card-icon.svg" alt="">
+                        </div>
+                        <div class="digit-blk">
+                           XXX  5245 XXX 254
+                        </div>
+                        <div class="cvv-blk">
+                           25 /  24
+                        </div>
+                     </div>
+                     <div class="list">
+                        <div class="icon">
+                           <img src="./img/saved-card-icon.svg" alt="">
+                        </div>
+                        <div class="digit-blk">
+                           XXX  5245 XXX 254
+                        </div>
+                        <div class="cvv-blk">
+                           25 /  24
+                        </div>
+                     </div>
+                  </div>
+                  <div class="btn-wrap">
+                     <a href="#" class="btn"><span>Back</span></a>
+                     <a href="#" class="btn submit"><span>Submit</span></a>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
 
 
 
