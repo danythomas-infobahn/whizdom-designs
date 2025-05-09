@@ -47,13 +47,13 @@
 }
 
 .my-account-content-wrap {
-  background: #FFFFFF;
+  background: #ffffff;
   border-radius: 11px;
   padding: 25px;
   margin: 20px 0 0 0;
 }
 .my-account-content-wrap .sub-title {
-  color: #0D295B;
+  color: #0d295b;
   font-size: 20px;
   font-weight: 700;
   font-family: "Raleway", sans-serif;
@@ -72,7 +72,7 @@
 .my-account-content-wrap .account-details-wrap .left-wrap {
   width: 515px;
   border-radius: 18px;
-  border: 1px solid #D5E5EF;
+  border: 1px solid #d5e5ef;
   padding: 36px;
 }
 .my-account-content-wrap .account-details-wrap .left-wrap .my-ac-head-wrap {
@@ -97,13 +97,13 @@
 }
 .my-account-content-wrap .account-details-wrap .left-wrap .my-ac-head-wrap .content-wrap .name {
   font-size: 23px;
-  color: #35475E;
+  color: #35475e;
   font-weight: 600;
   font-family: "Raleway", sans-serif;
 }
 .my-account-content-wrap .account-details-wrap .left-wrap .my-ac-head-wrap .content-wrap .des {
   font-size: 13px;
-  color: #35475E;
+  color: #35475e;
   font-weight: 500;
   font-family: "Raleway", sans-serif;
 }
@@ -120,14 +120,14 @@
 }
 .my-account-content-wrap .account-details-wrap .left-wrap .my-ac-detail-wrap .listing li .label {
   font-size: 16px;
-  color: #0D295B;
+  color: #0d295b;
   font-weight: 500;
   opacity: 0.5;
   padding: 0 0 10px 0;
 }
 .my-account-content-wrap .account-details-wrap .left-wrap .my-ac-detail-wrap .listing li .value {
   font-size: 16px;
-  color: #0D295B;
+  color: #0d295b;
   font-weight: 600;
 }
 .my-account-content-wrap .account-details-wrap .left-wrap .my-ac-detail-wrap .listing li.li-first {
@@ -145,7 +145,7 @@
   list-style-type: none;
 }
 .my-account-content-wrap .account-details-wrap .left-wrap .social-link-wrap .listing li {
-  border: 1px solid #E8E6FE;
+  border: 1px solid #e8e6fe;
   border-radius: 30px;
   display: flex;
   gap: 25px;
@@ -158,13 +158,13 @@
 }
 .my-account-content-wrap .account-details-wrap .left-wrap .social-link-wrap .listing li .des {
   font-size: 16px;
-  color: #0D295B;
+  color: #0d295b;
   font-weight: 600;
   line-height: 1.4;
 }
 .my-account-content-wrap .account-details-wrap .left-wrap .social-link-wrap .listing li .des a {
   text-decoration: underline;
-  color: #0D295B;
+  color: #0d295b;
 }
 .my-account-content-wrap .account-details-wrap .left-wrap .social-link-wrap .listing li + li {
   margin-top: 10px;
@@ -187,7 +187,7 @@
 }
 .my-account-content-wrap .account-details-wrap .right-wrap .change-logo-wrap .txt {
   font-size: 20px;
-  color: #292D32;
+  color: #292d32;
   font-weight: 500;
 }
 .my-account-content-wrap .payment-gateway-wrap {
@@ -221,7 +221,7 @@
   width: 25px;
   height: 25px;
   background: #fff;
-  border: 1px solid #BCBFC4;
+  border: 1px solid #bcbfc4;
   border-radius: 50%;
   position: absolute;
   margin: auto;
@@ -240,13 +240,13 @@
   display: none;
 }
 .my-account-content-wrap .payment-gateway-wrap .listing li .form-check .form-check-input:checked ~ .check-mark:after {
-  background: #1E4690;
+  background: #1e4690;
 }
 .my-account-content-wrap .payment-gateway-wrap .listing li .content-wrap {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  background: #F2FAFF;
+  background: #f2faff;
   border-radius: 30px;
   padding: 20px 55px 20px 30px;
 }
@@ -264,6 +264,204 @@
 }
 .my-account-content-wrap .payment-gateway-wrap .listing li + li {
   margin-top: 15px;
+}
+.my-account-content-wrap .my-subscription-wrap {
+  padding: 20px 30px;
+  height: calc(100vh - 275px);
+  overflow-y: auto;
+  scrollbar-color: #7697c1 #fff;
+  scrollbar-width: thin;
+}
+.my-account-content-wrap .my-subscription-wrap .sub-title {
+  padding-bottom: 35px;
+}
+.my-account-content-wrap .my-subscription-wrap .plan-wrap {
+  border: 1px solid #d5e5ef;
+  border-radius: 20px;
+  background: rgba(239, 249, 255, 0.46);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 0 0 50px;
+}
+.my-account-content-wrap .my-subscription-wrap .plan-wrap .plan-col-1 {
+  border-right: 1px solid #d5d5d5;
+  width: 200px;
+}
+.my-account-content-wrap .my-subscription-wrap .plan-wrap .plan-col-1 .plan-txt {
+  font-size: 20px;
+  font-weight: 500;
+  color: #08760c;
+  font-family: "Raleway", sans-serif;
+  line-height: 1;
+  padding: 0 0 10px 0;
+}
+.my-account-content-wrap .my-subscription-wrap .plan-wrap .plan-col-1 .num {
+  font-size: 56px;
+  font-weight: 700;
+  color: #0d295b;
+  line-height: 1;
+}
+.my-account-content-wrap .my-subscription-wrap .plan-wrap .plan-col-2 {
+  flex: 1;
+  padding: 0 50px;
+}
+.my-account-content-wrap .my-subscription-wrap .plan-wrap .plan-col-2 .list {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  row-gap: 20px;
+}
+.my-account-content-wrap .my-subscription-wrap .plan-wrap .plan-col-2 .list li {
+  font-size: 18px;
+  color: #0d295b;
+  font-weight: 700;
+  font-family: "Raleway", sans-serif;
+  background: url(../img/blue-tic.svg) no-repeat 0 6px;
+  width: 50%;
+  padding: 0 50px 0 25px;
+}
+.my-account-content-wrap .my-subscription-wrap .plan-wrap .plan-col-3 {
+  border-left: 1px solid #d9d9d9;
+  padding: 0 10px 20px 25px;
+  width: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  margin: 10px 0;
+}
+.my-account-content-wrap .my-subscription-wrap .plan-wrap .plan-col-3 .close-tag {
+  height: 30px;
+  display: inline-flex;
+  gap: 5px;
+  background: #dde5ec;
+  border-radius: 20px;
+  align-items: center;
+  justify-content: center;
+  padding: 5px 15px;
+  margin-left: auto;
+  margin-bottom: 30px;
+}
+.my-account-content-wrap .my-subscription-wrap .plan-wrap .plan-col-3 .close-tag .img {
+  width: 8px;
+  height: 8px;
+}
+.my-account-content-wrap .my-subscription-wrap .plan-wrap .plan-col-3 .close-tag span {
+  font-size: 10px;
+  color: #0d295b;
+  font-weight: 500;
+  font-family: "Raleway", sans-serif;
+  line-height: 1;
+}
+.my-account-content-wrap .my-subscription-wrap .plan-wrap .plan-col-3 .content {
+  margin-bottom: 30px;
+}
+.my-account-content-wrap .my-subscription-wrap .plan-wrap .plan-col-3 .des {
+  font-size: 10px;
+  color: #0d295b;
+  font-weight: 500;
+  font-family: "Raleway", sans-serif;
+  line-height: 1;
+  padding: 0 0 5px 0;
+}
+.my-account-content-wrap .my-subscription-wrap .plan-wrap .plan-col-3 .date-time {
+  font-size: 14px;
+  color: #0d295b;
+  font-weight: 600;
+  font-family: "Raleway", sans-serif;
+  line-height: 1;
+}
+.my-account-content-wrap .my-subscription-wrap .plan-wrap .plan-col-3 .btn-wrap .link {
+  cursor: pointer;
+  border: 0;
+  outline: 0;
+  width: 140px;
+  height: 30px;
+  border: 0;
+  border-radius: 20px;
+  font-size: 10px;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 500;
+  background: #bb1f36;
+  color: #ffffff;
+}
+.my-account-content-wrap .my-password-wrap {
+  padding: 20px 30px;
+  height: calc(100vh - 275px);
+  overflow-y: auto;
+  scrollbar-color: #7697c1 #fff;
+  scrollbar-width: thin;
+}
+.my-account-content-wrap .my-password-wrap .change-pass-wrap {
+  border: 1px solid #d3d3d3;
+  background: #f8fcff;
+  border-radius: 25px;
+  padding: 60px;
+  width: 490px;
+  margin: 0 auto;
+}
+.my-account-content-wrap .my-password-wrap .change-pass-wrap .head-wrap {
+  padding: 0 0 45px 0;
+}
+.my-account-content-wrap .my-password-wrap .change-pass-wrap .head-wrap .title {
+  font-size: 22px;
+  color: #0d295b;
+  font-weight: 700;
+  padding: 0 0 5px 0;
+}
+.my-account-content-wrap .my-password-wrap .change-pass-wrap .head-wrap .para {
+  font-size: 13px;
+  color: #0d295b;
+}
+.my-account-content-wrap .my-password-wrap .change-pass-wrap .field-wrap {
+  padding-bottom: 25px;
+}
+.my-account-content-wrap .my-password-wrap .change-pass-wrap .field-wrap .label {
+  font-size: 13px;
+  color: #777777;
+  padding: 0 0 5px 0;
+}
+.my-account-content-wrap .my-password-wrap .change-pass-wrap .field-wrap .input-wrap {
+  position: relative;
+}
+.my-account-content-wrap .my-password-wrap .change-pass-wrap .field-wrap .input-wrap .img {
+  position: absolute;
+  margin: auto;
+  inset: 0 auto 0 20px;
+  width: 17px;
+  height: 17px;
+}
+.my-account-content-wrap .my-password-wrap .change-pass-wrap .field-wrap .input-wrap .img img {
+  display: block;
+}
+.my-account-content-wrap .my-password-wrap .change-pass-wrap .field-wrap .input-wrap .txt {
+  background: #ffffff;
+  border: 1px solid #e8e6fe;
+  border-radius: 25px;
+  width: 100%;
+  height: 53px;
+  padding: 0 0 0 50px;
+}
+.my-account-content-wrap .my-password-wrap .change-pass-wrap .btn-wrap .link {
+  height: 53px;
+  background: #1e468f;
+  border-radius: 25px;
+  cursor: pointer;
+  outline: 0;
+  border: 0;
+  box-shadow: none;
+  font-size: 18px;
+  color: #ffffff;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px 10px;
 }
 
 /*# sourceMappingURL=my-account.css.map */
