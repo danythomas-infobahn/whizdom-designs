@@ -1432,7 +1432,7 @@
   background: #d5dff1;
   border-radius: 8px;
   height: 67px;
-  width: 20%;
+  width: calc(20% - 10px);
   padding: 14px 18px;
   position: relative;
 }
@@ -1567,6 +1567,16 @@
   font-size: 33px;
   color: #4f4d5f;
   font-weight: 700;
+}
+@media (max-width: 1679px) {
+  .grand-total-wrap .right-wrap {
+    font-size: 24px;
+  }
+}
+@media (max-width: 1441px) {
+  .grand-total-wrap .right-wrap {
+    font-size: 22px;
+  }
 }
 
 .donation-head-wrap {
