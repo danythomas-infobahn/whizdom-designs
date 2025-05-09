@@ -1167,15 +1167,16 @@
                 }
             }
             .payment-info-wrap {
-                padding: 0 0 20px 0;
+                padding: 20px 0 20px 0;
+                .add-section-wrap .add-title-wrap{border-bottom: 0; padding: 0 0 15px 0; margin: 0;}
                 .payment-plan-wrap {
                     display: flex;
-                    gap: 10px;
+                    gap: 10px; 
                     .box-wrap {
                         background: #d5dff1;
                         border-radius: 8px;
                         height: 67px;
-                        width: 25%;
+                        width: 20%;
                         padding: 14px 18px;
                         position: relative;
                         .label-name {
@@ -1192,6 +1193,12 @@
                             line-height: 1;
                         }
                     }
+                }
+                &.payment-info-tution{
+                    .add-section-wrap .add-title-wrap{border-bottom: 1px solid rgba(135, 160, 187, 0.27);
+                        padding: 0 0 12px 0;
+                        margin: 0 0 25px 0;}
+                        .payment-plan-wrap .box-wrap{width: 25%;}
                 }
             }
         }
@@ -2259,4 +2266,9 @@
             width: 145px;
         }
     }
+}
+
+.spouse-detal-wrap{
+    .title{padding-bottom: 20px;}
+    .right-box-wrap .content-wrap .add-adress-wrap{ border-bottom: 0; padding: 0; margin: 0 0 10px 0;}
 }

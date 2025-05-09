@@ -28,7 +28,7 @@
   min-width: 250px;
 }
 .table-wrap.people-management-table .table-th-wrap th.people-th-col-7 {
-  min-width: 130px;
+  min-width: 160px;
 }
 .table-wrap.people-management-table .table-th-wrap th.people-th-col-8 {
   min-width: 200px;
@@ -49,3 +49,5 @@
 .table-wrap.people-management-table td .action-wrap {
   justify-content: start;
 }
+
+/*# sourceMappingURL=people-management.css.map */
