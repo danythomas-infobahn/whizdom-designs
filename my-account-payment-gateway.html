@@ -11,16 +11,19 @@
     <link rel="stylesheet" href="css/common.css">
     <link rel="stylesheet" href="css/side-nav.css">
     <link rel="stylesheet" href="css/dashboard.css">
-    <link rel="stylesheet" href="css/transaction-mngmt.css">
+    <link rel="stylesheet" href="css/my-account.css">
 </head>
 
 <body>
     <div class="dashboard-wrap">
+
         <div class="sidebar-wrap">
             <div class="sidebar-content">
                 <figure class="logo-wrap">
                     <img src="img/logo.svg" alt="">
                 </figure>
+
+
                 <div class="menu-wrap">
                     <ul class="listing">
                         <li>
@@ -68,7 +71,7 @@
                                 <div class="icon"><img src="img/icon-6.svg" alt=""></div>
                                 <span>Forms</span>
                             </div>
-                            <ul class="sublist">
+                            <ul class="sublist" style="display: none;">
                                 <li><a href="#">Manage Forms</a></li>
                                 <li><a href="#">Manage Templates</a></li>
                             </ul>
@@ -78,7 +81,7 @@
                                 <div class="icon"><img src="img/icon-7.svg" alt=""></div>
                                 <span>Grade Management</span>
                             </div>
-                            <ul class="sublist">
+                            <ul class="sublist" style="display: none;">
                                 <li><a href="#">Grade Levels</a></li>
                                 <li><a href="#">Academic Years</a></li>
                                 <li><a href="#">Custom Charges</a></li>
@@ -89,7 +92,7 @@
                                 <div class="icon"><img src="img/icon-8.svg" alt=""></div>
                                 <span>Users</span>
                             </div>
-                            <ul class="sublist">
+                            <ul class="sublist" style="display: none;">
                                 <li><a href="#">Manage Users</a></li>
                                 <li><a href="#">User Roles</a></li>
                             </ul>
@@ -128,11 +131,22 @@
                 </div>
             </div>
         </div>
+
         <div class="dash-content-wrap">
             <div class="dash-head-wrap">
-                <div class="search-wrap">
-                    <div class="input-wrap">
-                        <input type="text" class="txt" placeholder="Search">
+                <div class="d-flex">
+                    <div class="menu-btn-block">
+                        <button class="side-menu-toggle">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </button>
+                    </div>
+
+                    <div class="search-wrap">
+                        <div class="input-wrap">
+                            <input type="text" class="txt" placeholder="Search">
+                        </div>
                     </div>
                 </div>
                 <div class="right-wrap">
@@ -158,170 +172,73 @@
                     </div>
                 </div>
             </div>
+
+            <div class="search-mob-wrap">
+                <div class="input-wrap">
+                    <input type="text" class="txt" placeholder="Search">
+                </div>
+            </div>
+
             <div class="table-scroll-wrap">
-                <div class="header-white-wrap">
-                    <div class="title-wrap">
-                        <div class="icon-wrap"><img src="img/custom-charge.svg" alt="transaction-mangmnet"></div>
-                        <div class="des-wrap">
-                            <div class="title">Custom Charges</div>
-                            <div class="num">156 Items</div>
-                        </div>
-                    </div>
-                    <div class="button-wrap">
-                       
-                        <button class="btn btn-blue">
-                            <div class="icon"><img src="img/add.svg" alt=""></div>
-                            <span>Add Custom Charge</span>
-                        </button>
-                    </div>
+                <div class="header-white-wrap my-accont-head-wrap">
+                    <ul class="listing">
+                        <li><a href="#">My Account</a></li>
+                        <li><a href="#" class="active"> Payment gateway</a></li>
+                        <li><a href="#"> My Subscriptions </a></li>
+                        <li><a href="#">Change Password</a></li>
+                    </ul>
                 </div>
-                <div class="table-wrap transctn-tabl table-responsive">
-                    <table width="100%" cellpadding="0" cellspacing="0">
-                        <thead>
-                            <tr class="table-th-wrap">
-                                <th class="th-col-1 th-colm-1">
-                                    <div class="th-title-wrap ">
-                                        <span>Charge Name</span>
-                                      
-                                    </div>
-                                </th>
-                                <th class="th-col-2 th-colm-2">
-                                    <div class="th-title-wrap">
-                                        <span>Description</span>
-                                        
-                                    </div>
-                                </th>
-                                <th class="th-col-3 th-colm-3">
-                                    <div class="th-title-wrap">
-                                        <span>Amount</span>
-                                      
-                                    </div>
-                                </th>
-                                <th class="th-col-4 th-colm-4">
-                                    <div class="th-title-wrap">
-                                        <span> Created Date</span>
-                                    </div>
-                                </th>
-                              
-                                <th class="th-col-9">
-                                    <div class="th-title-wrap">
-                                        <span>Action</span>
-                                </th>
-                            </tr>
-                        </thead>
-                        
-                      
-                        <tr class="table-border-wrap">
-                            <td colspan="9"></td>
-                        </tr>
-                        <tr class="list-first-col">
-                            <td><span>Tour </span></td>
-                            <td><span>One day trip to Zoo</span></td>
-                            <td>
-                                <span>520</span>
-                            </td>
-                            <td><span>Apr 21, 2025 </span></td>
-                            <td>
-                                <div class="action-wrap justify-content-start">
-                                    <a href="#"><img src="img/action-icon-2.svg" alt=""></a>
-                                    <a href="#"><img src="img/action-icon-4.svg" alt=""></a>
-                                </div>
-                            </td>
-                        </tr>
-                        <tr>
-                            <td><span>Tour </span></td>
-                            <td><span>One day trip to Zoo</span></td>
-                            <td>
-                                <span>520</span>
-                            </td>
-                            <td><span>Apr 21, 2025 </span></td>
-                            <td>
-                                <div class="action-wrap justify-content-start">
-                                    <a href="#"><img src="img/action-icon-2.svg" alt=""></a>
-                                    <a href="#"><img src="img/action-icon-4.svg" alt=""></a>
-                                </div>
-                            </td>
-                        </tr>
-                        <tr>
-                            <td><span>Tour </span></td>
-                            <td><span>One day trip to Zoo</span></td>
-                            <td>
-                                <span>520</span>
-                            </td>
-                            <td><span>Apr 21, 2025 </span></td>
-                            <td>
-                                <div class="action-wrap justify-content-start">
-                                    <a href="#"><img src="img/action-icon-2.svg" alt=""></a>
-                                    <a href="#"><img src="img/action-icon-4.svg" alt=""></a>
-                                </div>
-                            </td>
-                        </tr>
-                        <tr>
-                            <td><span>Tour </span></td>
-                            <td><span>One day trip to Zoo</span></td>
-                            <td>
-                                <span>520</span>
-                            </td>
-                            <td><span>Apr 21, 2025 </span></td>
-                            <td>
-                                <div class="action-wrap justify-content-start">
-                                    <a href="#"><img src="img/action-icon-2.svg" alt=""></a>
-                                    <a href="#"><img src="img/action-icon-4.svg" alt=""></a>
-                                </div>
-                            </td>
-                        </tr>
-                        <tr>
-                            <td><span>Tour </span></td>
-                            <td><span>One day trip to Zoo</span></td>
-                            <td>
-                                <span>520</span>
-                            </td>
-                            <td><span>Apr 21, 2025 </span></td>
-                            <td>
-                                <div class="action-wrap justify-content-start">
-                                    <a href="#"><img src="img/action-icon-2.svg" alt=""></a>
-                                    <a href="#"><img src="img/action-icon-4.svg" alt=""></a>
-                                </div>
-                            </td>
-                        </tr>
-                    </table>
-                </div>
-                <div class="footer-pagination-wrap">
-                    <div class="left-wrap">
-                        <div class="entry-wrap">
-                            <span>Show</span>
-                            <select name="" id="" class="select">
-                                <option value="">1</option>
-                                <option value="">2</option>
-                            </select>
-                            <span>Entries</span>
+
+
+                <div class="my-account-content-wrap">
+
+                    <div class="payment-gateway-wrap">
+                        <div class="sub-title">
+                            Payment gateway
                         </div>
+                        <ul class="listing">
+
+                            <li>
+                                <div class="form-check">
+                                    <label class="form-check-label" for="radioDefault1">
+                                        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+                                        <div class="content-wrap">
+                                            <div class="logo-wrap"><img src="img/py-1.png" alt="" class="img"></div>
+                                            <div class="settings-wrap">
+                                                <div class="des">Gateway Settings</div>
+                                            </div>
+                                        </div>
+                                        <div class="check-mark"></div>
+                                    </label>
+                                </div>
+                            </li>
+
+                            <li>
+                                <div class="form-check">
+                                    <label class="form-check-label" for="radioDefault2">
+                                        <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault2">
+                                        <div class="content-wrap">
+                                            <div class="logo-wrap"><img src="img/py-2.png" alt=""></div>
+                                            <div class="settings-wrap">
+                                                <div class="des">Gateway Settings</div>
+                                            </div>
+                                        </div>
+                                        <div class="check-mark"></div>
+                                    </label>
+                                </div>
+                            </li>
+
+                        </ul>
                     </div>
-                    <div class="right-wrap">
-                        <div class="pagination-wrap">
-                            <ul class="list">
-                                <li class="active">
-                                    <div class="num"><a href="">1</a></div>
-                                </li>
-                                <li>
-                                    <div class="num"><a href="">2</a></div>
-                                </li>
-                                <li>
-                                    <div class="num"><a href="">3</a></div>
-                                </li>
-                                <li>
-                                    <div class="num"><a href="">4</a></div>
-                                </li>
-                                <li>
-                                    <div class="num"><a href="">5</a></div>
-                                </li>
-                                <li>
-                                    <a href=""><img src="img/arrow-right.svg" alt=""></a>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
+
                 </div>
+
+
+
+
+
+
+
             </div>
         </div>
     </div>

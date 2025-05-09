@@ -14,7 +14,8 @@
 }
 
 .my-account-content-wrap{ background:#FFFFFF; border-radius: 11px; padding: 25px;margin: 20px 0 0 0;
-    .account-details-wrap{ display: flex;  
+    .sub-title{ color: #0D295B; font-size: 20px; font-weight: 700; font-family:$ralewayFont; padding: 0 0 20px 0;}
+    .account-details-wrap{ display: flex; gap: 70px;
         .left-wrap{ width: 515px; border-radius: 18px; border: 1px solid #D5E5EF; padding: 36px;
             .my-ac-head-wrap{ display: flex; align-items: center; border-bottom: 1px solid rgba(30, 70, 144, 0.21); padding-bottom: 35px; margin-bottom: 35px;
                 .img{width: 94px; height: 94px;
@@ -25,7 +26,7 @@
                     .des{font-size: 13px; color: #35475E; font-weight:500; font-family: $ralewayFont;}
                 }
             }
-            .my-ac-detail-wrap{
+            .my-ac-detail-wrap{ border-bottom: 1px solid rgba(30, 70, 144, 0.21); padding: 0 0 35px 0; margin: 0 0 50px 0;
                 .listing{display: flex; margin: 0; padding: 0;  list-style-type: none;
                     li{
                         .label{font-size: 16px; color: #0D295B; font-weight: 500; opacity: .5; padding: 0 0 10px 0;}
@@ -33,9 +34,55 @@
                         &.li-first{ width: 70%;}
                         &.li-second{width: 30%;}
                     }
+                    &.listing{ margin-top: 50px;}
+                }
+            }
+            .social-link-wrap{
+                .listing{ margin: 0; padding: 0; list-style-type: none;
+                    li{ border: 1px solid #E8E6FE; border-radius: 30px; display: flex; gap: 25px; align-items: center; padding: 6px;
+                        .img{ width: 34px; height: 34px;}
+                        .des{font-size: 16px; color: #0D295B; font-weight: 600; line-height: 1.4;
+                            a{text-decoration: underline; color: #0D295B;}
+                        }
+                        &+li{margin-top: 10px;}
+                    }
                 }
             }
         }
-        .right-wrap{ flex: 1;}
+        .right-wrap{ flex: 1;
+            .change-logo-wrap{ border-radius: 12px; padding: 35px 10px; display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 10px;  background-image: url("data:image/svg+xml,%3csvg width='100%25' height='100%25' xmlns='http://www.w3.org/2000/svg'%3e%3crect width='100%25' height='100%25' fill='none' stroke='%23BC2036FF' rx='15' ry='15' stroke-width='4' stroke-dasharray='6%2c 14' stroke-dashoffset='0' stroke-linecap='square'/%3e%3c/svg%3e"); 
+                .img{ max-width: 45px;}
+                .txt{ font-size: 20px; color: #292D32; font-weight: 500;}
+            }
+        }
+    }
+    .payment-gateway-wrap{ padding: 20px 30px;
+        .sub-title{ padding-bottom: 35px;}
+        .listing{margin: 0; padding: 0; list-style-type: none;
+            li{
+                .form-check{padding: 0; margin: 0; min-height: auto; position: relative;
+                    .form-check-label{display: block; margin: 0; padding: 0; cursor: pointer; }
+                    .check-mark{width: 25px; height: 25px; background:#fff; border: 1px solid #BCBFC4; border-radius: 50%; position: absolute; margin: auto; inset: 0 20px 0 auto;
+                        &:after{width: 15px; height: 15px;  border-radius: 100%; position: absolute; content: ''; inset: 0; margin: auto; }
+                    }
+                    .form-check-input{display: none;
+                        &:checked{
+                            ~ .check-mark{
+                                &:after{background: #1E4690;}
+                            }
+                        }
+                    }
+                }
+                .content-wrap{display: flex; align-items: center; justify-content: space-between;  background: #F2FAFF; border-radius: 30px; padding:20px 55px 20px 30px;
+                    .logo-wrap{
+                        .img{ max-width: 120px; max-height: 50px;}
+                    }
+                    .settings-wrap{
+                        .des{background: url(../img/settings.svg) no-repeat left center; font-size: 16px; font-weight: 600; color: rgba(13, 41, 91, 0.5); font-family: $ralewayFont; padding: 0 0 0 25px;}
+                    }
+                }
+                &+li{ margin-top: 15px;}
+            }
+        }
     }
 }

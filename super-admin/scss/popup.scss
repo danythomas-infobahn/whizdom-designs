@@ -1,89 +1,13 @@
 @import "partials";
 
 .popup-modal-wrap {
-    .popup-modal-dialog {
-        width: 100%;
-        max-width: 1520px;
-    }
+    // .popup-modal-dialog {
+    //     width: 100%;
+    //     max-width: 1520px;
+    // }
     .modal-content {
         border: 0;
         background: none;
-    }
-    &.edittag {
-        .popup-modal-dialog {
-            max-width: 630px;
-            @media ($sm-1679) {
-                max-width: 530px;
-            }
-            @media ($sm-991) {
-                max-width: 500px;
-            }
-            @media ($sm-579) {
-                max-width: 90%;
-                margin-left: auto;
-                margin-right: auto;
-            }
-        }
-    }
-    &.paymentplan {
-        .popup-modal-dialog {
-            max-width: 630px;
-            @media ($sm-1679) {
-                max-width: 530px;
-            }
-            @media ($sm-991) {
-                max-width: 500px;
-            }
-            @media ($sm-579) {
-                max-width: 90%;
-                margin-left: auto;
-                margin-right: auto;
-            }
-        }
-        .popup-wrap {
-            .field-wrap {
-                padding-bottom: 20px;
-            }
-        }
-    }
-    &.edit-student-wrap {
-        .popup-modal-dialog {
-            max-width: 1470px;
-            // @media ($sm-1679) {
-            //     max-width: 530px;
-            // }
-            // @media ($sm-991) {
-            //     max-width: 500px;
-            // }
-            // @media ($sm-579) {
-            //     max-width: 90%;
-            //     margin-left: auto;
-            //     margin-right: auto;
-            // }
-        }
-    }
-    &.edit-people-wrap {
-        .popup-modal-dialog {
-            max-width: 1580px;
-        }
-    }
-    &.edit-user-modal {
-        .custom-dialog {
-            max-width: 970px;
-        }
-    }
-    &.export-as-modal {
-        .custom-dialog {
-            max-width: 400px;
-        }
-    }
-    &.card-details {
-        .custom-dialog {
-            max-width: 510px;
-            .popup-wrap {
-                padding: 45px;
-            }
-        }
     }
 }
 
@@ -2207,4 +2131,60 @@
             }
         }
     }
+}
+
+.update-photo-modal{
+    .modal-dialog{
+        @media (min-width: 767px) {
+            max-width: 630px;
+        }
+    }
+    .popup-wrap{
+        padding: 40px 25px 25px;
+    }
+    .title{
+        padding-bottom: 30px;
+    }
+    .img-block{
+        min-height: 100px;
+        border-radius: 10px;
+        background: #102D6266;
+    }
+    .btn-wrap{
+        justify-content: center;
+        .btn{
+            border-radius: 10px;
+        }
+    }
+
+}
+.confirm-modal{
+    .confirm-data{
+        text-align: center;
+        .img-block{
+            margin-bottom: 30px;
+        }
+        h2{
+            width: 100%;
+            font-size: 23px;
+            font-weight: 700;
+            color: #0D295B;
+            font-family: $ralewayFont;
+            margin-bottom: 10px;
+        }
+        p{
+            color: rgba($color: #0D295B, $alpha: 0.5);
+        }
+    }
+    .popup-wrap .btn-wrap{
+        padding-top: 25px;
+        justify-content: center;
+        .btn{
+            width: 145px;
+        }
+    }
+}
+
+.edit-profile-modal{
+    
 }
