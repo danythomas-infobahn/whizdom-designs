@@ -114,6 +114,11 @@
   border-radius: 20px;
   outline: 0;
 }
+@media (max-width: 1679px) {
+  .add-link-wrap .link {
+    padding: 10px 15px;
+  }
+}
 .add-link-wrap .link.pmt-history {
   background: #b9d0fb;
 }
@@ -632,6 +637,11 @@
   background: #0d295b;
   padding: 50px 20px;
 }
+@media (max-width: 1679px) {
+  .student-popup-wrap .left-box-wrap {
+    max-width: 280px;
+  }
+}
 .student-popup-wrap .left-box-wrap .content-wrap {
   width: 230px;
   margin: 0 auto;
@@ -803,6 +813,11 @@
 .student-popup-wrap .right-box-wrap .content-wrap {
   padding: 50px;
 }
+@media (max-width: 1679px) {
+  .student-popup-wrap .right-box-wrap .content-wrap {
+    padding: 20px;
+  }
+}
 .student-popup-wrap .right-box-wrap .content-wrap .sub-title {
   font-size: 17px;
   color: #0d295b;
@@ -932,8 +947,13 @@
   color: #0d295b;
   font-weight: 500;
   text-decoration: underline;
-  margin: 0 0 0 10px;
+  margin: 0;
   line-height: 1.2;
+}
+@media (max-width: 1679px) {
+  .student-popup-wrap .right-box-wrap .content-wrap .in-parent-wrap .name {
+    font-size: 13px;
+  }
 }
 .student-popup-wrap .right-box-wrap .content-wrap .in-parent-wrap .action-listing {
   margin: 0 0 0 auto;
@@ -1205,6 +1225,11 @@
   background: #eef2f9;
   border-radius: 20px;
 }
+@media (max-width: 1679px) {
+  .student-accordian .custom-item .custom-header {
+    padding: 15px;
+  }
+}
 .student-accordian .custom-item .custom-header .acc-header-wrap {
   display: flex;
   justify-content: space-between;
@@ -1216,9 +1241,19 @@
   gap: 10px;
   margin-right: 20px;
 }
+@media (max-width: 1679px) {
+  .student-accordian .custom-item .custom-header .acc-header-wrap .left-wrap {
+    margin-right: 10px;
+  }
+}
 .student-accordian .custom-item .custom-header .acc-header-wrap .left-wrap .field-wrap {
   width: 311px;
   padding: 0;
+}
+@media (max-width: 1679px) {
+  .student-accordian .custom-item .custom-header .acc-header-wrap .left-wrap .field-wrap {
+    max-width: 250px;
+  }
 }
 .student-accordian .custom-item .custom-header .acc-header-wrap .left-wrap .field-wrap.auto {
   max-width: 260px;
@@ -1233,6 +1268,12 @@
   display: flex;
   align-items: center;
   justify-content: center;
+}
+@media (max-width: 1679px) {
+  .student-accordian .custom-item .custom-header .acc-header-wrap .left-wrap .grade-wrap {
+    height: 40px;
+    padding: 10px 15px;
+  }
 }
 .student-accordian .custom-item .custom-header .acc-header-wrap .left-wrap .status {
   background: rgba(21, 176, 26, 0.2);
@@ -1260,6 +1301,11 @@
   height: 52px;
   align-items: center;
 }
+@media (max-width: 1679px) {
+  .student-accordian .custom-item .custom-header .acc-header-wrap .right-wrap .box-num-wrap {
+    height: 40px;
+  }
+}
 .student-accordian .custom-item .custom-header .acc-header-wrap .right-wrap .box-num-wrap .txt {
   border-right: 1px solid rgba(12, 35, 76, 0.12);
   height: 100%;
@@ -1279,6 +1325,14 @@
 .student-accordian .custom-item .custom-header .acc-header-wrap .right-wrap .acc-arrow {
   width: 40px;
 }
+@media (max-width: 1679px) {
+  .student-accordian .custom-item .custom-header .acc-header-wrap .right-wrap .acc-arrow {
+    width: 30px;
+  }
+}
+.student-accordian .custom-item .custom-header .acc-header-wrap .right-wrap .acc-arrow img {
+  max-width: 100%;
+}
 .student-accordian .custom-item .custom-header.collapsed .acc-arrow {
   transform: rotate(180deg);
 }
@@ -1289,6 +1343,11 @@
 }
 .student-accordian .custom-item .custom-body .custom-body-conent {
   padding: 15px 20px;
+}
+@media (max-width: 1679px) {
+  .student-accordian .custom-item .custom-body .custom-body-conent {
+    padding: 15px;
+  }
 }
 .student-accordian .custom-item .custom-body .custom-body-conent .field-wrap .input-wrap.input-group {
   flex-wrap: nowrap !important;
@@ -1362,6 +1421,7 @@
 .student-accordian .custom-item .custom-body .payment-info-wrap .payment-plan-wrap {
   display: flex;
   gap: 10px;
+  flex-wrap: wrap;
 }
 .student-accordian .custom-item .custom-body .payment-info-wrap .payment-plan-wrap .box-wrap {
   background: #d5dff1;
@@ -1390,7 +1450,7 @@
   margin: 0 0 25px 0;
 }
 .student-accordian .custom-item .custom-body .payment-info-wrap.payment-info-tution .payment-plan-wrap .box-wrap {
-  width: 25%;
+  width: calc(20% - 10px);
 }
 .student-accordian .custom-item.custom-item {
   margin-top: 15px;

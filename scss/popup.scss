@@ -126,6 +126,9 @@
         padding: 10px 23px;
         border-radius: 20px;
         outline: 0;
+        @media ($sm-1679){
+            padding: 10px 15px;
+        }
         &.pmt-history {
             background: #b9d0fb;
             .img {
@@ -655,6 +658,9 @@
         border-radius: 30px;
         background: #0d295b;
         padding: 50px 20px;
+        @media ($sm-1679){
+            max-width: 280px;
+        }
         .content-wrap {
             width: 230px;
             margin: 0 auto;
@@ -834,6 +840,9 @@
             // scrollbar-width: thin;
 
             // height: calc(100vh - 315px);
+            @media ($sm-1679){
+                padding: 20px;
+            }
             .sub-title {
                 font-size: 17px;
                 color: #0d295b;
@@ -966,8 +975,11 @@
                     color: #0d295b;
                     font-weight: 500;
                     text-decoration: underline;
-                    margin: 0 0 0 10px;
+                    margin: 0;
                     line-height: 1.2;
+                    @media ($sm-1679){
+                        font-size: 13px;
+                    }
                 }
                 .action-listing {
                     margin: 0 0 0 auto;
@@ -1261,6 +1273,9 @@
             padding: 15px 20px;
             background: #eef2f9;
             border-radius: 20px;
+            @media ($sm-1679){
+                padding: 15px;
+            }
             .acc-header-wrap {
                 display: flex;
                 justify-content: space-between;
@@ -1270,9 +1285,15 @@
                     align-items: center;
                     gap: 10px;
                     margin-right: 20px;
+                    @media ($sm-1679){
+                        margin-right: 10px;
+                    }
                     .field-wrap {
                         width: 311px;
                         padding: 0;
+                        @media ($sm-1679){
+                            max-width: 250px;
+                        }
                         &.auto {
                             max-width: 260px;
                         }
@@ -1287,6 +1308,10 @@
                         display: flex;
                         align-items: center;
                         justify-content: center;
+                        @media ($sm-1679){
+                            height: 40px;
+                            padding: 10px 15px;
+                        }
                     }
                     .status {
                         background: rgba(21, 176, 26, 0.2);
@@ -1313,6 +1338,9 @@
                         border-radius: 30px;
                         height: 52px;
                         align-items: center;
+                        @media ($sm-1679){
+                            height: 40px;
+                        }
                         .txt {
                             border-right: 1px solid rgba(12, 35, 76, 0.12);
                             height: 100%;
@@ -1332,6 +1360,12 @@
                     }
                     .acc-arrow {
                         width: 40px;
+                        @media ($sm-1679){
+                            width: 30px;
+                        }
+                        img{
+                            max-width: 100%;
+                        }
                     }
                 }
             }
@@ -1347,6 +1381,9 @@
             margin: 0;
             .custom-body-conent {
                 padding: 15px 20px;
+                @media ($sm-1679){
+                    padding: 15px;
+                }
                 .field-wrap {
                     .input-wrap.input-group {
                         flex-wrap: nowrap !important;
@@ -1425,11 +1462,12 @@
                 .payment-plan-wrap {
                     display: flex;
                     gap: 10px;
+                    flex-wrap: wrap;
                     .box-wrap {
                         background: #d5dff1;
                         border-radius: 8px;
                         height: 67px;
-                        width: 20%;
+                        width: calc(100% / 5);
                         padding: 14px 18px;
                         position: relative;
                         .label-name {
@@ -1454,7 +1492,7 @@
                         margin: 0 0 25px 0;
                     }
                     .payment-plan-wrap .box-wrap {
-                        width: 25%;
+                        width: calc((100% / 5) - 10px);
                     }
                 }
             }
