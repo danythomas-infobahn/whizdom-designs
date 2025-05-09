@@ -712,7 +712,7 @@
         }
     }
     .action-hover-wrap {
-        position: relative;
+        position: relative; cursor: pointer;
         &:hover {
             .action-wrap {
                 opacity: 1;

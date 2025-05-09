@@ -725,6 +725,7 @@
 }
 .table-wrap .action-hover-wrap {
   position: relative;
+  cursor: pointer;
 }
 .table-wrap .action-hover-wrap:hover .action-wrap {
   opacity: 1;
