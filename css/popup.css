@@ -1325,6 +1325,14 @@
 .student-accordian .custom-item.custom-item {
   margin-top: 15px;
 }
+.student-accordian.donation-acc .custom-item .custom-body .custom-body-conent .payment-info-wrap {
+  padding-top: 0;
+}
+.student-accordian.donation-acc .custom-item .custom-body .custom-body-conent .payment-info-wrap .add-section-wrap .add-title-wrap {
+  border: none;
+  padding-bottom: 0;
+  margin-bottom: 17px;
+}
 
 .additional-charge-wrap .charge-head {
   display: flex;

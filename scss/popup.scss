@@ -1387,6 +1387,24 @@
             margin-top: 15px;
         }
     }
+    &.donation-acc{
+        .custom-item {
+            .custom-body {
+                .custom-body-conent {
+                    .payment-info-wrap{
+                    padding-top: 0;
+                    .add-section-wrap{
+                        .add-title-wrap{
+                            border: none;
+                            padding-bottom: 0;
+                            margin-bottom: 17px;
+                        }
+                    }
+                    }
+                }
+            }
+        }
+    }
 }
 
 .additional-charge-wrap {
