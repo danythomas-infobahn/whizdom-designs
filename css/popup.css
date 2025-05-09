@@ -1249,7 +1249,28 @@
   background-color: #EFF4FB;
   border-radius: 10px;
   margin-bottom: 3px;
-  padding: 14px 20px; }
+  padding: 14px 20px;
+  display: flex; }
+  .edit-acd-year-modal .grade-list-cover .grade-list-block-outer .grade-list-tab-cover .drag-block {
+    margin-right: 10px;
+    flex-shrink: 1; }
+    .edit-acd-year-modal .grade-list-cover .grade-list-block-outer .grade-list-tab-cover .drag-block .darg-btn {
+      border: none;
+      width: 45px;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: none;
+      background: #A6C1E64F;
+      border-radius: 10px; }
+      @media (max-width: 1679px) {
+        .edit-acd-year-modal .grade-list-cover .grade-list-block-outer .grade-list-tab-cover .drag-block .darg-btn {
+          width: 40px; }
+          .edit-acd-year-modal .grade-list-cover .grade-list-block-outer .grade-list-tab-cover .drag-block .darg-btn img {
+            width: 8px; } }
+  .edit-acd-year-modal .grade-list-cover .grade-list-block-outer .grade-list-tab-cover .right-lg {
+    flex-grow: 1; }
   .edit-acd-year-modal .grade-list-cover .grade-list-block-outer .grade-list-tab-cover .inp-right-block .input-group {
     flex-wrap: nowrap !important;
     font-size: 14px; }

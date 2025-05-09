@@ -1638,6 +1638,31 @@
                 border-radius: 10px;
                 margin-bottom: 3px;
                 padding: 14px 20px;
+                display: flex;
+                .drag-block{
+                    margin-right: 10px;
+                    flex-shrink: 1;
+                    .darg-btn{
+                        border: none;
+                        width: 45px;
+                        height: 100%;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        border: none;
+                        background: #A6C1E64F;
+                        border-radius: 10px;
+                        @media ($sm-1679) {
+                            width: 40px;
+                            img{
+                                width: 8px;
+                            }
+                        }
+                    }
+                }
+                .right-lg{
+                    flex-grow: 1;
+                }
                 .inp-right-block{
                     .input-group {
                         flex-wrap: nowrap !important;
