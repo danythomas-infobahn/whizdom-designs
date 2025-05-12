@@ -9,6 +9,31 @@
 /*** SP developers resolution ***/
 /*** laptop with HiDPI (High Dots Per Inch) resolution ***/
 /*** WSXGA (Wide Super Extended Graphics Array) resolution ***/
+.user-management-table {
+  height: calc(100vh - 380px);
+}
+@media (max-width: 1679px) {
+  .user-management-table {
+    height: calc(100vh - 360px);
+  }
+}
+@media (max-width: 1480px) {
+  .user-management-table {
+    height: calc(100vh - 355px);
+  }
+}
+@media (max-width: 991px) {
+  .user-management-table {
+    height: calc(100vh - 400px);
+  }
+}
+@media (max-width: 767px) {
+  .user-management-table {
+    height: auto;
+    max-height: inherit;
+  }
+}
+
 .sec-tab-btn-cover {
   background-color: rgba(116, 147, 166, 0.15);
   border-radius: 10px;
@@ -35,6 +60,8 @@
   width: 215px;
   background-color: transparent;
   border: none;
+  box-shadow: none;
+  outline: 0;
 }
 @media (max-width: 1679px) {
   .sec-tab-btn-cover .sec-tab-btn {
@@ -75,16 +102,37 @@
 .grades-wrapper {
   padding: 90px 70px 40px;
 }
+@media (max-width: 1679px) {
+  .grades-wrapper {
+    padding: 30px;
+  }
+}
 .grades-wrapper .grades-col {
   margin-bottom: 30px;
 }
+@media (max-width: 1679px) {
+  .grades-wrapper .grades-col {
+    margin-bottom: 20px;
+  }
+}
 .grades-wrapper .grades-card {
   align-items: center;
-  border: 1px solid #C2DAE8;
+  border: 1px solid #c2dae8;
   border-radius: 20px;
   height: 100%;
   width: 100%;
   padding: 25px;
+}
+@media (max-width: 1679px) {
+  .grades-wrapper .grades-card {
+    padding: 20px 15px;
+  }
+}
+@media (max-width: 991px) {
+  .grades-wrapper .grades-card {
+    padding: 15px 10px;
+    border-radius: 10px;
+  }
 }
 .grades-wrapper .grades-card .icon {
   margin-right: 15px;
@@ -95,12 +143,29 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background-color: #D6E5FF;
+  background-color: #d6e5ff;
+}
+@media (max-width: 1679px) {
+  .grades-wrapper .grades-card .icon {
+    width: 30px;
+    height: 30px;
+  }
+}
+@media (max-width: 991px) {
+  .grades-wrapper .grades-card .icon {
+    width: 26px;
+    height: 26px;
+  }
 }
 .grades-wrapper .grades-card .grd-label {
   font-weight: 500;
-  color: #0D295B;
+  color: #0d295b;
   font-size: 14px;
+}
+@media (max-width: 991px) {
+  .grades-wrapper .grades-card .grd-label {
+    font-size: 13px;
+  }
 }
 
 .years-wrapper {
@@ -126,7 +191,7 @@
   margin-bottom: 25px;
 }
 .years-col .years-card {
-  border: 1px solid #C2DAE8;
+  border: 1px solid #c2dae8;
   border-radius: 20px;
   height: 100%;
   width: 100%;
@@ -152,11 +217,11 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background-color: #D6E5FF;
+  background-color: #d6e5ff;
 }
 .years-col .years-card .card-title-block .left-block .grd-label {
   font-weight: 500;
-  color: #0D295B;
+  color: #0d295b;
   font-size: 19px;
 }
 @media (max-width: 1679px) {
@@ -184,7 +249,7 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background-color: #ECF3FF;
+  background-color: #ecf3ff;
   border-radius: 50%;
   width: 33px;
   height: 33px;
@@ -192,11 +257,11 @@
   border: none;
 }
 .years-col .years-card .card-title-block .right-block .dropdown-menu {
-  border-color: #C2DAE8;
+  border-color: #c2dae8;
   border-radius: 12px;
 }
 .years-col .years-card .card-title-block .right-block .dropdown-item {
-  color: #0D295B;
+  color: #0d295b;
   font-size: 14px;
 }
 @media (max-width: 1679px) {
@@ -229,7 +294,7 @@
 .years-col .years-card .date-cover .date-block h4 {
   margin-bottom: 0;
   font-size: 14px;
-  color: #0D295B;
+  color: #0d295b;
 }
 @media (max-width: 1679px) {
   .years-col .years-card .date-cover .date-block h4 {
@@ -237,7 +302,7 @@
   }
 }
 .years-col .years-card .bottom-block {
-  border-top: 1px solid #D5E5EF;
+  border-top: 1px solid #d5e5ef;
   padding-top: 12px;
   align-items: center;
 }
@@ -248,7 +313,7 @@
 }
 .years-col .years-card .bottom-block .label-block {
   font-size: 14px;
-  color: #0D295B;
+  color: #0d295b;
   font-weight: 600;
   padding-right: 10px;
 }
@@ -274,8 +339,7 @@
   width: 35px;
   height: 35px;
   border-radius: 50%;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   border: solid 3px #fff;
 }
 @media (max-width: 1679px) {
@@ -293,9 +357,9 @@
 .years-col .years-card .bottom-block .usr-img-block .num-block {
   border: solid 3px #fff;
   font-size: 13px;
-  color: #3159A0;
+  color: #3159a0;
   font-weight: 500;
-  background-color: #E1ECFF;
+  background-color: #e1ecff;
   border-radius: 30px;
   display: inline-flex;
   align-items: center;
@@ -318,3 +382,5 @@
     font-size: 12px;
   }
 }
+
+/*# sourceMappingURL=academic.css.map */

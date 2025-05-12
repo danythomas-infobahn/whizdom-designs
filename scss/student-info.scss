@@ -1,4 +1,6 @@
 @import "partials";
+
+
 .header-white-wrap {
     &.student-info {
         .button-wrap {
@@ -51,9 +53,19 @@
 
             .content-wrap {
                 overflow-y: auto;
+                overflow-x: hidden;
                 scrollbar-color: #7697c1 #0d295b;
                 scrollbar-width: thin;
                 height: calc(100vh - 345px);
+                @media ($sm-1679) {
+                    height: calc(100vh - 285px);
+                }
+                //height: calc(100vh - 265px);
+                @media ($sm-767) { height: auto;}
+                @media ($sm-479) {
+                    height: auto;
+                    width: 100%;
+                }
             }
         }
         .right-box-wrap {
@@ -63,85 +75,95 @@
                     scrollbar-color: #7697c1 #fff;
                     scrollbar-width: thin;
                     height: calc(100vh - 345px);
+                    @media ($sm-1679) {
+                        height: calc(100vh - 265px);
+                    }
+                    @media ($sm-767) { height: auto;}
                 }
-                .donation-plan-ftl-wrp{
+                .donation-plan-ftl-wrp {
                     overflow-y: auto;
                     scrollbar-color: #7697c1 #fff;
                     scrollbar-width: thin;
-                    height: calc(100vh - 345px);
+                    height: calc(100vh - 375px);
+                    @media ($sm-1679) {
+                        height: calc(100vh - 315px);
+                    }
                     .student-accordian {
-                        .custom-item{
+                        .custom-item {
                             background-color: #fff;
-                            border: 1px solid #C9D4EA;
-                            .custom-header{
+                            border: 1px solid #c9d4ea;
+                            .custom-header {
                                 background-color: #fff;
-                                .acc-header-wrap{
-                                    .left-wrap{
-                                        .in-parent-wrap{
-                                            padding:0;
+                                .acc-header-wrap {
+                                    .left-wrap {
+                                        .in-parent-wrap {
+                                            padding: 0;
                                             padding-right: 10px;
                                             max-width: 220px;
                                             width: 100%;
+                                            @media ($sm-1199) { height: auto; max-width: 100%;}
                                         }
-                                        .field-wrap{
-                                            &.auto{
+                                        .field-wrap {
+                                            &.auto {
                                                 width: 100%;
                                             }
                                         }
                                     }
                                 }
-                                .in-parent-wrap{
+                                .in-parent-wrap {
                                     border: none;
                                     border-radius: 0;
-                                    .name{
-                                    text-decoration: none;
+                                    .name {
+                                        text-decoration: none;
                                     }
                                 }
                             }
                         }
                     }
                     .add-link-wrap {
-                        .link{
-                            &.save-card{
+                        .link {
+                            &.save-card {
                                 font-weight: 500;
-                                color: #1E4690;
+                                color: #1e4690;
                                 padding: 10px;
-                                background-color: #E1EBFE;
+                                background-color: #e1ebfe;
                                 font-family: $primaryFont;
                             }
                         }
                     }
-                    .amt-blk{
+                    .amt-blk {
                         max-width: 300px;
                         width: 100%;
                         flex-shrink: 0;
-                        @media ($sm-1679){
+                        @media ($sm-1679) {
                             margin-right: 10px;
                             max-width: 250px;
                         }
+                        @media ($sm-991) {flex-direction: column; gap: 10px;}
                         .input-group {
                             margin-right: 0;
-                            @media ($sm-1679){
+                            @media ($sm-1679) {
                                 max-width: 120px;
                             }
-                            .input-group-text{
-                                background-color: #EDF2FA;
+                            @media ($sm-991) { margin-left: 0;}
+                            .input-group-text {
+                                background-color: #edf2fa;
                                 padding: 15px;
                                 width: auto;
-                                @media ($sm-1679){
+                                @media ($sm-1679) {
                                     height: 40px;
                                     font-size: 12px;
                                 }
-                                .exchange{
+                                .exchange {
                                     left: 75px;
-                                    @media ($sm-1679){
+                                    @media ($sm-1679) {
                                         left: 65px;
                                     }
                                 }
                             }
-                            .form-control{
-                                background-color: #EDF2FA;
-                                @media ($sm-1679){
+                            .form-control {
+                                background-color: #edf2fa;
+                                @media ($sm-1679) {
                                     height: 40px;
                                     font-size: 12px;
                                 }
@@ -149,21 +171,21 @@
                         }
                     }
                 }
-                .linked-student-wrp{
+                .linked-student-wrp {
                     padding-left: 0;
                     padding-right: 0;
                     display: flex;
                     flex-direction: column;
                     .student-accordian {
                         .custom-item {
-                            border: 1px solid #C9D4EA;
+                            border: 1px solid #c9d4ea;
                             background-color: #fff;
-                            .custom-header{
+                            .custom-header {
                                 background-color: #fff;
                             }
                         }
                     }
-                    .grand-total-wrap{
+                    .grand-total-wrap {
                         margin-top: auto;
                     }
                 }
@@ -184,9 +206,35 @@
     scrollbar-width: thin;
     height: calc(100vh - 385px);
     margin: 0 -15px;
+    @media ($sm-1679) {
+        height: calc(100vh - 315px);
+    }
+    @media ($sm-1481) {
+        max-width: 100%;
+        padding: 0;
+        margin: 0;
+    }
+    @media ($sm-767) {
+        overflow-x: hidden;
+        height: auto;
+    }
+    @media ($sm-479) {
+        height: auto;
+    }
     .row-align {
         + .row-align {
             padding-top: 48px;
+            @media ($sm-1679) {
+                padding-top: 20px;
+            }
+        }
+    }
+    .address-scroll {
+        @media ($sm-1481) {
+            width: 810px;
+        }
+        @media ($sm-767) {
+            width: auto;
         }
     }
     .view-label-wrap {
@@ -195,21 +243,37 @@
         height: 67px;
         padding: 14px 18px;
         position: relative;
+        @media ($sm-991) {
+            height: 58px;
+            padding: 10px;
+        }
+        @media ($sm-767) {
+            margin-bottom: 5px;
+        }
         .label-name {
             font-size: 14px;
             color: #1e4690;
             opacity: 0.5;
             line-height: 1;
             margin: 0 0 8px 0;
+            @media ($sm-991) {
+                font-size: 12px;
+            }
         }
         .label-value {
             font-size: 14px;
             color: #1e4690;
             font-weight: 500;
             line-height: 1;
+            @media ($sm-991) {
+                font-size: 12px;
+            }
         }
         &.set-primary-wrap {
             padding: 14px 90px 14px 18px;
+            @media ($sm-991) {
+                padding: 10px 90px 10px 10px;
+            }
         }
         .primary {
             display: flex;
@@ -271,10 +335,10 @@
 .row-section {
     .address-view-wrap {
         height: auto;
-        padding-bottom: 30px;
+        margin-bottom: 30px;
         .row-align {
             & + .row-align {
-                padding-top: 10px;
+                margin-top: 10px;
             }
         }
     }
@@ -293,9 +357,24 @@
     }
 }
 
+.salutation-scroll-wrap{
+
+    overflow-y: auto;
+    scrollbar-color: #7697c1 #fff;
+    scrollbar-width: thin;
+
+
+}
 .salutations-content-wrap {
     display: flex;
     gap: 10px;
+
+    @media ($sm-1481) {
+            width: 810px;
+        }
+        @media ($sm-767) {
+            width: auto; flex-direction: column; width: 100%;
+        }
     .box-wrap {
         background: #d5dff1;
         border-radius: 8px;
@@ -303,6 +382,7 @@
         width: 25%;
         padding: 14px 18px;
         position: relative;
+        @media ($sm-767) {width: 100%;}
         .label-name {
             font-size: 14px;
             color: #1e4690;
@@ -315,6 +395,7 @@
             color: #1e4690;
             font-weight: 500;
             line-height: 1;
+            @media (max-width: 1899px) { font-size: 13px;}
         }
     }
 }

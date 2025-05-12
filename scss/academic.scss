@@ -1,6 +1,22 @@
 @import "partials";
-.sec-tab-btn-cover{
-    background-color: rgba($color: #7493A6, $alpha: 0.15);
+.user-management-table {
+    height: calc(100vh - 380px);
+    @media ($sm-1679) {
+        height: calc(100vh - 360px);
+    }
+    @media ($sm-1481) {
+        height: calc(100vh - 355px);
+    }
+    @media ($sm-991) {
+        height: calc(100vh - 400px);
+    }
+    @media ($sm-767) {
+        height: auto;
+        max-height: inherit;
+    }
+}
+.sec-tab-btn-cover {
+    background-color: rgba($color: #7493a6, $alpha: 0.15);
     border-radius: 10px;
     margin-bottom: 15px;
     padding: 5px;
@@ -8,20 +24,20 @@
         justify-content: space-between;
         display: flex;
     }
-    .sec-tab-btn{
+    .sec-tab-btn {
         text-align: center;
         display: inline-flex;
         align-items: center;
         justify-content: center;
         padding: 12px 20px;
         font-size: 16px;
-        color: #000000CC;
+        color: #000000cc;
         border-radius: 14px;
-        transition: .3s;
+        transition: 0.3s;
         height: 55px;
         width: 215px;
         background-color: transparent;
-        border: none;
+        border: none; box-shadow: none; outline: 0;
         @media ($sm-1679) {
             height: 50px;
             width: 170px;
@@ -44,24 +60,29 @@
         @media (max-width: 400px) {
             width: 49%;
         }
-        &.active, &:hover{
+        &.active,
+        &:hover {
             background-color: #fff;
         }
     }
 }
-.grades-wrapper{
+.grades-wrapper {
     padding: 90px 70px 40px;
-    .grades-col{
+    @media ($sm-1679) { padding: 30px;}
+    .grades-col {
         margin-bottom: 30px;
+        @media ($sm-1679) { margin-bottom: 20px;}
     }
-    .grades-card{
+    .grades-card {
         align-items: center;
-        border: 1px solid #C2DAE8;
+        border: 1px solid #c2dae8;
         border-radius: 20px;
         height: 100%;
         width: 100%;
         padding: 25px;
-        .icon{
+        @media ($sm-1679) { padding: 20px 15px;}
+         @media ($sm-991) { padding: 15px 10px; border-radius: 10px;}
+        .icon {
             margin-right: 15px;
             flex-shrink: 0;
             width: 35px;
@@ -70,17 +91,20 @@
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            background-color: #D6E5FF;
+            background-color: #d6e5ff;
+            @media ($sm-1679) { width: 30px; height: 30px;}
+            @media ($sm-991) { width: 26px; height: 26px;}
         }
-        .grd-label{
+        .grd-label {
             font-weight: 500;
-            color: #0D295B;
+            color: #0d295b;
             font-size: 14px;
+             @media ($sm-991) { font-size: 13px;}
         }
     }
 }
 
-.years-wrapper{
+.years-wrapper {
     padding: 50px 45px 40px;
     @media ($sm-1679) {
         padding: 35px 30px 30px;
@@ -92,10 +116,10 @@
         padding: 20px 15px;
     }
 }
-.years-col{
+.years-col {
     margin-bottom: 25px;
-    .years-card{
-        border: 1px solid #C2DAE8;
+    .years-card {
+        border: 1px solid #c2dae8;
         border-radius: 20px;
         height: 100%;
         width: 100%;
@@ -103,11 +127,11 @@
         @media ($sm-1481) {
             padding: 15px;
         }
-        .card-title-block{
+        .card-title-block {
             margin-bottom: 15px;
-            .left-block{
+            .left-block {
                 align-items: center;
-                .icon{
+                .icon {
                     margin-right: 15px;
                     flex-shrink: 0;
                     width: 35px;
@@ -116,11 +140,11 @@
                     display: inline-flex;
                     align-items: center;
                     justify-content: center;
-                    background-color: #D6E5FF;
+                    background-color: #d6e5ff;
                 }
-                .grd-label{
+                .grd-label {
                     font-weight: 500;
-                    color: #0D295B;
+                    color: #0d295b;
                     font-size: 19px;
                     @media ($sm-1679) {
                         font-size: 16px;
@@ -128,35 +152,35 @@
                     @media ($sm-1481) {
                         font-size: 15px;
                     }
-                }               
+                }
             }
-            .right-block{
+            .right-block {
                 margin-left: auto;
-                .dropdown-btn{
+                .dropdown-btn {
                     outline: none;
                     border: none;
                     padding: 2px 3px;
-                    &::after{
+                    &::after {
                         display: none;
                     }
                 }
-                .cntrl-btn{
+                .cntrl-btn {
                     display: inline-flex;
                     align-items: center;
                     justify-content: center;
-                    background-color: #ECF3FF;
+                    background-color: #ecf3ff;
                     border-radius: 50%;
                     width: 33px;
                     height: 33px;
                     padding: 0;
                     border: none;
                 }
-                .dropdown-menu{
-                    border-color: #C2DAE8;
+                .dropdown-menu {
+                    border-color: #c2dae8;
                     border-radius: 12px;
                 }
-                .dropdown-item{
-                    color: #0D295B;
+                .dropdown-item {
+                    color: #0d295b;
                     font-size: 14px;
                     @media ($sm-1679) {
                         font-size: 13px;
@@ -164,42 +188,42 @@
                 }
             }
         }
-        .date-cover{
+        .date-cover {
             margin-bottom: 18px;
             @media ($sm-1679) {
                 margin-bottom: 15px;
             }
-            .date-block{
+            .date-block {
                 width: 50%;
                 padding-right: 10px;
-                p{
-                    color: rgba($color: #0D295B, $alpha: 0.5);
+                p {
+                    color: rgba($color: #0d295b, $alpha: 0.5);
                     font-size: 13px;
                     margin-bottom: 3px;
                     @media ($sm-1679) {
                         font-size: 12px;
                     }
                 }
-                h4{
+                h4 {
                     margin-bottom: 0;
                     font-size: 14px;
-                    color: #0D295B;
+                    color: #0d295b;
                     @media ($sm-1679) {
                         font-size: 13px;
                     }
                 }
             }
         }
-        .bottom-block{
-            border-top: 1px solid #D5E5EF;
+        .bottom-block {
+            border-top: 1px solid #d5e5ef;
             padding-top: 12px;
             align-items: center;
             @media ($sm-1441) {
                 padding-top: 10px;
             }
-            .label-block{
+            .label-block {
                 font-size: 14px;
-                color: #0D295B;
+                color: #0d295b;
                 font-weight: 600;
                 padding-right: 10px;
                 @media ($sm-1679) {
@@ -209,13 +233,13 @@
                     font-size: 12px;
                 }
             }
-            .usr-img-block{
+            .usr-img-block {
                 margin-left: auto;
                 display: flex;
                 align-items: center;
-                .img-block{
+                .img-block {
                     margin-left: -8px;
-                    img{
+                    img {
                         width: 35px;
                         height: 35px;
                         border-radius: 50%;
@@ -231,12 +255,12 @@
                         }
                     }
                 }
-                .num-block{
+                .num-block {
                     border: solid 3px #fff;
                     font-size: 13px;
-                    color: #3159A0;
+                    color: #3159a0;
                     font-weight: 500;
-                    background-color: #E1ECFF;
+                    background-color: #e1ecff;
                     border-radius: 30px;
                     display: inline-flex;
                     align-items: center;

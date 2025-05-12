@@ -8,15 +8,19 @@
             th {
                 &.people-th-col-1 {
                     min-width:400px ;
+                     @media ($sm-1679) {min-width: 340px;}
                 }
                 &.people-th-col-2 {
                     min-width:400px ;
+                    @media ($sm-1679) {min-width:340px ;}
                 }
                 &.people-th-col-3 {
                     min-width:200px ;
+                    @media ($sm-1679) {min-width:160px ;}
                 }
                 &.people-th-col-4 {
                     min-width:190px ;
+                    @media ($sm-1679) {min-width:170px ;}
                 }
                 &.people-th-col-5 {
                     min-width:140px ;
