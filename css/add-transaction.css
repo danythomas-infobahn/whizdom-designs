@@ -88,6 +88,11 @@
     padding-bottom: 0px;
   }
 }
+.transaction-modal .modal-dialog .input-wrap .form-control {
+  padding: 10px;
+  text-align: center;
+  font-size: 13px;
+}
 .transaction-modal .modal-dialog .form-control {
   height: 52px;
   border-radius: 30px;
@@ -283,20 +288,20 @@
 }
 .transaction-modal .radio-group {
   display: flex;
-  gap: 20px;
-}
-@media (max-width: 1441px) {
-  .transaction-modal .radio-group {
-    gap: 7px;
-  }
 }
 .transaction-modal .custom-radio {
   position: relative;
   display: flex;
   align-items: center;
 }
+.transaction-modal .custom-radio + .custom-radio {
+  margin-left: 5px;
+}
 .transaction-modal .custom-radio input[type=radio] {
   display: none;
+}
+.transaction-modal .custom-radio input:checked ~ label::before {
+  background-color: #BC2036;
 }
 .transaction-modal .custom-radio label {
   display: flex;
@@ -316,7 +321,6 @@
   text-transform: capitalize;
   transition: all 0.3s ease;
   height: 52px;
-  width: 160px;
 }
 @media (max-width: 1679px) {
   .transaction-modal .custom-radio label {
@@ -328,7 +332,6 @@
   .transaction-modal .custom-radio label {
     height: 42px;
     font-size: 12px;
-    width: 120px;
     gap: 8px;
   }
 }
@@ -349,7 +352,6 @@
   content: "";
   width: 10px;
   height: 10px;
-  background-color: #BC2036;
   flex-shrink: 0;
   border-radius: 50%;
   display: inline-block;
@@ -389,3 +391,5 @@
     margin-right: 0px !important;
   }
 }
+
+/*# sourceMappingURL=add-transaction.css.map */

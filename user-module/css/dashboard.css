@@ -10,7 +10,7 @@
 /*** laptop with HiDPI (High Dots Per Inch) resolution ***/
 /*** WSXGA (Wide Super Extended Graphics Array) resolution ***/
 .dashboard-wrap {
-  background: #0B224B url(../img/user-bg.svg) no-repeat left bottom;
+  background: #0b224b url(../img/user-bg.svg) no-repeat left bottom;
   height: 100vh;
   display: flex;
 }
@@ -264,6 +264,14 @@
 .search-mob-wrap .input-wrap .txt::placeholder {
   opacity: 1;
   color: #b8cef5;
+}
+
+.user-student-content {
+  background: red;
+  height: calc(100vh - 95px);
+  background: #E7EDF9;
+  border-radius: 30px 0 30px 0;
+  margin: 30px 0 0 0;
 }
 
 /*# sourceMappingURL=dashboard.css.map */

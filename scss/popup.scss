@@ -387,6 +387,7 @@
                 }
             }
             &.linkedin {
+                &+.linkedin{margin-top: 10px;}
                 .img {
                     width: 35px;
                     height: 35px;
@@ -1114,7 +1115,8 @@
                 }
                 .plus {
                     position: absolute;
-                    right: -50px;
+                    right:-28px;
+                    img{width: 30px;}
                 }
                 .img {
                     width: 35px;

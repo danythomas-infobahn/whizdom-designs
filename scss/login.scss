@@ -6,8 +6,8 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 40px;
-    @media ($sm-1679) { padding: 30px 20px;}
+    padding: 40px 55px 40px 100px;
+    @media ($sm-1679) { padding: 20px 30px 20px 50px;}
     @media ($sm-767) { height: auto; padding: 25px; flex-direction: column;}
     .left-wrap {
         display: flex;

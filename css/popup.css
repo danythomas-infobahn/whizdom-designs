@@ -262,6 +262,7 @@
   width: 100%;
   padding: 10px 20px;
   color: #0c234c;
+  box-shadow: none;
 }
 @media (max-width: 1679px) {
   .popup-wrap .field-wrap .input-wrap input {
@@ -389,11 +390,7 @@
   color: #0c234c;
   font-weight: 400;
   position: relative;
-}
-@media (max-width: 767px) {
-  .popup-wrap .field-wrap .bg-info-wrap .name {
-    white-space: nowrap;
-  }
+  white-space: nowrap;
 }
 .popup-wrap .field-wrap .bg-info-wrap .name .status {
   font-size: 14px;
@@ -417,6 +414,9 @@
 }
 .popup-wrap .field-wrap .bg-info-wrap .name .status.paid:before {
   background: #00b269;
+}
+.popup-wrap .field-wrap .bg-info-wrap.linkedin + .linkedin {
+  margin-top: 10px;
 }
 .popup-wrap .field-wrap .bg-info-wrap.linkedin .img {
   width: 35px;
@@ -1071,6 +1071,7 @@
   border-radius: 12px;
   width: 100%;
   padding: 10px 20px;
+  overflow: auto;
 }
 @media (max-width: 1679px) {
   .student-popup-wrap .right-box-wrap .content-wrap .tagselect-wrap {
@@ -1174,10 +1175,14 @@
 }
 .student-popup-wrap .right-box-wrap .content-wrap .in-parent-wrap.updated .name {
   text-decoration: none;
+  flex: 1;
 }
 .student-popup-wrap .right-box-wrap .content-wrap .in-parent-wrap .plus {
   position: absolute;
-  right: -50px;
+  right: -28px;
+}
+.student-popup-wrap .right-box-wrap .content-wrap .in-parent-wrap .plus img {
+  width: 30px;
 }
 .student-popup-wrap .right-box-wrap .content-wrap .in-parent-wrap .img {
   width: 35px;
@@ -3069,6 +3074,146 @@
   width: auto;
   outline: 0;
   box-shadow: none;
+}
+
+/* React Component*/
+.react-select__option {
+  background: #fff !important;
+  color: #000 !important;
+  font-size: 12px !important;
+}
+
+.react-datepicker-wrapper {
+  width: 100%;
+}
+
+.react-datepicker__month-container * {
+  font-family: "Inter", sans-serif !important;
+}
+
+.react-datepicker__day--keyboard-selected, .react-datepicker__month-text--keyboard-selected, .react-datepicker__quarter-text--keyboard-selected, .react-datepicker__year-text--keyboard-selected, .react-datepicker__day--selected, .react-datepicker__day--in-selecting-range, .react-datepicker__day--in-range, .react-datepicker__month-text--selected, .react-datepicker__month-text--in-selecting-range, .react-datepicker__month-text--in-range, .react-datepicker__quarter-text--selected, .react-datepicker__quarter-text--in-selecting-range, .react-datepicker__quarter-text--in-range, .react-datepicker__year-text--selected, .react-datepicker__year-text--in-selecting-range, .react-datepicker__year-text--in-range {
+  background: #bc2036 !important;
+  color: #fff !important;
+}
+
+h2.react-datepicker__current-month {
+  padding: 0 0 10px 0 !important;
+}
+
+.form-control.PhoneInput {
+  padding: 0;
+  border-radius: 25px;
+  padding: 10px;
+  height: 52px;
+  display: flex;
+}
+@media (max-width: 1679px) {
+  .form-control.PhoneInput {
+    height: 48px;
+  }
+}
+@media (max-width: 479px) {
+  .form-control.PhoneInput {
+    height: 42px;
+  }
+}
+.form-control.PhoneInput .PhoneInputInput {
+  padding: 0 !important;
+  margin: 0 !important;
+  border: 0 !important;
+  height: auto !important;
+}
+
+.css-b62m3t-container {
+  font-size: 14px;
+  background-color: #fff;
+  border: 1px solid #e8e6fe;
+  outline: 0;
+  box-shadow: none;
+  height: 52px;
+  border-radius: 30px;
+  width: 100%;
+  padding: 10px 30px 10px 20px;
+  color: #0c234c;
+  display: flex;
+  align-items: center;
+}
+@media (max-width: 1679px) {
+  .css-b62m3t-container {
+    font-size: 12px;
+    height: 48px;
+    padding: 8px 30px 8px 15px;
+  }
+}
+@media (max-width: 479px) {
+  .css-b62m3t-container {
+    height: 42px;
+  }
+}
+
+.react-select__single-value {
+  font-size: 14px;
+  color: #0c234c;
+}
+@media (max-width: 1679px) {
+  .react-select__single-value {
+    font-size: 12px;
+  }
+}
+
+.react-select__input {
+  font-size: 14px;
+  color: #0c234c;
+}
+@media (max-width: 1679px) {
+  .react-select__input {
+    font-size: 12px;
+  }
+}
+.react-select__input::placeholder {
+  opacity: 1 !important;
+  color: #0c234c !important;
+}
+
+.css-hlgwow, .react-select__placeholder, .react-select__input-container, .react-select__control {
+  padding: 0 !important;
+  margin: 0 !important;
+  min-height: inherit !important;
+  width: 100%;
+}
+
+.status-wrap {
+  display: flex;
+  align-items: center;
+}
+.status-wrap .css-b62m3t-container {
+  border: 0;
+  height: auto;
+  padding: 0;
+}
+
+.name .css-b62m3t-container {
+  border: 0;
+  height: auto;
+  padding: 0;
+  margin: 0;
+}
+
+.tagselect-wrap .css-b62m3t-container {
+  border: 0;
+  height: auto;
+  padding: 0;
+  margin: 0;
+}
+
+.react-select__value-container {
+  padding: 0 !important;
+}
+
+.react-select__indicators {
+  padding-right: 0 !important;
+  margin-bottom: 0 !important;
+  align-items: start !important;
 }
 
 /*# sourceMappingURL=popup.css.map */
