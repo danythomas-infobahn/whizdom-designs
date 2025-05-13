@@ -1,0 +1,295 @@
+@import "partials";
+
+.login-wrap {
+    background: #0B224B url(../img/login-bg-pattern.svg) no-repeat top center / cover;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px;
+    @media ($sm-1679) { padding: 30px 20px;}
+    @media ($sm-767) { height: auto; padding: 25px; flex-direction: column;}
+    &:after{ content: '' ; position: absolute; inset: 0 0 0 auto; background: url(../img/login-bg.svg) no-repeat right bottom; width: 100%; height: 100%;}
+    .left-wrap {
+        display: flex;
+        align-items: start;
+        flex-direction: column;
+        justify-content: center;
+        position: relative;
+        height: 100%; z-index: 9;
+        .logo-wrap {
+            max-width: 210px;
+            position: absolute;
+            top: 0;
+            @media ($sm-1679) {
+                max-width: 190px;
+            }
+            @media ($sm-1199) { 
+                max-width: 160px;
+            }
+            @media ($sm-767) {position: inherit; max-width: 130px; margin: 0 auto 30px auto;}
+            img {
+                max-width: 100%;
+            }
+        }
+        .content-wrap {
+            max-width: 410px;
+            @media ($sm-1199) { max-width: 340px;}
+            @media ($sm-991) { max-width: 270px;}
+            @media ($sm-767) { text-align: center; padding-bottom: 20px;}
+            .title {
+                font-family: $ralewayFont;
+                font-size: 43px;
+                color: #ffffff;
+                font-weight: 700;
+                line-height: 1.2;
+                margin: 0;
+                padding: 0 0 20px 0;
+                @media ($sm-1679) {
+                    font-size: 38px;
+                    padding-bottom: 15px;
+                }
+                @media ($sm-1199) { font-size: 32px;}
+                @media ($sm-991) { font-size: 28px; padding-bottom: 10px;}
+                @media ($sm-767) { font-size: 24px; padding-bottom: 5px;}
+                span {
+                    font-weight: 400;
+                    display: block;
+                }
+            }
+            .des {
+                font-size: 18px;
+                color: #ffffff;
+                line-height: 1.4;
+                font-weight: 300;
+                font-family: $ralewayFont;
+                margin: 0;
+                padding: 0 60px 0 0;
+                @media ($sm-1679) {
+                    font-size: 16px;
+                }
+                @media ($sm-1199) { font-size: 14px; padding: 0;}
+                @media ($sm-991) { font-size: 12px;}
+            }
+        }
+    }
+    .form-wrap {
+        width: 670px;
+        border-radius: 30px;
+        background: #ffffff;
+        display: flex;
+        justify-content: center; position: relative; z-index: 9;
+        padding: 60px 20px;
+        @media ($sm-1679) {
+            width: 550px;
+            padding: 30px 20px;
+        }
+        @media ($sm-1199) { padding: 25px 40px; width: 440px;}
+        @media ($sm-991) { width: 380px;}
+        @media ($sm-767) { width: 100%; margin: 0 auto; padding: 15px 20px; border-radius: 20px;}
+        .content-wrap {
+            width: 470px;
+            display: flex;
+            align-items: start;
+            flex-direction: column;
+            @media ($sm-1679) {
+                width: 410px;
+            }
+            @media ($sm-1199) { width: 100%;}
+            .logo-wrap {
+                max-width: 200px;
+                padding-bottom: 40px;
+                @media ($sm-1679) {
+                    max-width: 180px;
+                    //padding-bottom: 40px;
+                }
+                @media ($sm-1199) {  max-width: 150px;}
+                @media ($sm-991) {  max-width: 130px; padding-bottom: 20px;}
+                @media ($sm-767) { max-width: 110px;}
+                img {
+                    max-width: 100%;
+                }
+            }
+            .head-wrap {
+                padding-bottom: 40px;
+                text-align: left;
+                @media ($sm-1679) {
+                    padding-bottom: 30px;
+                }
+                @media ($sm-991) { padding-bottom: 20px;}
+                .title {
+                    font-family: $ralewayFont;
+                    font-size: 35px;
+                    color: #0c234c;
+                    font-weight: 600;
+                    line-height: 1.2;
+                    margin: 0;
+                    padding: 0 0 15px 0;
+                    @media ($sm-1679) {
+                        font-size: 30px;
+                        padding: 0 0 10px 0;
+                    }
+                    @media ($sm-1199) { font-size: 28px;}
+                    @media ($sm-991) { font-size: 26px; padding: 0 0 5px 0;}
+                    @media ($sm-767) { font-size: 22px;}
+                    span {
+                        font-weight: 400;
+                    }
+                }
+                .des {
+                    font-size: 18px;
+                    color: #0c234c;
+                    line-height: 1.4;
+                    font-weight: 300;
+                    font-family: $ralewayFont;
+                    margin: 0;
+                    padding: 0 0 0 0;
+                    text-align: center;
+                    @media ($sm-1679) {
+                        font-size: 16px;
+                    }
+                    @media ($sm-1199) { font-size: 14px;}
+                    @media ($sm-991) { font-size: 12px;}
+                }
+            }
+            .form-content-wrap {
+                width: 100%;
+                .input-outer-wrap {
+                    padding: 0 0 30px 0;
+                    .label {
+                        font-size: 18px;
+                        color: #0c234c;
+                        font-weight: 400;
+                        font-family: $ralewayFont;
+                        margin: 0 0 5px 0; position: relative;
+                        @media ($sm-1679) {
+                            font-size: 16px;
+                        }
+                        @media ($sm-1199) { font-size: 14px;}
+                        @media ($sm-767) { font-size: 13px;}
+                    }
+                    .input-wrap {
+                        position: relative;
+                        .eye{position: absolute; inset: 0 25px 0 auto; margin: auto;}
+                        .txt {
+                            height: 60px;
+                            border: 1px solid #a8b8d4;
+                            border-radius: 30px;
+                            font-size: 18px;
+                            color: #a8b8d4;
+                            font-weight: 300;
+                            font-family: $ralewayFont;
+                            width: 100%;
+                            outline: 0;
+                            padding: 10px 30px;
+                            @media ($sm-1679) {
+                                height: 50px;
+                                font-size: 14px;
+                                padding: 10px 20px;
+                            }
+                            @media ($sm-991) { height: 40px;}
+                            @media ($sm-767) { height: 38x; font-family: 12px;}
+                            &::placeholder {
+                                opacity: 1;
+                                color: #a8b8d4;
+                            }
+                        }
+                        .error {
+                            position: absolute;
+                            bottom: -18px;
+                            font-size: 10px;
+                            color: #ff0000;
+                        }
+                    }
+                }
+            }
+            .btn-wrap {
+                width: 100%;
+                padding-bottom: 50px;
+                @media ($sm-1679) {
+                    padding-bottom: 30px;
+                }
+                @media ($sm-991) { padding-bottom: 20px;}
+                .btn-red {
+                    background: #bc2036;
+                    font-size: 20px;
+                    color: #ffffff;
+                    font-family: $ralewayFont;
+                    font-weight: 500;
+                    height: 60px;
+                    border-radius: 30px;
+                    display: block;
+                    width: 100%;
+                    outline: 0;
+                    box-shadow: none;
+                    border: 0;
+                    @media ($sm-1679) {
+                        height: 50px;
+                        font-size: 16px;
+                    }
+                    @media ($sm-991) { height: 50px; }
+                    @media ($sm-767) { font-size: 14px; height: 40px;}
+                }
+            }
+            .forgot-wrap {
+                padding-bottom: 0; width: 100%; text-align: center;
+                @media ($sm-1679) {
+                    padding-bottom: 30px;
+                }
+                @media ($sm-991) { padding-bottom: 20px;}
+                .link {
+                    font-size: 18px;
+                    color: #0c234c;
+                    text-decoration: none;
+                    font-family: $ralewayFont;
+                    font-weight: 400;
+                    @media ($sm-1679) {
+                        font-size: 16px;
+                    }
+                    @media ($sm-1199) { font-size: 14px;}
+                    @media ($sm-767) { font-size: 12px;}
+                }
+            }
+            // .copy {
+            //     font-size: 18px;
+            //     color: #0c234c;
+            //     line-height: 1.4;
+            //     font-weight: 400;
+            //     font-family: $ralewayFont;
+            //     margin: 0;
+            //     padding: 0 0 0 0;
+            //     text-align: center;
+            //     @media ($sm-1679) {
+            //         font-size: 16px;
+            //     }
+            //     @media ($sm-1199) { font-size: 14px;}
+            //     @media ($sm-767) { font-size: 12px;}
+            // }
+        }
+        .copy-position{position: absolute; bottom: -60px; padding: 0; margin: 0; font-size: 18px; color: #fff; line-height: 1.4; font-weight: 400; font-family: $ralewayFont;}
+    }
+    &.new-pasword{
+        &:before{ content: '' ; position: absolute; inset: 0 auto 0 0; background: url(../img/pattern-new-password.svg) no-repeat left center / cover; width: 100%; height: 100%;}
+        .left-wrap{
+            .content-wrap{max-width: 440px;
+                .img{max-width: 225px; margin-bottom: 45px;}
+                .title{ font-size: 35px; padding-bottom: 10px;
+                    span{display: inline-block;}
+                }
+                .des{font-size: 20px; padding: 0;}
+            }
+        }
+        .form-wrap{ width: 625px; padding: 70px; 
+            .content-wrap{
+                .form-content-wrap{
+                    .input-outer-wrap{ padding-bottom: 40px;
+                        .input-wrap{
+                            .txt{padding: 10px 60px 10px 20px;}
+                        }
+                    }
+                }
+                .btn-wrap{padding: 15px 0 0 0;}
+            }
+        }
+    }
+}
