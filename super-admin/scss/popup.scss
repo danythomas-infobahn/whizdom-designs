@@ -2214,7 +2214,7 @@
     }
 }
 
-.edit-profile-modal{
+.edit-profile-modal,.add-school-modal{
     .form-scroll{
         @media ($sm-767){
             overflow-y: auto;
