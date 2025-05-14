@@ -2278,6 +2278,10 @@
 }
 
 .edit-acd-year-modal {
+    .modal-dialog{
+        @media ($sm-991) { max-width: 740px;}
+        @media ($sm-767) { max-width: 95%;}
+    }
     label {
         sup {
             color: #d9475c;
@@ -2469,6 +2473,7 @@
                 margin-bottom: 3px;
                 padding: 14px 20px;
                 display: flex;
+                @media ($sm-579) { padding: 10px;}
                 .drag-block {
                     margin-right: 10px;
                     flex-shrink: 1;
@@ -2513,6 +2518,7 @@
                             color: #0c234c;
                             width: auto;
                             background-color: #fff;
+                            @media ($sm-579) { width:80px; margin-right: 5px;}
                         }
                     }
                 }
@@ -2521,6 +2527,7 @@
                     background-image: url("../img/select-drp.svg");
                     background-position: calc(100% - 20px) center;
                     background-repeat: no-repeat;
+                    @media ($sm-1679) { background-size: 10px;}
                 }
                 .top-wrapper {
                     .col-right {
@@ -2530,6 +2537,8 @@
                     .inp-right-block {
                         align-items: center;
                         margin-left: auto;
+                        @media ($sm-767) { margin-left: 15px; margin-top: 10px;}
+                        @media ($sm-479) { flex-direction: column; gap: 10px; align-items: start;}
                     }
                     .input-group-fee {
                         max-width: 170px;
@@ -2571,8 +2580,10 @@
                     padding-top: 10px;
                     .col-right {
                         padding-left: 0;
+                        @media ($sm-767) { padding-left: 15px;}
                         .inp-right-block {
                             align-items: flex-end;
+                            @media ($sm-479) { flex-direction: column; align-items: start; gap:10px}
                         }
                     }
                     .input-group-fee {
@@ -2592,8 +2603,11 @@
                         border: 1px solid #c2c0cca6;
                         width: 130px;
                         height: 48px;
+                        @media ($sm-1679) { width: auto;}
+                         @media ($sm-579) { height: 42px; padding: 7px 15px;}
                         img {
                             margin-right: 7px;
+                            @media ($sm-579) { width: 10px;}
                         }
                     }
                 }
@@ -2603,22 +2617,29 @@
 }
 
 .acd-year-modal {
+    .modal-dialog{
+        @media ($sm-991) { max-width: 740px;}
+        @media ($sm-767) { max-width: 95%;}
+    }
     .title-wrapper {
         margin-bottom: 40px;
         .yr-title-card {
             background-color: #e8effb;
             border-radius: 8px;
             padding: 15px 20px;
+            @media($sm-579){ margin-bottom: 10px;}
             p {
                 font-size: 14px;
                 color: rgba($color: #1e4690, $alpha: 0.5);
                 margin-bottom: 4px;
+                @media($sm-1679){ font-size: 13px;}
             }
             h4 {
                 font-size: 14px;
                 font-weight: 500;
                 color: #1e4690;
                 margin-bottom: 0;
+                @media($sm-1679){ font-size: 13px;}
             }
         }
     }
@@ -2664,14 +2685,19 @@
             display: flex;
             align-items: center;
             padding: 15px 0;
+            flex-wrap: wrap;
+            @media($sm-579){ flex-direction: column;}
             .tab-title {
                 font-size: 16px;
                 font-weight: 600;
                 color: #0d295b;
                 padding-right: 15px;
+                @media($sm-1679){ font-size: 14px;}
+                @media($sm-767){ width: 100%;}
             }
             .btn-right-block {
                 margin-left: auto;
+                @media($sm-579){ margin-left: 0; flex-wrap: wrap; gap: 10px; align-items: start !important; justify-content: start; width: 100%;}
                 .fee-block {
                     margin-right: 10px;
                     display: flex;
@@ -2682,6 +2708,7 @@
                         padding: 2px 14px;
                         color: #1e4690;
                         font-size: 14px;
+                        @media($sm-1679){ font-size: 13px;}
                     }
                     .fee-amt {
                         border-left: solid 1px #c5d1e5;
@@ -2692,6 +2719,7 @@
                         font-size: 14px;
                         display: inline-flex;
                         align-items: center;
+                        @media($sm-1679){ font-size: 13px;}
                     }
                 }
                 .upgrade-dropdown {
@@ -2772,6 +2800,9 @@
                     border: none;
                     padding: 0;
                     background-color: transparent;
+                    img{
+                        @media($sm-1679){ width: 30px;}
+                    }
                 }
             }
         }
@@ -2802,6 +2833,9 @@
 }
 
 .academic-upggrade-modal {
+    .modal-content{
+        @media ($sm-991) { max-width: 730px;}
+    }
     .modal-title-label {
         color: rgba($color: #0d295b, $alpha: 0.6);
         font-size: 14px;
@@ -2809,6 +2843,7 @@
     .modal-search-block {
         padding-top: 25px;
         margin-bottom: 30px;
+        @media ($sm-1679) { padding-top: 20px; margin-bottom: 20px;}
         .modal-search-inner {
             display: flex;
             align-items: center;
@@ -2816,6 +2851,7 @@
             border-radius: 20px;
             padding: 15px;
             width: fit-content;
+            @media ($sm-579) {padding: 10px 10px;}
         }
         .search-item {
             margin-right: 15px;
@@ -2833,6 +2869,9 @@
             color: #0d295b;
             font-weight: 500;
             font-family: $ralewayFont;
+            @media ($sm-1679) { height: 42px; width: 350px;}
+            @media ($sm-579) { width: 330px;}
+            @media ($sm-479) { width: 180px;}
             &::placeholder {
                 opacity: 1;
                 color: #b8cef5;
@@ -2847,8 +2886,13 @@
                 display: inline-flex;
                 align-items: center;
                 justify-content: center;
+                @media ($sm-1679) { height: 42px;}
+                @media ($sm-579) { padding: 12px 10px;}
                 &::after {
                     display: none;
+                }
+                img{
+                    @media ($sm-1679) { max-width: 24px;}
                 }
             }
         }
@@ -2861,6 +2905,7 @@
                 color: #3d547c;
                 font-size: 15px;
                 cursor: pointer;
+                @media ($sm-1679) { font-size: 13px;}
             }
             .form-check-input {
                 margin-top: -2px;
@@ -2872,12 +2917,14 @@
                 outline: none;
                 border: solid 1px #cac7ee;
                 cursor: pointer;
+                @media ($sm-1679) { width: 18px; height: 18px;}
                 &:checked {
                     background-color: #fff;
                 }
                 &:checked[type="checkbox"] {
                     background-size: 12px;
                     background-image: url("../img/chk-red.svg");
+                    @media ($sm-1679) { background-size: 10px;}
                 }
             }
         }
@@ -2896,6 +2943,7 @@
                     align-items: center;
                     justify-content: space-between;
                     padding: 20px;
+                    @media ($sm-1679) { padding: 15px;}
                     .img-block {
                         .img-item {
                             margin-right: 10px;
@@ -2905,12 +2953,14 @@
                                 height: 41px;
                                 border-radius: 50%;
                                 object-fit: cover;
+                                @media ($sm-1679) { width: 29px; height: 29px;}
                             }
                         }
                         p {
                             color: #0d295b;
                             font-size: 14px;
                             margin: 0;
+                            @media ($sm-1199) { font-size: 13px;}
                         }
                     }
                     .slct-block {
@@ -3061,10 +3111,17 @@
 }
 
 .confirm-modal {
+    .modal-dialog{
+         @media ($sm-991) {max-width: 370px;}
+    }
     .confirm-data {
         text-align: center;
         .img-block {
             margin-bottom: 30px;
+            img{
+                @media ($sm-1679) { max-width: 50px;}
+                @media ($sm-479) {max-width: 30px;}
+            }
         }
         h2 {
             width: 100%;
@@ -3073,9 +3130,13 @@
             color: #0d295b;
             font-family: $ralewayFont;
             margin-bottom: 10px;
+            @media ($sm-1679) { font-size: 20px;}
+            @media ($sm-479) {font-size: 18px;}
         }
         p {
-            color: rgba($color: #0d295b, $alpha: 0.5);
+            color: rgba($color: #0d295b, $alpha: 0.5); font-size: 16px; margin: 0;
+            @media ($sm-1679) {font-size: 14px;}
+            @media ($sm-479) {font-size: 13px;}
         }
     }
     .popup-wrap .btn-wrap {
