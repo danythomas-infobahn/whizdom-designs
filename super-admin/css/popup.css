@@ -2146,3 +2146,10 @@
     width: 100%;
   }
 }
+
+@media (max-width: 767px) {
+  .edit-profile-modal .form-scroll {
+    overflow-y: auto;
+    height: calc(100vh - 266px);
+  }
+}
