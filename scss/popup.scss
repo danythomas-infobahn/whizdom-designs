@@ -39,6 +39,11 @@
                 margin-left: auto;
                 margin-right: auto;
             }
+            .form-check {
+                @media ($sm-479) {
+                    margin-top: 10px;
+                }
+            }
         }
         .popup-wrap {
             .field-wrap {
@@ -55,7 +60,7 @@
             @media ($sm-1441) {
                 max-width: 1000px;
             }
-            @media ($sm-1441) {
+            @media ($sm-1199) {
                 max-width: 98%;
             }
         }
@@ -63,11 +68,29 @@
     &.edit-people-wrap {
         .popup-modal-dialog {
             max-width: 1580px;
+            @media ($sm-1679) {
+                max-width: 1300px;
+            }
+            @media ($sm-1441) {
+                max-width: 1000px;
+            }
+            @media ($sm-1199) {
+                max-width: 98%;
+            }
         }
     }
     &.edit-user-modal {
         .custom-dialog {
             max-width: 970px;
+            @media ($sm-1679) {
+                max-width: 850px;
+            }
+            @media ($sm-991) {
+                max-width: 730px;
+            }
+            @media ($sm-767) {
+                max-width: 95%;
+            }
         }
     }
     &.export-as-modal {
@@ -80,6 +103,9 @@
             max-width: 510px;
             .popup-wrap {
                 padding: 45px;
+                @media ($sm-767) {
+                    padding: 20px;
+                }
             }
         }
     }
@@ -88,14 +114,23 @@
             max-width: 518px;
             .popup-wrap {
                 padding: 45px;
+                @media ($sm-767) {
+                    padding: 20px;
+                }
             }
         }
     }
     &.payment-details-modal {
         .custom-dialog {
             max-width: 780px;
+            @media ($sm-991) { max-width: 720px;}
+            @media ($sm-767) {max-width: 95%;}
             .popup-wrap {
                 padding: 50px 60px;
+                @media ($sm-1679) { padding: 40px;}
+                @media ($sm-767) {
+                    padding: 20px;
+                }
             }
         }
     }
@@ -104,6 +139,14 @@
             max-width: 600px;
             .popup-wrap {
                 padding: 30px 40px;
+            }
+        }
+    }
+    &.add-grade-modal {
+        .modal-md {
+            max-width: 500px;
+            @media ($sm-1679) {
+                max-width: 450px;
             }
         }
     }
@@ -133,6 +176,8 @@
         @media ($sm-1679) {
             height: 30px;
             gap: 3px;
+            height: 26px;
+            padding: 8px 8px;
         }
         // @media ($sm-1679) {
         //     padding: 10px 15px;
@@ -221,6 +266,7 @@
             color: #4f4d5f;
             font-weight: 400;
             padding: 0 0 10px 0;
+            @media ($sm-767) { padding-bottom: 5px;}
             margin: 0;
             .mandatory {
                 color: #d9475c;
@@ -387,7 +433,9 @@
                 }
             }
             &.linkedin {
-                &+.linkedin{margin-top: 10px;}
+                & + .linkedin {
+                    margin-top: 10px;
+                }
                 .img {
                     width: 35px;
                     height: 35px;
@@ -583,6 +631,13 @@
     .user-wrap {
         width: 177px;
         height: 177px;
+        @media ($sm-1679) {
+            width: 160px;
+            height: 160px;
+        }
+        @media ($sm-1679) {
+            margin: 0 auto 20px auto;
+        }
         position: relative;
         .img {
             width: 100%;
@@ -593,6 +648,9 @@
             position: absolute;
             top: 10px;
             right: 10px;
+            @media ($sm-1679) {
+                width: 30px;
+            }
         }
     }
 }
@@ -601,6 +659,9 @@
     .close {
         top: 45px;
         right: 45px;
+        @media ($sm-767) {
+            top: 30px;
+        }
     }
     .saved-card-list {
         display: flex;
@@ -614,6 +675,14 @@
             display: flex;
             align-items: center;
             background-color: #edf2fa;
+            @media ($sm-1679) {
+                padding: 15px;
+            }
+            @media ($sm-479) {
+                flex-direction: column;
+                align-items: start;
+                gap: 10px;
+            }
             &:first-child {
                 margin-top: 0px;
             }
@@ -626,8 +695,15 @@
                 justify-content: center;
                 align-items: center;
                 margin-right: 18px;
+                @media ($sm-1679) {
+                    width: 32px;
+                    height: 32px;
+                }
                 img {
                     max-width: 13px;
+                    @media ($sm-1679) {
+                        max-width: 10px;
+                    }
                 }
             }
             .digit-blk {
@@ -640,6 +716,9 @@
                 overflow: hidden;
                 white-space: nowrap;
                 margin-right: 15px;
+                @media ($sm-1679) {
+                    font-size: 12px;
+                }
             }
             .cvv-blk {
                 width: 70px;
@@ -650,6 +729,9 @@
                 background-color: #ffff;
                 border-radius: 8px;
                 font-size: 11px;
+                @media ($sm-767) {
+                    margin-left: 0;
+                }
             }
         }
     }
@@ -898,18 +980,46 @@
             display: flex;
             flex-wrap: wrap;
             padding: 23px 27px;
+            position: relative;
+            @media ($sm-1679) {
+                padding: 15px 45px 15px 15px;
+            }
+            @media ($sm-1481) {
+                gap: 15px;
+            }
             .left-sec {
                 max-width: 495px;
                 width: 100%;
                 display: flex;
+                @media ($sm-767) {
+                    flex-direction: column;
+                    gap: 10px;
+                }
                 .title-inp {
                     max-width: 260px;
                     border-radius: 30px;
                     height: 52px;
+                    padding: 10px;
+                    font-size: 14px;
+                    outline: 0;
+                    border: 0;
+                    box-shadow: none;
+                    @media ($sm-1679) {
+                        height: 48px;
+                    }
+                    @media ($sm-1199) {
+                        height: 42px;
+                    }
+                    @media ($sm-767) {
+                        height: 38px;
+                    }
                 }
                 .input-group {
                     max-width: 223px;
                     margin-left: 10px;
+                    @media ($sm-767) {
+                        margin-left: 0;
+                    }
                     .input-group-text {
                         width: 88px;
                         border-radius: 30px 0 0 30px;
@@ -927,6 +1037,20 @@
                         height: 52px;
                         box-shadow: none;
                         outline: none;
+                        color: #0c234c;
+                        font-size: 14px;
+                        outline: 0;
+                        border: 0;
+                        box-shadow: none;
+                        @media ($sm-1679) {
+                            height: 48px;
+                        }
+                        @media ($sm-1199) {
+                            height: 42px;
+                        }
+                        @media ($sm-767) {
+                            height: 38px;
+                        }
                         &:focus {
                             box-shadow: none;
                             outline: none;
@@ -938,6 +1062,12 @@
             .add-link-wrap {
                 align-items: center;
                 margin-left: auto;
+                @media ($sm-1481) {
+                    margin-left: 0;
+                }
+                @media ($sm-991) {
+                    align-items: start;
+                }
             }
             .link {
                 &.pmt-history {
@@ -959,6 +1089,13 @@
                 justify-content: center;
                 align-self: center;
                 margin-left: 27px;
+                @media ($sm-1481) {
+                    width: 25px;
+                    height: 25px;
+                    position: absolute;
+                    right: 10px;
+                    top: 10px;
+                }
                 &:hover {
                     background-color: #87c389;
                     img {
@@ -1016,7 +1153,8 @@
                 height: 97px;
                 border-radius: 12px;
                 width: 100%;
-                padding: 10px 20px; overflow: auto;
+                padding: 10px 20px;
+                overflow: auto;
                 @media ($sm-1679) {
                     height: 80px;
                 }
@@ -1105,23 +1243,36 @@
                 align-items: center;
                 position: relative;
                 background: #fff;
+                @media ($sm-1679) {
+                    height: 48px;
+                }
+                @media ($sm-1199) {
+                    height: 42px;
+                }
                 &.updated {
                     background-color: #d5dff1;
                     max-width: 260px;
 
                     .name {
-                        text-decoration: none; flex: 1;
+                        text-decoration: none;
+                        flex: 1;
                     }
                 }
                 .plus {
                     position: absolute;
-                    right:-28px;
-                    img{width: 30px;}
+                    right: -28px;
+                    img {
+                        width: 30px;
+                    }
                 }
                 .img {
                     width: 35px;
                     height: 35px;
                     margin-right: 10px;
+                    @media ($sm-1679) {
+                        width: 28px;
+                        height: 28px;
+                    }
                     img {
                         width: 100%;
                         height: 100%;
@@ -1135,8 +1286,12 @@
                     text-decoration: underline;
                     margin: 0;
                     line-height: 1.2;
+                    flex: 1;
                     @media (max-width: 1899px) {
                         font-size: 13px;
+                    }
+                    @media ($sm-1679) {
+                        font-size: 12px;
                     }
                 }
                 .action-listing {
@@ -1162,11 +1317,18 @@
                 @media (max-width: 1899px) {
                     margin-right: 0;
                 }
+                @media ($sm-579) {
+                    flex-direction: column;
+                    gap: 10px;
+                }
                 .input-group {
                     max-width: 148px;
                     margin-left: 10px;
                     &:first-child {
                         margin-left: 0px;
+                    }
+                    @media ($sm-579) {
+                        margin-left: 0;
                     }
                     .input-group-text {
                         width: 68px;
@@ -1176,12 +1338,16 @@
                         font-size: 14px;
                         padding-left: 22px;
                         position: relative;
+                        @media ($sm-1679) {
+                            padding-left: 15px;
+                        }
                         .exchange {
                             margin-left: auto;
                             color: #0c234c;
                             position: absolute;
                             left: 70px;
                             z-index: 9;
+                            font-size: 12px;
                         }
                     }
                     .form-control {
@@ -1192,6 +1358,13 @@
                         background-color: #d5dff1;
                         border-color: #0c234c1f;
                         padding-left: 20px;
+                        @media ($sm-1679) {
+                            height: 48px;
+                            font-size: 12px;
+                        }
+                        @media ($sm-1679) {
+                            height: 42px;
+                        }
                         &:focus {
                             box-shadow: none;
                             outline: none;
@@ -1212,6 +1385,9 @@
                     color: #0d295b;
                     font-weight: 700;
                     font-family: $ralewayFont;
+                    @media ($sm-1679) {
+                        font-size: 13px;
+                    }
                 }
                 .add-tag-wrap {
                     .link {
@@ -1226,6 +1402,10 @@
                         padding: 10px 23px;
                         border-radius: 20px;
                         outline: 0;
+                        @media ($sm-1679) {
+                            height: 32px;
+                            padding: 8px 10px;
+                        }
                         .img {
                             width: 12px;
                         }
@@ -1242,6 +1422,9 @@
                 overflow-y: auto;
                 scrollbar-color: #7697c1 #fff;
                 scrollbar-width: thin;
+                & + .ad-scroll-wrap {
+                    margin-top: 10px;
+                }
             }
             .add-adress-row {
                 position: relative;
@@ -1257,9 +1440,9 @@
                     width: 800px;
                 }
                 @media ($sm-767) {
-                    width: auto;
+                    width: 100%;
                     margin-bottom: 20px;
-                    padding: 10px;
+                    padding: 10px 0;
                 }
                 .close-add {
                     position: absolute;
@@ -1275,6 +1458,9 @@
                 }
                 .field-wrap {
                     padding-bottom: 0;
+                    @media ($sm-767) {
+                        padding-bottom: 10px;
+                    }
                     .label-wrap {
                         display: flex;
                         gap: 8px;
@@ -1299,13 +1485,23 @@
                 // position: absolute;
                 // right: 0;
                 // top: 0;
+                @media ($sm-1679) {
+                    height: 20px;
+                    padding: 2px 6px;
+                }
                 svg {
                     width: 11px;
+                    @media ($sm-1679) {
+                        width: 9px;
+                    }
                 }
                 span {
                     font-size: 10px;
                     color: #4a6dac;
                     font-family: $primaryFont;
+                    @media ($sm-1679) {
+                        font-size: 9px;
+                    }
                 }
                 &.active {
                     border-color: #385b9c;
@@ -1342,11 +1538,27 @@
     }
 }
 
+.grid-field-scroll-wrap {
+    overflow-y: auto;
+    scrollbar-color: #7697c1 #fff;
+    scrollbar-width: thin;
+}
 .grid-field-wrap {
     display: flex;
+    @media ($sm-991) {
+        width: 800px;
+    }
+    @media ($sm-767) {
+        width: 100%;
+        flex-direction: column;
+    }
     gap: 10px;
     .field-wrap {
         width: 20%;
+        @media ($sm-767) {
+            width: 100%;
+            padding-bottom: 0px;
+        }
     }
 }
 
@@ -1442,6 +1654,11 @@
     height: calc(100vh - 310px);
 }
 
+.edit-people-wrap .student-accordian .custom-item .custom-header .acc-header-wrap .left-wrap {
+    flex-direction: row;
+    align-items: center;
+}
+
 .student-accordian {
     border: 0;
     background: none;
@@ -1471,6 +1688,7 @@
                 position: relative;
                 @media ($sm-1481) {
                     flex-direction: column;
+                    gap: 15px;
                 }
                 .left-wrap {
                     display: flex;
@@ -1518,6 +1736,7 @@
                         @media ($sm-1679) {
                             height: 40px;
                             padding: 10px 15px;
+                            font-size: 12px;
                         }
                     }
                     .status {
@@ -1544,7 +1763,7 @@
                         width: 100%;
                     }
                     @media ($sm-1199) {
-                        padding: 10px 0 0 0;
+                        padding: 0px 0 0 0;
                     }
                     .box-num-wrap {
                         display: flex;
@@ -1567,6 +1786,9 @@
                             span {
                                 font-size: 14px;
                                 color: #1e4690;
+                                @media ($sm-1679) {
+                                    font-size: 12px;
+                                }
                             }
                         }
                         .num {
@@ -1586,14 +1808,14 @@
                         @media (max-width: 1899px) {
                             width: 30px;
                         }
-                        @media ($sm-1481) {
-                            margin-left: auto;
+                        @media ($sm-1679) {
+                            width: 20px;
                         }
-                        @media ($sm-991) {
+                        @media ($sm-1481) {
                             position: absolute;
                             width: 20px;
-                            right: -5px;
-                            top: -5px;
+                            right: -6px;
+                            top: -10px;
                         }
                         @media ($sm-579) {
                         }
@@ -2742,7 +2964,7 @@
             width: 100%;
             background-color: #eef2f9;
             border-radius: 20px;
-            margin-bottom: 5px;
+            margin-bottom: 10px;
             .role-tab-header {
                 display: flex;
                 justify-content: space-between;
@@ -2878,6 +3100,9 @@
 
 .slct-form-block {
     padding: 50px 0 0 20px;
+    @media ($sm-1679) {
+        padding: 0 0 0 20px;
+    }
     .li-custom-chk {
         display: flex;
         align-items: center;
@@ -2898,17 +3123,27 @@
             outline: none;
             border: solid 1px #cac7ee;
             cursor: pointer;
+            @media ($sm-1679) {
+                width: 18px;
+                height: 18px;
+            }
             &:checked {
                 background-color: #fff;
             }
             &:checked[type="checkbox"] {
                 background-size: 12px;
                 background-image: url("../img/chk-red.svg");
+                @media ($sm-1679) {
+                    background-size: 8px;
+                }
             }
         }
         .form-check-label {
             font-size: 14px;
             color: #4f4d5f;
+            @media ($sm-1679) {
+                font-size: 12px;
+            }
         }
     }
 }
@@ -2991,6 +3226,7 @@
             color: #1e4690;
             font-weight: 500;
             font-family: $ralewayFont;
+            @media ($sm-1679) { font-size: 14px;}
         }
     }
 
@@ -3010,9 +3246,11 @@
             position: absolute;
             top: 10px;
             right: 10px;
+            @media ($sm-1679) { width: 25px;}
         }
         .field-wrap {
             padding: 0;
+            @media ($sm-579) { margin-bottom: 10px;}
         }
 
         .input-wrap.input-group {
@@ -3033,58 +3271,173 @@
 
 /* React Component*/
 
-.react-select__option{background: #fff !important; color: #000 !important; font-size: 12px !important;}
-.react-datepicker-wrapper{width: 100%;}
-.react-datepicker__month-container *{font-family: $primaryFont !important;}
-.react-datepicker__day--keyboard-selected, .react-datepicker__month-text--keyboard-selected, .react-datepicker__quarter-text--keyboard-selected, .react-datepicker__year-text--keyboard-selected, .react-datepicker__day--selected, .react-datepicker__day--in-selecting-range, .react-datepicker__day--in-range, .react-datepicker__month-text--selected, .react-datepicker__month-text--in-selecting-range, .react-datepicker__month-text--in-range, .react-datepicker__quarter-text--selected, .react-datepicker__quarter-text--in-selecting-range, .react-datepicker__quarter-text--in-range, .react-datepicker__year-text--selected, .react-datepicker__year-text--in-selecting-range, .react-datepicker__year-text--in-range{background: #bc2036 !important; color: #fff !important;}
-h2.react-datepicker__current-month{padding: 0 0 10px 0 !important;}
-.form-control.PhoneInput{padding: 0; border-radius: 25px; padding: 10px; height: 52px; display: flex;
+.react-select__option {
+    background: #fff !important;
+    color: #000 !important;
+    font-size: 12px !important;
+}
+.react-datepicker-wrapper {
+    width: 100%;
+    position: relative;
+    &:after {
+        position: absolute;
+        right: 20px;
+        top: 0;
+        margin: auto;
+        bottom: 0;
+        content: "";
+        background: url(/img/datepicker.png) no-repeat center / cover;
+        width: 20px;
+        height: 20px;
+        opacity: 0.5;
+        pointer-events: none;
+    }
+}
+.react-datepicker__month-container * {
+    font-family: $primaryFont !important;
+}
+.react-datepicker__day--keyboard-selected,
+.react-datepicker__month-text--keyboard-selected,
+.react-datepicker__quarter-text--keyboard-selected,
+.react-datepicker__year-text--keyboard-selected,
+.react-datepicker__day--selected,
+.react-datepicker__day--in-selecting-range,
+.react-datepicker__day--in-range,
+.react-datepicker__month-text--selected,
+.react-datepicker__month-text--in-selecting-range,
+.react-datepicker__month-text--in-range,
+.react-datepicker__quarter-text--selected,
+.react-datepicker__quarter-text--in-selecting-range,
+.react-datepicker__quarter-text--in-range,
+.react-datepicker__year-text--selected,
+.react-datepicker__year-text--in-selecting-range,
+.react-datepicker__year-text--in-range {
+    background: #bc2036 !important;
+    color: #fff !important;
+}
+h2.react-datepicker__current-month {
+    padding: 0 0 10px 0 !important;
+}
+.form-control.PhoneInput {
+    padding: 0;
+    border-radius: 25px;
+    padding: 10px;
+    height: 52px;
+    display: flex;
     @media ($sm-1679) {
         height: 48px;
     }
     @media ($sm-479) {
         height: 42px;
     }
-    .PhoneInputInput{padding: 0!important; margin: 0!important; border: 0!important; height: auto!important;}
+    .PhoneInputInput {
+        padding: 0 !important;
+        margin: 0 !important;
+        border: 0 !important;
+        height: auto !important;
+    }
 }
-
 
 .css-b62m3t-container {
-font-size: 14px;
-background-color: #fff;
-border: 1px solid #e8e6fe;
-outline: 0;
-box-shadow: none;
-height: 52px;
-border-radius: 30px;
-width: 100%;
-padding: 10px 30px 10px 20px;
-color: #0c234c; display: flex; align-items: center;
+    font-size: 14px;
+    background-color: #fff !important;
+    border: 1px solid #e8e6fe;
+    outline: 0;
+    box-shadow: none;
+    height: 52px;
+    border-radius: 30px;
+    width: 100%;
+    padding: 10px 20px 10px 20px;
+    color: #0c234c;
+    display: flex;
+    align-items: center;
 
-@media ($sm-1679) {
-    font-size: 12px;
-    height: 48px;
-    padding: 8px 30px 8px 15px;
+    @media ($sm-1679) {
+        font-size: 12px;
+        height: 48px;
+        padding: 8px 20px 8px 15px;
+    }
+    @media ($sm-479) {
+        height: 42px;
+    }
 }
-@media ($sm-479) {
-    height: 42px;
+.react-select__single-value {
+    font-size: 14px;
+    color: #0c234c;
+    @media ($sm-1679) {
+        font-size: 12px;
+    }
 }
+.react-select__input {
+    font-size: 14px;
+    color: #0c234c;
+    @media ($sm-1679) {
+        font-size: 12px;
+    }
+    &::placeholder {
+        opacity: 1 !important;
+        color: #0c234c !important;
+    }
 }
-.react-select__single-value{font-size: 14px; color: #0c234c;
-@media ($sm-1679) {font-size: 12px;}
+.css-hlgwow,
+.react-select__placeholder,
+.react-select__input-container,
+.react-select__control {
+    padding: 0 !important;
+    margin: 0 !important;
+    min-height: inherit !important;
+    width: 100%;
 }
-.react-select__input{
-font-size: 14px; color: #0c234c;
-@media ($sm-1679) {font-size: 12px;}
-&::placeholder{opacity: 1 !important; color: #0c234c !important;}
+.react-select__input-container {
+    display: flex !important;
+    input {
+        flex: 1;
+        width: 100%;
+    }
 }
-.css-hlgwow,.react-select__placeholder,.react-select__input-container,.react-select__control{padding: 0 !important; margin: 0 !important;min-height: inherit !important; width: 100%;}
 
-.status-wrap{ display: flex; align-items: center;
-    .css-b62m3t-container{ border: 0; height: auto; padding: 0;}
+.status-wrap {
+    display: flex;
+    align-items: center;
+    .css-b62m3t-container {
+        border: 0;
+        height: auto;
+        padding: 0;
+    }
 }
-.name .css-b62m3t-container{border: 0; height: auto; padding: 0; margin: 0;}
-.tagselect-wrap .css-b62m3t-container{border: 0; height: auto; padding: 0; margin: 0;}
-.react-select__value-container{padding: 0 !important;}
-.react-select__indicators{padding-right: 0 !important;
-    margin-bottom: 0 !important; align-items: start !important; }
+.name .css-b62m3t-container {
+    border: 0;
+    height: auto;
+    padding: 0;
+    margin: 0;
+}
+.tagselect-wrap .css-b62m3t-container {
+    border: 0;
+    height: auto;
+    padding: 0;
+    margin: 0;
+}
+.react-select__value-container {
+    padding: 0 !important;
+}
+.react-select__indicators {
+    padding-right: 0 !important;
+    margin-bottom: 0 !important;
+    align-items: start !important;
+}
+.css-b62m3t-container {
+    &:after {
+        position: absolute;
+        right: 14px;
+        top: 0;
+        bottom: 0;
+        margin: auto;
+        background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23343a40' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e");
+        content: "";
+        width: 10px;
+        height: 10px;
+    }
+}
+.css-b62m3t-container {
+    background: #fff !important;
+}
