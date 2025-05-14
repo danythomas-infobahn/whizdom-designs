@@ -16,6 +16,18 @@
         @media ($sm-1679){
             padding: 50px;
         }
+        @media ($sm-1441){
+            padding: 40px;
+        }
+        @media ($sm-1199){
+            padding: 30px;
+        }
+        @media ($sm-991){
+            padding: 20px;
+        }
+        @media ($sm-767){
+            display: none;
+        }
         &::after{
             content: "";
             width: 18px;
@@ -72,16 +84,21 @@
                     line-height: 42px;
                 }
                 @media ($sm-991){
-                    font-size:30px;
+                    font-size:26px;
                     line-height: 40px;
                 }
                 @media ($sm-767){
-                    font-size:26px;
+                    font-size:24px;
                     line-height: 32px;
                 }
                 .light{
                     font-weight: 400;
                     display: block;
+                }
+                br{
+                    @media ($sm-767){
+                        display: none;
+                    }
                 }
             }
             .desc{
@@ -105,6 +122,11 @@
                     font-size: 13px;
                     line-height: 19px;
                 }
+                br{
+                    @media ($sm-991){
+                        display: none;
+                    }
+                }
             }
         }
 
@@ -118,13 +140,27 @@
         @media ($sm-1679){
             padding: 50px;
         }
+        @media ($sm-1441){
+            padding: 40px;
+        }
+        @media ($sm-1199){
+            padding: 35px;
+        }
+        @media ($sm-991){
+            padding: 30px;
+        }
+        @media ($sm-767){
+            padding: 20px;
+            justify-content: center;
+        }
         .content-wrap {
             width: 470px;
             display: flex;
             align-items: center;
             flex-direction: column;
             @media ($sm-1679) {
-                width: 410px;
+                max-width: 410px;
+                width: 100%;
             }
             .logo-wrap {
                 max-width: 200px;
@@ -132,6 +168,16 @@
                 @media ($sm-1679) {
                     max-width: 180px;
                     padding-bottom: 40px;
+                }
+                 @media ($sm-1441) {
+                    max-width: 170px;
+                }
+                @media ($sm-1199) {
+                    max-width: 160px;
+                    padding-bottom: 30px;
+                }
+                @media ($sm-991) {
+                    max-width: 150px;
                 }
                 img {
                     max-width: 100%;
@@ -142,6 +188,9 @@
                 text-align: center;
                 @media ($sm-1679) {
                     padding-bottom: 30px;
+                }
+                @media ($sm-767) {
+                    padding-bottom: 20px;
                 }
                 &.left-align{
                     width: 100%;
@@ -162,6 +211,19 @@
                         font-size: 30px;
                         padding: 0 0 10px 0;
                     }
+                    @media ($sm-1441) {
+                        font-size: 28px;
+                    }
+                    @media ($sm-1199) {
+                        font-size: 26px;
+                    }
+                    @media ($sm-991) {
+                        font-size: 24px;
+                    }
+                    @media ($sm-579) {
+                        font-size: 22px;
+                        padding-bottom: 5px;
+                    }
                     span {
                         font-weight: 400;
                     }
@@ -178,6 +240,12 @@
                     @media ($sm-1679) {
                         font-size: 16px;
                     }
+                    @media ($sm-1441) {
+                        font-size: 15px;
+                    }
+                    @media ($sm-1199) {
+                        font-size: 14px;
+                    }
                 }
             }
             .form-content-wrap {
@@ -191,7 +259,16 @@
                         font-family: $ralewayFont;
                         margin: 0 0 5px 0;
                         @media ($sm-1679) {
-                            font-size: 16px;
+                        font-size: 16px;
+                        }
+                        @media ($sm-1441) {
+                            font-size: 15px;
+                        }
+                        @media ($sm-1199) {
+                            font-size: 14px;
+                        }
+                        @media ($sm-767) {
+                            font-size: 13px;
                         }
                     }
                     .input-wrap {
@@ -217,6 +294,11 @@
                                 font-size: 14px;
                                 padding: 10px 20px;
                             }
+                            @media ($sm-991) {
+                                height: 40px;
+                                font-size: 14px;
+                                padding: 10px 20px;
+                            }
                             &::placeholder {
                                 opacity: 1;
                                 color: #a8b8d4;
@@ -237,6 +319,12 @@
                 @media ($sm-1679) {
                     padding-bottom: 30px;
                 }
+                @media ($sm-1199) {
+                    padding-bottom: 25px;
+                }
+                @media ($sm-767) {
+                    padding-bottom: 20px;
+                }
                 .btn-red {
                     background: #bc2036;
                     font-size: 20px;
@@ -254,22 +342,46 @@
                         height: 50px;
                         font-size: 16px;
                     }
+                    @media ($sm-1441) {
+                        height: 45px;
+                        font-size: 14px;
+                    }
+                    @media ($sm-991) {
+                        height: 40px;
+                        font-size: 14px;
+                    }
                 }
             }
             .forgot-wrap {
                 padding-bottom: 70px;
+                font-size: 18px;
+                font-family: $ralewayFont;
+                color: #0c234c;
+                padding-bottom: 180px;
                 @media ($sm-1679) {
+                    padding-bottom: 100px;
+                    font-size: 16px;
+                }
+                @media ($sm-1441) {
+                    padding-bottom: 70px;
+                    font-size: 15px;
+                }
+                @media ($sm-1199) {
+                    padding-bottom: 40px;
+                    font-size: 14px;
+                }
+                @media ($sm-991) {
                     padding-bottom: 30px;
+                    font-size: 14px;
+                }
+                @media ($sm-767) {
+                    font-size: 13px;
+                    padding-bottom: 20px;
                 }
                 .link {
-                    font-size: 18px;
-                    color: #0c234c;
+                    color: #1E468F;
                     text-decoration: none;
-                    font-family: $ralewayFont;
-                    font-weight: 400;
-                    @media ($sm-1679) {
-                        font-size: 16px;
-                    }
+                    font-weight: 500;
                 }
             }
             .copy {

@@ -370,6 +370,10 @@
     font-family: 12px;
   }
 }
+.login-wrap .form-wrap .content-wrap .form-content-wrap .input-outer-wrap .input-wrap .txt::-moz-placeholder {
+  opacity: 1;
+  color: #a8b8d4;
+}
 .login-wrap .form-wrap .content-wrap .form-content-wrap .input-outer-wrap .input-wrap .txt::placeholder {
   opacity: 1;
   color: #a8b8d4;
@@ -512,5 +516,3 @@
 .login-wrap.new-pasword .form-wrap .content-wrap .btn-wrap {
   padding: 15px 0 0 0;
 }
-
-/*# sourceMappingURL=login.css.map */

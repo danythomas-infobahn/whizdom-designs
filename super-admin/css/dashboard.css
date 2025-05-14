@@ -56,6 +56,18 @@
   padding: 0 0 20px 0;
   margin: 0 0 20px 0;
 }
+@media (max-width: 991px) {
+  .dash-head-wrap {
+    padding: 0 0 15px 0;
+    margin: 0 0 15px 0;
+  }
+}
+@media (max-width: 767px) {
+  .dash-head-wrap {
+    padding: 0 0 10px 0;
+    margin: 0 0 15px 0;
+  }
+}
 .dash-head-wrap .search-menu-wrap {
   align-items: center;
 }
@@ -76,6 +88,10 @@
   color: #0d295b;
   font-weight: 500;
   font-family: "Raleway", sans-serif;
+}
+.dash-head-wrap .search-wrap .input-wrap .txt::-moz-placeholder {
+  opacity: 1;
+  color: #b8cef5;
 }
 .dash-head-wrap .search-wrap .input-wrap .txt::placeholder {
   opacity: 1;
@@ -165,7 +181,8 @@
   width: 38px;
   height: 38px;
   border-radius: 100%;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
   margin-right: 10px;
 }
 @media (max-width: 1679px) {
@@ -240,7 +257,8 @@
 }
 .dash-head-wrap .right-wrap .user-header .dropdown-menu .ico img {
   width: 12px;
-  object-fit: contain;
+  -o-object-fit: contain;
+     object-fit: contain;
 }
 
 .header-white-wrap {
@@ -264,14 +282,13 @@
     padding: 8px 15px;
   }
 }
-@media (max-width: 991px) {
+@media (max-width: 579px) {
   .header-white-wrap {
-    flex-direction: column;
-    justify-content: center;
+    flex-wrap: wrap;
     height: auto;
     border-radius: 20px;
     gap: 10px;
-    padding: 20px 10px;
+    padding: 10px;
   }
 }
 .header-white-wrap .title-wrap {
@@ -299,6 +316,9 @@
     width: 30px;
     height: 30px;
   }
+}
+.header-white-wrap .title-wrap .icon-wrap img {
+  max-width: 100%;
 }
 .header-white-wrap .title-wrap .des-wrap .title {
   font-size: 16px;
@@ -565,10 +585,17 @@
   width: 35px;
   height: 35px;
 }
+@media (max-width: 1679px) {
+  .table-wrap .img-txt-wrap .img {
+    width: 30px;
+    height: 30px;
+  }
+}
 .table-wrap .img-txt-wrap .img img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
 }
 .table-wrap .tag-list {
   margin: 0;
@@ -727,6 +754,9 @@
   position: relative;
   cursor: pointer;
 }
+.table-wrap .action-hover-wrap img {
+  max-width: 30px;
+}
 .table-wrap .action-hover-wrap:hover .action-wrap {
   opacity: 1;
   visibility: visible;
@@ -854,9 +884,11 @@
   font-weight: 500;
   font-family: "Raleway", sans-serif;
 }
+.search-mob-wrap .input-wrap .txt::-moz-placeholder {
+  opacity: 1;
+  color: #b8cef5;
+}
 .search-mob-wrap .input-wrap .txt::placeholder {
   opacity: 1;
   color: #b8cef5;
 }
-
-/*# sourceMappingURL=dashboard.css.map */
