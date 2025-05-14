@@ -38,6 +38,13 @@
     margin: 0 0 20px 0;
     @media ($sm-991) {
         //flex-direction: column;
+            padding: 0 0 15px 0;
+            margin: 0 0 15px 0;
+    }
+    @media ($sm-767) {
+        //flex-direction: column;
+            padding: 0 0 10px 0;
+            margin: 0 0 15px 0;
     }
     .search-menu-wrap {
         align-items: center;
