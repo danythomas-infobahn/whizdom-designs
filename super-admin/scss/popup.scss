@@ -2185,6 +2185,12 @@
             color: #0D295B;
             font-family: $ralewayFont;
             margin-bottom: 10px;
+            @media ($sm-1679){
+                font-size: 22px;
+            }
+            @media ($sm-767){
+                font-size: 20px;
+            }
         }
         p{
             color: rgba($color: #0D295B, $alpha: 0.5);
@@ -2193,8 +2199,17 @@
     .popup-wrap .btn-wrap{
         padding-top: 25px;
         justify-content: center;
+        @media ($sm-1679){
+            padding-top: 20px;
+        }
+        @media ($sm-767){
+            padding-top: 10px;
+        }
         .btn{
             width: 145px;
+            @media ($sm-479){
+                width: 100%;
+            }
         }
     }
 }
