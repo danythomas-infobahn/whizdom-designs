@@ -407,24 +407,7 @@
         flex-direction: column;
         align-items: stretch;
       }
-      .form-control {
-        border-radius: 30px;
-        height: 52px;
-        padding: 16px 24px;
-        font-size: 14px;
-        outline: none;
-        transition: border 0.2s;
-        @media ($sm-1679) {
-          height: 48px;
-          padding: 12px 24px;
-        }
-        @media ($sm-1441) {
-          height: 44px;
-        }
-      }
-    }
-
-    /* Arrow on top */
+          /* Arrow on top */
     .filter-wrapper {
       &::before {
         content: "";
@@ -469,39 +452,7 @@
         }
       }
     }
-
-    .filter-group {
-      position: relative;
-      max-width: 211px;
-      width: 100%;
-      @media ($sm-1679) {
-        max-width: 190px;;
-      }
-      @media ($sm-1441) {
-        max-width: 180px;;
-      }
-      @media ($sm-1199) {
-        max-width: 100%;
-        width: calc((100% / 4) - 10px);
-        flex-grow: 1;
-      }
-      @media ($sm-991) {
-        width: calc((100% / 2) - 10px);
-        flex-grow: 1;
-      }
-      @media (max-width:600px) {
-        width: 100%;
-        flex-grow: 1;
-      }
-
-    }
-
-    select:focus,
-    input[type="date"]:focus {
-      border-color: #7aa9f7;
-    }
-
-    .reset-button {
+        .reset-button {
       padding: 10px 20px;
       background: #eaf0ff;
       border: none;
@@ -534,6 +485,51 @@
 
     .reset-button:hover {
       background: #d0e0ff;
+    }
+        .filter-group {
+      position: relative;
+      max-width: 211px;
+      width: 100%;
+      @media ($sm-1679) {
+        max-width: 190px;;
+      }
+      @media ($sm-1441) {
+        max-width: 180px;;
+      }
+      @media ($sm-1199) {
+        max-width: 100%;
+        width: calc((100% / 4) - 10px);
+        flex-grow: 1;
+      }
+      @media ($sm-991) {
+        width: calc((100% / 2) - 10px);
+        flex-grow: 1;
+      }
+      @media (max-width:600px) {
+        width: 100%;
+        flex-grow: 1;
+      }
+
+    }
+        select:focus,
+    input[type="date"]:focus {
+      border-color: #7aa9f7;
+    }
+      .form-control {
+        border-radius: 30px;
+        height: 52px;
+        padding: 16px 24px;
+        font-size: 14px;
+        outline: none;
+        transition: border 0.2s;
+        @media ($sm-1679) {
+          height: 48px;
+          padding: 12px 24px;
+        }
+        @media ($sm-1441) {
+          height: 44px;
+        }
+      }
     }
   }
 }
