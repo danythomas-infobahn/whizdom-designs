@@ -220,6 +220,10 @@
                     @media ($sm-991) {
                         font-size: 24px;
                     }
+                    @media ($sm-579) {
+                        font-size: 22px;
+                        padding-bottom: 5px;
+                    }
                     span {
                         font-weight: 400;
                     }
@@ -350,24 +354,34 @@
             }
             .forgot-wrap {
                 padding-bottom: 70px;
+                font-size: 18px;
+                font-family: $ralewayFont;
+                color: #0c234c;
+                padding-bottom: 180px;
                 @media ($sm-1679) {
-                    padding-bottom: 30px;
+                    padding-bottom: 100px;
+                    font-size: 16px;
                 }
                 @media ($sm-1441) {
-                    padding-bottom: 25px;
+                    padding-bottom: 70px;
+                    font-size: 15px;
                 }
                 @media ($sm-1199) {
+                    padding-bottom: 40px;
+                    font-size: 14px;
+                }
+                @media ($sm-991) {
+                    padding-bottom: 30px;
+                    font-size: 14px;
+                }
+                @media ($sm-767) {
+                    font-size: 13px;
                     padding-bottom: 20px;
                 }
                 .link {
-                    font-size: 18px;
-                    color: #0c234c;
+                    color: #1E468F;
                     text-decoration: none;
-                    font-family: $ralewayFont;
-                    font-weight: 400;
-                    @media ($sm-1679) {
-                        font-size: 16px;
-                    }
+                    font-weight: 500;
                 }
             }
             .copy {
