@@ -573,6 +573,12 @@
   width: 35px;
   height: 35px;
 }
+@media (max-width: 1679px) {
+  .table-wrap .img-txt-wrap .img {
+    width: 30px;
+    height: 30px;
+  }
+}
 .table-wrap .img-txt-wrap .img img {
   width: 100%;
   height: 100%;
