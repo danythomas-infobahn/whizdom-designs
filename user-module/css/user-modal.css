@@ -1,0 +1,248 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap");
+/*** all Mobile Screen (iphone 6,7,8) ***/
+/*** all Mobile Screen (iphone 6,7,8) ***/
+/*** mobile Landscape Size ***/
+/*** medium devices (tablets, less than 992px) ***/
+/*** iPad in landscape ***/
+/**** smaller than desktop 1200 (devices and browsers) ***/
+/*** laptop with MDPI (medium density per inch) resolution ***/
+/*** SP developers resolution ***/
+/*** laptop with HiDPI (High Dots Per Inch) resolution ***/
+/*** WSXGA (Wide Super Extended Graphics Array) resolution ***/
+.modal .modal-content {
+  border-radius: 42px;
+}
+.modal .modal-content .btn-close {
+  background: url(../img/modal-close-icon.png) no-repeat center;
+  width: 29px;
+  height: 29px;
+  background-size: contain;
+  padding: 0;
+  box-shadow: none;
+  outline: none;
+}
+.modal .modal-content .modal-footer {
+  border-color: #E0E7F3;
+}
+.modal .modal-content .modal-footer .btn-primary {
+  background-color: #BB1F36;
+  border-color: #BB1F36;
+  border-radius: 33px;
+  width: 308px;
+  height: 66px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-weight: 600;
+  font-size: 20px;
+}
+.modal .modal-content .modal-footer .btn-primary .icon {
+  width: 28px;
+  margin-right: 11px;
+}
+.modal .modal-content .modal-footer .btn-primary .icon img {
+  max-width: 100%;
+}
+
+@media (min-width: 1400px) {
+  .user-profile-modal .modal-dialog {
+    max-width: 1344px;
+  }
+}
+.user-profile-modal .modal-dialog .modal-header {
+  padding: 22px 52px;
+  border-color: #E0E7F3;
+}
+.user-profile-modal .modal-dialog .modal-footer {
+  border-color: #E0E7F3;
+  padding: 32px 52px;
+}
+.user-profile-modal .modal-dialog .modal-footer .amt-btn-wrp {
+  display: flex;
+  margin-right: auto;
+  gap: 19px;
+}
+.user-profile-modal .modal-dialog .modal-footer .amt-btn-wrp .amt-btn {
+  height: 66px;
+  display: flex;
+  align-items: center;
+  font-size: 20px;
+  justify-content: center;
+  padding: 20px 36px;
+  background: #F5F8FF;
+  border-radius: 33px;
+  color: #0B224B;
+}
+.user-profile-modal .modal-dialog .modal-footer .amt-btn-wrp .amt-btn .icon {
+  font-weight: 600;
+  margin-left: 5px;
+}
+.user-profile-modal .modal-dialog .modal-footer .btn-primary {
+  background-color: #BB1F36;
+  border-radius: 33px;
+  height: 66px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-weight: 600;
+  font-size: 20px;
+}
+.user-profile-modal .modal-dialog .modal-body {
+  padding: 0px 0;
+}
+.user-profile-modal .modal-dialog .modal-body .grade-wrp {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 12px 52px 30px;
+  gap: 20px;
+}
+.user-profile-modal .modal-dialog .modal-body .grade-wrp .blks-col {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  padding: 12px 0;
+  word-wrap: break-word;
+  word-break: break-word;
+  width: calc(25% - 20px);
+  flex: 0 0 calc(25% - 20px);
+}
+.user-profile-modal .modal-dialog .modal-body .grade-wrp .blks-col .title {
+  color: rgba(11, 34, 75, 0.5882352941);
+  font-size: 18px;
+  font-weight: 500;
+}
+.user-profile-modal .modal-dialog .modal-body .grade-wrp .blks-col .number {
+  color: #0B224B;
+  font-weight: 500;
+  font-size: 18px;
+}
+.user-profile-modal .modal-dialog .modal-body .grade-wrp .blks-col.two {
+  width: auto;
+  flex: 0 0 auto;
+  max-width: 480px;
+}
+.user-profile-modal .modal-dialog .modal-body .grade-wrp .blks-col.one {
+  width: 40%;
+}
+.user-profile-modal .modal-dialog .modal-body .grade-wrp.five-col .blks-col {
+  width: calc(20% - 20px);
+  flex: 0 0 calc(20% - 20px);
+}
+.user-profile-modal .modal-dialog .modal-body .grade-wrp.five-col .blks-col:first-child {
+  width: calc(22% - 20px);
+  flex: 0 0 calc(22% - 20px);
+}
+.user-profile-modal .modal-dialog .modal-body .tution-plan-blks {
+  border-top: 1px solid #E0E7F3;
+  padding: 0 52px;
+  display: flex;
+}
+.user-profile-modal .modal-dialog .modal-body .tution-plan-blks .plan-dtl {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 32px 0px 32px 0;
+}
+.user-profile-modal .modal-dialog .modal-body .tution-plan-blks .plan-dtl .sec-wrp {
+  display: flex;
+  flex-direction: column;
+}
+.user-profile-modal .modal-dialog .modal-body .tution-plan-blks .plan-dtl .sec-wrp .sec-wrp-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #0C234C;
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+}
+.user-profile-modal .modal-dialog .modal-body .tution-plan-blks .plan-dtl .sec-wrp .sec-wrp-title::after {
+  content: "";
+  display: inline-block;
+  width: 100%;
+  height: 1px;
+  background-color: #E0E7F3;
+  margin-left: 10px;
+}
+.user-profile-modal .modal-dialog .modal-body .tution-plan-blks .plan-dtl .plan-title {
+  font-weight: 600;
+  color: #0C234C;
+  font-size: 24px;
+}
+.user-profile-modal .modal-dialog .modal-body .tution-plan-blks .plan-dtl .grade-wrp {
+  padding: 0;
+}
+.user-profile-modal .modal-dialog .modal-body .tution-plan-blks .linked-people {
+  border-left: 1px solid #E0E7F3;
+  max-width: 293px;
+  width: 100%;
+  padding: 34px 0px 34px 32px;
+}
+.user-profile-modal .modal-dialog .modal-body .tution-plan-blks .linked-people .plan-title {
+  font-weight: 600;
+  color: #0C234C;
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+.user-profile-modal .modal-dialog .modal-body .tution-plan-blks .linked-people .people-listing {
+  display: flex;
+  flex-direction: column;
+}
+.user-profile-modal .modal-dialog .modal-body .tution-plan-blks .linked-people .people-listing .lists {
+  border-radius: 12px;
+  padding: 16px;
+  background-color: #F5F8FF;
+  display: flex;
+  align-items: center;
+  margin-top: 17px;
+}
+.user-profile-modal .modal-dialog .modal-body .tution-plan-blks .linked-people .people-listing .lists .usr-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 50px;
+  margin-right: 12px;
+}
+.user-profile-modal .modal-dialog .modal-body .tution-plan-blks .linked-people .people-listing .lists .usr-icon .img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.user-profile-modal .modal-dialog .modal-body .tution-plan-blks .linked-people .people-listing .lists .usr-info {
+  display: flex;
+  flex-direction: column;
+}
+.user-profile-modal .modal-dialog .modal-body .tution-plan-blks .linked-people .people-listing .lists .usr-info .title {
+  color: #0C234C;
+  font-size: 18px;
+  line-height: 1;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+.user-profile-modal .modal-dialog .modal-body .tution-plan-blks .linked-people .people-listing .lists .usr-info .role {
+  color: #6F7D95;
+  font-size: 14px;
+  display: block;
+}
+.user-profile-modal .modal-dialog .usr-info-wrp {
+  display: flex;
+  align-items: center;
+}
+.user-profile-modal .modal-dialog .usr-info-wrp .user-profile {
+  width: 76px;
+  height: 76px;
+  border-radius: 76px;
+  margin-right: 14px;
+}
+.user-profile-modal .modal-dialog .usr-info-wrp .user-profile img {
+  -o-object-fit: cover;
+     object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+.user-profile-modal .modal-dialog .usr-info-wrp .profile-title {
+  color: #0C234C;
+  font-size: 28px;
+  font-weight: 600;
+}
