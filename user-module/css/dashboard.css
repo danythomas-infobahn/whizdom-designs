@@ -389,7 +389,7 @@
   padding-top: 10px;
 }
 .user-student-content .linked-student-wrap .linked-student-content .head-shot .dot-wrap:hover .liting {
-  opacity: 1;
+  opacity: 0;
   pointer-events: all;
 }
 .user-student-content .linked-student-wrap .linked-student-content .head-shot .head-img {
