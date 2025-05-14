@@ -339,7 +339,8 @@
   width: 35px;
   height: 35px;
   border-radius: 50%;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
   border: solid 3px #fff;
 }
 @media (max-width: 1679px) {
@@ -382,5 +383,3 @@
     font-size: 12px;
   }
 }
-
-/*# sourceMappingURL=academic.css.map */

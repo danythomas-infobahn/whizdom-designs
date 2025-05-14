@@ -193,7 +193,8 @@
 .my-account-content-wrap .account-details-wrap .left-wrap .my-ac-head-wrap .img img {
   width: 94px;
   height: 94px;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
   border-radius: 50%;
 }
 @media (max-width: 1679px) {
@@ -968,5 +969,3 @@
     font-size: 14px;
   }
 }
-
-/*# sourceMappingURL=my-account.css.map */
