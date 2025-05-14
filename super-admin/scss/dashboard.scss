@@ -728,6 +728,9 @@
     }
     .action-hover-wrap {
         position: relative; cursor: pointer;
+        img{
+            max-width: 30px;
+        }
         &:hover {
             .action-wrap {
                 opacity: 1;

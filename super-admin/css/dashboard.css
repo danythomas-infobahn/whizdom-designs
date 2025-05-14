@@ -754,6 +754,9 @@
   position: relative;
   cursor: pointer;
 }
+.table-wrap .action-hover-wrap img {
+  max-width: 30px;
+}
 .table-wrap .action-hover-wrap:hover .action-wrap {
   opacity: 1;
   visibility: visible;
