@@ -376,6 +376,12 @@
   gap: 20px;
   padding: 20px 0 0 0;
 }
+@media (max-width: 479px) {
+  .popup-wrap .btn-wrap {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
 .popup-wrap .btn-wrap .btn {
   cursor: pointer;
   border: 0;
@@ -397,6 +403,11 @@
     width: 120px;
     height: 38px;
     gap: 10px;
+  }
+}
+@media (max-width: 479px) {
+  .popup-wrap .btn-wrap .btn {
+    width: 100%;
   }
 }
 .popup-wrap .btn-wrap .btn.submit {
@@ -2063,6 +2074,16 @@
 }
 .update-photo-modal .title {
   padding-bottom: 30px;
+}
+@media (max-width: 1199px) {
+  .update-photo-modal .title {
+    padding-bottom: 25px;
+  }
+}
+@media (max-width: 767px) {
+  .update-photo-modal .title {
+    padding-bottom: 20px;
+  }
 }
 .update-photo-modal .img-block {
   min-height: 100px;

@@ -369,6 +369,11 @@
         justify-content: end;
         gap: 20px;
         padding: 20px 0 0 0;
+        @media($sm-479){
+            flex-direction: column;
+            gap: 15px;
+        }
+
         .btn {
             cursor: pointer;
             border: 0;
@@ -388,6 +393,9 @@
                 width: 120px;
                 height: 38px;
                 gap: 10px;
+            }
+            @media($sm-479){
+                width: 100%;
             }
             &.submit {
                 background: #bc2036;
@@ -2144,6 +2152,12 @@
     }
     .title{
         padding-bottom: 30px;
+        @media ($sm-1199){
+            padding-bottom: 25px;
+        }
+        @media ($sm-767){
+            padding-bottom: 20px;
+        }
     }
     .img-block{
         min-height: 100px;
