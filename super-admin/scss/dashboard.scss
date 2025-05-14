@@ -248,7 +248,7 @@
         height: auto;
         border-radius: 20px;
         gap: 10px;
-        padding: 20px 10px;
+        padding: 10px;
     }
     .title-wrap {
         display: flex;
@@ -269,6 +269,9 @@
             @media ($sm-991) {
                 width: 30px;
                 height: 30px;
+            }
+            img{
+                max-width: 100%;
             }
         }
 

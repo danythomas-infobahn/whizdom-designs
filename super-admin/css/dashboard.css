@@ -276,7 +276,7 @@
     height: auto;
     border-radius: 20px;
     gap: 10px;
-    padding: 20px 10px;
+    padding: 10px;
   }
 }
 .header-white-wrap .title-wrap {
@@ -304,6 +304,9 @@
     width: 30px;
     height: 30px;
   }
+}
+.header-white-wrap .title-wrap .icon-wrap img {
+  max-width: 100%;
 }
 .header-white-wrap .title-wrap .des-wrap .title {
   font-size: 16px;
