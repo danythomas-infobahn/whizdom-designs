@@ -241,9 +241,10 @@
         height: 66px;
         padding: 8px 15px;
     }
-    @media ($sm-991) {
-        flex-direction: column;
-        justify-content: center;
+    @media ($sm-579) {
+        flex-wrap: wrap;
+        // flex-direction: column;
+        // justify-content: center;
         height: auto;
         border-radius: 20px;
         gap: 10px;
