@@ -3337,6 +3337,13 @@
     color: #000 !important;
     font-size: 12px !important;
 }
+.ac-year-wrap{
+    span{font-size: 12px;}
+    .react-datepicker-wrapper:after{ display: none;}
+    .input-wrap{
+        input{padding: 10px !important;  text-align: center;}
+    }
+}
 .react-datepicker-wrapper {
     width: 100%;
     position: relative;
@@ -3347,7 +3354,7 @@
         margin: auto;
         bottom: 0;
         content: "";
-        background: url(/img/datepicker.png) no-repeat center / cover;
+        background: url(/img/datepicker.svg) no-repeat center / cover;
         width: 20px;
         height: 20px;
         opacity: 0.5;
