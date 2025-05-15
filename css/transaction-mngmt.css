@@ -18,6 +18,23 @@
     padding: 15px 10px;
   }
 }
+.transctn-tabl.table-wrap tr td .pro-img-pic {
+  display: flex;
+  align-items: center;
+}
+.transctn-tabl.table-wrap tr td .pro-img-pic .pro-pic {
+  flex-shrink: 0;
+  width: 35px;
+  height: 35px;
+  margin-right: 10px;
+  display: flex;
+}
+.transctn-tabl.table-wrap tr td .pro-img-pic .pro-pic img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50px;
+}
 .transctn-tabl.table-wrap .table-th-wrap th .th-title-wrap {
   justify-content: left;
   padding: 15px 30px;
@@ -69,3 +86,5 @@
 .transctn-tabl.table-wrap .table-th-wrap .th-colm-9 {
   min-width: 200px;
 }
+
+/*# sourceMappingURL=transaction-mngmt.css.map */

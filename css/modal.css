@@ -1,0 +1,435 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap");
+/*** all Mobile Screen (iphone 6,7,8) ***/
+/*** all Mobile Screen (iphone 6,7,8) ***/
+/*** mobile Landscape Size ***/
+/*** medium devices (tablets, less than 992px) ***/
+/*** iPad in landscape ***/
+/**** smaller than desktop 1200 (devices and browsers) ***/
+/*** laptop with MDPI (medium density per inch) resolution ***/
+/*** SP developers resolution ***/
+/*** laptop with HiDPI (High Dots Per Inch) resolution ***/
+/*** WSXGA (Wide Super Extended Graphics Array) resolution ***/
+.add-form-modal .modal-dialog {
+  max-width: 748px;
+}
+.add-form-modal .modal-dialog .last-colum {
+  justify-content: space-between;
+}
+.add-form-modal .modal-dialog .last-colum .col1 {
+  width: calc(50% - 20px);
+}
+@media (max-width: 767px) {
+  .add-form-modal .modal-dialog .last-colum .col1 {
+    width: 100%;
+  }
+}
+@media (max-width: 767px) {
+  .add-form-modal .modal-dialog .last-colum .col1.mail-col {
+    width: 90%;
+  }
+}
+.add-form-modal .modal-dialog .last-colum .btn1 {
+  min-width: 24px;
+  width: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 !important;
+  margin-top: -30px;
+  height: 48px;
+}
+.add-form-modal .modal-dialog .last-colum .btn-reset {
+  padding: 0px;
+  height: 40px;
+  border: none;
+  background: none !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.common-modal .modal-content {
+  padding: 20px;
+  border-radius: 20px;
+}
+.common-modal .title {
+  color: #0D295B;
+  font-weight: 700;
+  font-size: 23px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  font-family: "Raleway", sans-serif;
+  padding-bottom: 45px;
+}
+@media (max-width: 1679px) {
+  .common-modal .title {
+    font-size: 21px;
+  }
+}
+@media (max-width: 1480px) {
+  .common-modal .title {
+    font-size: 19px;
+  }
+}
+@media (max-width: 1199px) {
+  .common-modal .title {
+    font-size: 17px;
+  }
+}
+@media (max-width: 991px) {
+  .common-modal .title {
+    font-size: 15px;
+  }
+}
+.common-modal .btn-close {
+  width: 30px;
+  height: 30px;
+  background: none !important;
+  padding: 0px !important;
+  border: none;
+}
+.common-modal .btn-close img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.common-modal .btn-close:focus {
+  box-shadow: none !important;
+}
+.common-modal .form-control, .common-modal .form-select {
+  height: 52px;
+  display: flex;
+  align-items: center;
+  border: 1px solid #E8E6FE;
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  border-radius: 30px;
+  width: 100%;
+  color: #0C234C;
+  margin-bottom: 20px;
+}
+.common-modal .form-control::placeholder, .common-modal .form-select::placeholder {
+  color: #0C234C;
+}
+@media (max-width: 1679px) {
+  .common-modal .form-control, .common-modal .form-select {
+    font-size: 13px;
+    height: 48px;
+  }
+}
+@media (max-width: 1480px) {
+  .common-modal .form-control, .common-modal .form-select {
+    font-size: 12px;
+    height: 42px;
+  }
+}
+@media (max-width: 767px) {
+  .common-modal .form-control, .common-modal .form-select {
+    margin-bottom: 15px;
+  }
+}
+.common-modal .form-label {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #4F4D5F;
+}
+@media (max-width: 1679px) {
+  .common-modal .form-label {
+    font-size: 13px;
+  }
+}
+@media (max-width: 1480px) {
+  .common-modal .form-label {
+    font-size: 12px;
+  }
+}
+.common-modal .modal-footer {
+  justify-content: end;
+  border: none;
+  padding-top: 15px;
+}
+@media (max-width: 579px) {
+  .common-modal .modal-footer {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}
+.common-modal .modal-footer .btn {
+  width: 165px;
+  height: 42px;
+  border-radius: 50px;
+  font-weight: 500;
+  font-size: 13px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  border: 1px solid #9C98B7;
+  color: #4F4D5F;
+}
+@media (max-width: 579px) {
+  .common-modal .modal-footer .btn {
+    width: 100%;
+    margin-top: 10px;
+  }
+}
+.common-modal .modal-footer .btn.save-btn {
+  background-color: #BC2036;
+  color: #FFFFFF;
+  border: 1px solid #BC2036;
+}
+
+.template-modal .modal-dialog {
+  max-width: 1235px;
+}
+.template-modal .modal-dialog .form-control.form-textarea {
+  height: 313px;
+  overflow-y: auto;
+}
+.template-modal .modal-dialog .form-control.form-textarea:focus {
+  box-shadow: none;
+}
+.template-modal .modal-dialog .resume-area {
+  height: 100%;
+  border: 1px solid #E8E6FE;
+  border-radius: 13px;
+  padding: 20px;
+}
+.template-modal .modal-footer {
+  padding-top: 32px;
+}
+
+.form-edit-modal .modal-header {
+  border: none;
+}
+.form-edit-modal .modal-header .title {
+  padding-bottom: 0px;
+  margin-bottom: 0px;
+}
+.form-edit-modal .modal-dialog {
+  max-width: 1243px;
+}
+.form-edit-modal .modal-dialog .form-sec {
+  box-shadow: 0px 4px 10px 0px rgba(0, 0, 0, 0.0509803922);
+  border: 1px solid #D7D7D7;
+  border-radius: 20px;
+  padding: 40px 20px;
+  margin-bottom: 20px;
+}
+.form-edit-modal .modal-dialog .form-inner {
+  border-bottom: 1px solid rgba(183, 183, 183, 0.25);
+  padding-bottom: 10px;
+}
+.form-edit-modal .modal-dialog .dropdown {
+  display: flex;
+  justify-content: end;
+}
+.form-edit-modal .modal-dialog .dropdown .add-filed-btn {
+  width: 145px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #BB1F36;
+  color: #fff;
+  font-family: "Raleway", sans-serif;
+  font-weight: 500;
+  font-size: 13px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  border-radius: 50px;
+  text-align: center;
+}
+.form-edit-modal .modal-dialog .dropdown .dropdown-menu {
+  border: 1px solid #E5E5FA;
+  box-shadow: 0px 4px 44px 0px rgba(0, 0, 0, 0.0705882353);
+}
+.form-edit-modal .modal-dialog .dropdown .dropdown-menu li {
+  padding: 0px 17px;
+}
+.form-edit-modal .modal-dialog .dropdown .dropdown-menu li a {
+  font-family: "Raleway", sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 100%;
+  color: #474747;
+  letter-spacing: 0%;
+  padding: 0px;
+  padding: 14px 23px;
+}
+.form-edit-modal .modal-dialog .dropdown .dropdown-menu li a:hover {
+  background: linear-gradient(90deg, rgba(187, 31, 54, 0.19) 0%, rgba(187, 31, 54, 0.057) 100%);
+  border-radius: 10px;
+  color: #BC2036;
+}
+.form-edit-modal .modal-dialog .subtitle {
+  font-family: "Raleway", sans-serif;
+  font-weight: 600;
+  font-size: 21px;
+  line-height: 100%;
+  color: #0D295B;
+  padding-top: 16px;
+  letter-spacing: 0%;
+  padding-bottom: 45px;
+  margin-bottom: 0px;
+}
+.form-edit-modal .modal-dialog .form-inner-sec {
+  display: flex;
+  align-items: center;
+  background: rgba(223, 231, 239, 0.4705882353);
+  padding: 8px 7px;
+  margin-bottom: 18px;
+  border-radius: 20px;
+}
+.form-edit-modal .modal-dialog .form-inner-sec .left-sec {
+  background: rgba(166, 193, 230, 0.3098039216);
+  width: 52px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  margin-right: 27px;
+  height: 160px;
+  border-radius: 18px;
+}
+@media (max-width: 1679px) {
+  .form-edit-modal .modal-dialog .form-inner-sec .left-sec {
+    width: 42px;
+  }
+}
+@media (max-width: 767px) {
+  .form-edit-modal .modal-dialog .form-inner-sec .left-sec {
+    width: 32px;
+  }
+}
+.form-edit-modal .modal-dialog .form-inner-sec .left-sec img {
+  object-fit: contain;
+}
+.form-edit-modal .modal-dialog .form-inner-sec .edit-sec {
+  flex: 1;
+  display: flex;
+  justify-content: space-between;
+}
+@media (max-width: 767px) {
+  .form-edit-modal .modal-dialog .form-inner-sec .edit-sec {
+    flex-wrap: wrap;
+  }
+}
+.form-edit-modal .modal-dialog .form-inner-sec .edit-sec .form-check-label {
+  color: #000000;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+.form-edit-modal .modal-dialog .form-inner-sec .edit-sec .form-control {
+  width: 100% !important;
+  flex: 1;
+}
+.form-edit-modal .modal-dialog .form-inner-sec .edit-sec .edit-up-rt .form-control {
+  width: 273px !important;
+}
+@media (max-width: 991px) {
+  .form-edit-modal .modal-dialog .form-inner-sec .edit-sec .edit-up-rt .form-control {
+    flex: 1 !important;
+    width: 100% !important;
+  }
+}
+@media (max-width: 767px) {
+  .form-edit-modal .modal-dialog .form-inner-sec .edit-sec .edit-up-rt .form-control {
+    width: 100% !important;
+  }
+}
+.form-edit-modal .modal-dialog .form-inner-sec .edit-sec .edit-left {
+  width: 273px;
+  margin-right: 24px;
+}
+@media (max-width: 767px) {
+  .form-edit-modal .modal-dialog .form-inner-sec .edit-sec .edit-left {
+    width: 100% !important;
+    margin-right: 0px;
+  }
+}
+.form-edit-modal .modal-dialog .form-inner-sec .edit-sec .edit-left.edit-up {
+  width: 559px;
+}
+@media (max-width: 991px) {
+  .form-edit-modal .modal-dialog .form-inner-sec .edit-sec .edit-left.edit-up {
+    width: 300px;
+  }
+}
+@media (max-width: 767px) {
+  .form-edit-modal .modal-dialog .form-inner-sec .edit-sec .edit-left.edit-up {
+    width: 100% !important;
+  }
+}
+.form-edit-modal .modal-dialog .form-inner-sec .edit-sec .edit-rt {
+  flex: 1;
+}
+.form-edit-modal .modal-dialog .form-inner-sec .inner-sec {
+  display: flex;
+  justify-content: flex-end;
+}
+.form-edit-modal .modal-dialog .form-inner-sec .inner-sec .icons {
+  display: flex;
+  gap: 10px;
+}
+.form-edit-modal .modal-dialog .form-inner-sec .inner-sec .icons .ico {
+  width: 33px;
+  height: 33px;
+  background: #FFFFFF;
+  border-radius: 21px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.form-edit-modal .modal-dialog .form-inner-sec .inner-sec .icons .ico img {
+  object-fit: contain;
+}
+.form-edit-modal .modal-dialog .form-inner-sec .upload-box {
+  border: 0.5px dashed #BC2036;
+  height: 96px;
+  width: 559px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  border-radius: 20px;
+  background-color: #fff;
+}
+@media (max-width: 991px) {
+  .form-edit-modal .modal-dialog .form-inner-sec .upload-box {
+    width: 300px;
+  }
+}
+@media (max-width: 767px) {
+  .form-edit-modal .modal-dialog .form-inner-sec .upload-box {
+    width: 100% !important;
+  }
+}
+.form-edit-modal .modal-dialog .form-inner-sec .upload-box .content {
+  font-weight: 500;
+  font-size: 8px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  margin-bottom: 10px;
+}
+.form-edit-modal .modal-dialog .form-inner-sec .upload-box .btn {
+  background: #FFE5E9;
+  width: 81px;
+  height: 22px;
+  color: #BC2036;
+  font-weight: 500;
+  font-size: 8px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  text-transform: capitalize;
+}
+
+/*# sourceMappingURL=modal.css.map */
