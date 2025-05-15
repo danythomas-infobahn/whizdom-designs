@@ -631,6 +631,98 @@
     padding-top: 10px;
   }
 }
+.edit-student-popup-wrap .payment-box-wrp {
+  display: flex;
+  flex-wrap: wrap;
+  border: 1px solid #A8B8D4;
+  background-color: #FAFCFF;
+  border-radius: 12px;
+}
+.edit-student-popup-wrap .payment-box-wrp .box-left {
+  padding: 20px 42px 20px 20px;
+  border-right: 1px solid #A8B8D4;
+  max-width: 647px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+.edit-student-popup-wrap .payment-box-wrp .box-left .total-amt-blk {
+  display: flex;
+  align-items: center;
+}
+.edit-student-popup-wrap .payment-box-wrp .box-left .total-amt-blk .icon {
+  background-color: rgba(11, 34, 75, 0.1019607843);
+  width: 53px;
+  height: 53px;
+  border-radius: 53px;
+  margin-right: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.edit-student-popup-wrap .payment-box-wrp .box-left .total-amt-blk .icon img {
+  max-width: 24px;
+}
+.edit-student-popup-wrap .payment-box-wrp .box-left .total-amt-blk .txt {
+  color: #3D547C;
+  font-weight: 600;
+  font-size: 16px;
+}
+.edit-student-popup-wrap .payment-box-wrp .box-left .total-amt-blk .txt .tooltip-icon {
+  width: 10px;
+  margin-left: 10px;
+  display: inline-block;
+}
+.edit-student-popup-wrap .payment-box-wrp .box-left .total-amt-blk .txt .tooltip-icon img {
+  max-width: 100%;
+}
+.edit-student-popup-wrap .payment-box-wrp .box-left .amt {
+  font-weight: 700;
+  color: #0B224B;
+  font-size: 24px;
+  margin-left: auto;
+}
+.edit-student-popup-wrap .payment-box-wrp .box-rt {
+  flex: 1;
+  display: flex;
+  align-items: center;
+}
+.edit-student-popup-wrap .payment-box-wrp .box-rt .type-blk {
+  padding: 37px 59px;
+  display: flex;
+}
+.edit-student-popup-wrap .payment-box-wrp .box-rt .type-blk .type-info {
+  color: #0D295B;
+  font-weight: 500px;
+  font-size: 16px;
+}
+.edit-student-popup-wrap .payment-box-wrp .box-rt .type-blk .type-pmt {
+  color: #0D295B;
+  font-weight: 600;
+  font-size: 16px;
+  display: flex;
+}
+.edit-student-popup-wrap .payment-box-wrp .box-rt .type-blk .type-pmt .form-check {
+  margin-left: 40px;
+}
+.edit-student-popup-wrap .payment-box-wrp .box-rt .type-blk .type-pmt .form-check .form-check-input {
+  background-color: #0D295B;
+}
+.edit-student-popup-wrap .payment-box-wrp .box-rt .type-blk .type-pmt .form-check .form-check-input:focus {
+  border-color: rgba(188, 32, 54, 0.1019607843);
+  outline: 0;
+  box-shadow: 0 0 0 0.25rem rgba(188, 32, 54, 0.102);
+}
+.edit-student-popup-wrap .payment-box-wrp .box-rt .type-blk .type-pmt .form-check .form-check-input:checked {
+  background-color: #0D295B;
+}
+.edit-student-popup-wrap .payment-box-wrp .box-rt .type-blk .type-pmt .form-check .form-check-input:checked[type=radio] {
+  background-image: none;
+  background-color: #BC2036;
+}
+.edit-student-popup-wrap .payment-box-wrp .box-rt .type-blk .type-pmt .form-check .form-check-input:checked[type=radio] ~ .form-check-label {
+  color: #BC2036;
+}
 .edit-student-popup-wrap .tution-plan-details {
   display: flex;
   padding: 0px 60px;
@@ -776,6 +868,19 @@
   color: #0b224b;
   font-weight: 700;
 }
+.edit-student-popup-wrap .grand-total-wrap .right-wrap.full {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+  -moz-column-gap: 10px;
+       column-gap: 10px;
+}
+@media (max-width: 579px) {
+  .edit-student-popup-wrap .grand-total-wrap .right-wrap.full {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
 @media (max-width: 579px) {
   .edit-student-popup-wrap .grand-total-wrap .right-wrap {
     width: 100%;
@@ -797,6 +902,12 @@
 }
 .edit-student-popup-wrap .grand-total-wrap .right-wrap .btn img {
   max-width: 20px;
+}
+.edit-student-popup-wrap .grand-total-wrap .right-wrap .btn.btn-outline {
+  background-color: #E7EDF9;
+}
+.edit-student-popup-wrap .grand-total-wrap .right-wrap .btn.btn-outline span {
+  color: #0C234C;
 }
 @media (max-width: 1679px) {
   .edit-student-popup-wrap .grand-total-wrap .right-wrap .btn {
