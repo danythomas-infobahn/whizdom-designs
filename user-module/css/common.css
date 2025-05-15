@@ -17,3 +17,107 @@ body {
 a {
   text-decoration: none;
 }
+
+.form-group {
+  margin-bottom: 20px;
+  position: relative;
+}
+@media (max-width: 1679px) {
+  .form-group {
+    font-size: 16px;
+  }
+}
+@media (max-width: 1199px) {
+  .form-group {
+    font-size: 15px;
+  }
+}
+@media (max-width: 991px) {
+  .form-group {
+    font-size: 14px;
+  }
+}
+@media (max-width: 579px) {
+  .form-group {
+    font-size: 13px;
+  }
+}
+
+.error {
+  position: absolute;
+  color: red;
+  font-size: 14px;
+}
+@media (max-width: 1679px) {
+  .error {
+    font-size: 13px;
+  }
+}
+@media (max-width: 767px) {
+  .error {
+    font-size: 12px;
+  }
+}
+
+.form-control {
+  border: 1px solid #A8B8D4;
+  border-radius: 30px;
+  padding: 20px 34px;
+  font-size: 18px;
+}
+@media (max-width: 1679px) {
+  .form-control {
+    height: 50px;
+    padding: 15px 30px;
+    font-size: 16px;
+  }
+}
+@media (max-width: 1441px) {
+  .form-control {
+    height: 45px;
+    padding: 20px 25px;
+  }
+}
+@media (max-width: 1199px) {
+  .form-control {
+    height: 40px;
+    padding: 20px 20px;
+    font-size: 15px;
+  }
+}
+@media (max-width: 991px) {
+  .form-control {
+    font-size: 14px;
+  }
+}
+@media (max-width: 579px) {
+  .form-control {
+    font-size: 13px;
+  }
+}
+
+.form-label {
+  color: #0C234C;
+  font-size: 18px;
+  margin-bottom: 9px;
+}
+@media (max-width: 1679px) {
+  .form-label {
+    font-size: 16px;
+  }
+}
+@media (max-width: 1199px) {
+  .form-label {
+    font-size: 15px;
+  }
+}
+@media (max-width: 991px) {
+  .form-label {
+    font-size: 14px;
+  }
+}
+@media (max-width: 579px) {
+  .form-label {
+    font-size: 13px;
+  }
+}
