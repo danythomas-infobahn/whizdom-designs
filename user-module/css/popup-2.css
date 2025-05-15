@@ -45,6 +45,17 @@
   outline: none;
 }
 
+@media (min-width: 1400px) {
+  .payment-modal .modal-dialog {
+    max-width: 1344px;
+  }
+}
+@media (max-width: 991px) {
+  .payment-modal .modal-dialog {
+    max-width: 670px;
+  }
+}
+
 .edit-student-popup-wrap .data-wrap .label {
   font-size: 18px;
   color: rgba(11, 34, 75, 0.59);
@@ -721,9 +732,29 @@
   margin-top: 15px;
 }
 .edit-student-popup-wrap .grand-total-wrap {
-  padding: 20px 60px;
+  padding: 20px 60px 52px;
   display: flex;
   justify-content: space-between;
+}
+@media (max-width: 1679px) {
+  .edit-student-popup-wrap .grand-total-wrap {
+    padding: 20px 50px 42px;
+  }
+}
+@media (max-width: 1441px) {
+  .edit-student-popup-wrap .grand-total-wrap {
+    padding: 20px 45px 32px;
+  }
+}
+@media (max-width: 1199px) {
+  .edit-student-popup-wrap .grand-total-wrap {
+    padding: 20px 40px 32px;
+  }
+}
+@media (max-width: 991px) {
+  .edit-student-popup-wrap .grand-total-wrap {
+    padding: 20px 30px;
+  }
 }
 .edit-student-popup-wrap .grand-total-wrap.end {
   justify-content: flex-end;

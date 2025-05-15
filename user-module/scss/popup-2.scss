@@ -31,6 +31,16 @@
         }
     }
 }
+.payment-modal{
+    .modal-dialog{
+        @media (min-width:1400px){
+            max-width: 1344px;
+        }
+        @media ($sm-991){
+            max-width: 670px;
+        }
+    }
+}
 .edit-student-popup-wrap {
   .data-wrap {
     .label {
@@ -597,7 +607,19 @@
     }
   }
   .grand-total-wrap {
-    padding: 20px 60px;
+    padding: 20px 60px 52px;
+    @media ($sm-1679){
+        padding: 20px 50px 42px;
+    }
+    @media ($sm-1441){
+        padding: 20px 45px 32px;
+    }
+    @media ($sm-1199){
+        padding: 20px 40px 32px;
+    }
+    @media ($sm-991){
+        padding: 20px 30px;
+    }
     display: flex;
     justify-content: space-between;
     &.end{

@@ -162,7 +162,7 @@
         .modal-body{
             padding: 0px 0;
             overflow-y: auto;
-            height: calc(100vh - 320px);
+            max-height: calc(100vh - 320px);
             .grade-wrp{
                 display: flex;
                 flex-wrap: wrap;
