@@ -170,9 +170,10 @@
         }
         @media ($sm-1199){
             margin-bottom: 15px;
+            font-size: 18px;
         }
         @media ($sm-991){
-           font-size: 18px;
+           font-size: 16px;
         }
     }
     .inner-wrp{
@@ -617,6 +618,10 @@
       }
     }
     .right-wrap {
+                @media ($sm-579){
+                    width: 100%;
+                    max-width: 100%;
+                }
       .btn {
         width: 310px;
         height: 66px;
@@ -629,11 +634,39 @@
         background: #bb1f36;
         border-radius: 30px;
         gap: 10px;
+        img{
+            max-width: 20px;
+        }
+        @media ($sm-1679){
+                height: 50px;
+                padding: 15px 30px;
+                font-size: 18px;
+                width: 240px;
+                }
+                @media ($sm-1441){
+                    height: 45px;
+                    padding: 10px 25px;
+                    font-size: 16px;
+                }
+                @media ($sm-1199){
+                    height: 40px;
+                    padding: 10px 20px;
+                    font-size: 15px;
+                }
+                @media ($sm-991){
+                    font-size: 14px;
+                }
+                @media ($sm-767){
+                    width: 180px;
+                }
+                                @media ($sm-579){
+                    width: 100%;
+                    max-width: 100%;
+                }
+
         span {
-          font-size: 20px;
           color: #ffffff;
-          font-weight: 600;
-          font-family: $ralewayFont;
+        font-family: $ralewayFont;
         }
       }
     }

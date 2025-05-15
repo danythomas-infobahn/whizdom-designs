@@ -225,11 +225,12 @@
 @media (max-width: 1199px) {
   .edit-student-popup-wrap .donation-plan-dtls .sec-title {
     margin-bottom: 15px;
+    font-size: 18px;
   }
 }
 @media (max-width: 991px) {
   .edit-student-popup-wrap .donation-plan-dtls .sec-title {
-    font-size: 18px;
+    font-size: 16px;
   }
 }
 .edit-student-popup-wrap .donation-plan-dtls .inner-wrp {
@@ -739,6 +740,12 @@
   color: #0b224b;
   font-weight: 700;
 }
+@media (max-width: 579px) {
+  .edit-student-popup-wrap .grand-total-wrap .right-wrap {
+    width: 100%;
+    max-width: 100%;
+  }
+}
 .edit-student-popup-wrap .grand-total-wrap .right-wrap .btn {
   width: 310px;
   height: 66px;
@@ -752,9 +759,48 @@
   border-radius: 30px;
   gap: 10px;
 }
+.edit-student-popup-wrap .grand-total-wrap .right-wrap .btn img {
+  max-width: 20px;
+}
+@media (max-width: 1679px) {
+  .edit-student-popup-wrap .grand-total-wrap .right-wrap .btn {
+    height: 50px;
+    padding: 15px 30px;
+    font-size: 18px;
+    width: 240px;
+  }
+}
+@media (max-width: 1441px) {
+  .edit-student-popup-wrap .grand-total-wrap .right-wrap .btn {
+    height: 45px;
+    padding: 10px 25px;
+    font-size: 16px;
+  }
+}
+@media (max-width: 1199px) {
+  .edit-student-popup-wrap .grand-total-wrap .right-wrap .btn {
+    height: 40px;
+    padding: 10px 20px;
+    font-size: 15px;
+  }
+}
+@media (max-width: 991px) {
+  .edit-student-popup-wrap .grand-total-wrap .right-wrap .btn {
+    font-size: 14px;
+  }
+}
+@media (max-width: 767px) {
+  .edit-student-popup-wrap .grand-total-wrap .right-wrap .btn {
+    width: 180px;
+  }
+}
+@media (max-width: 579px) {
+  .edit-student-popup-wrap .grand-total-wrap .right-wrap .btn {
+    width: 100%;
+    max-width: 100%;
+  }
+}
 .edit-student-popup-wrap .grand-total-wrap .right-wrap .btn span {
-  font-size: 20px;
   color: #ffffff;
-  font-weight: 600;
   font-family: "Raleway", sans-serif;
 }
