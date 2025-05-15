@@ -14,10 +14,21 @@
 </head>
 
 <body>
-<style>
-   .button-poup-wrap{ display: flex;  flex-wrap: wrap; gap:5px ; overflow: hidden;  }
-   .button-poup-wrap button{ padding: 5px; margin: 0; border: 0; outline: 0;}
-</style>
+   <style>
+      .button-poup-wrap {
+         display: flex;
+         flex-wrap: wrap;
+         gap: 5px;
+         overflow: hidden;
+      }
+
+      .button-poup-wrap button {
+         padding: 5px;
+         margin: 0;
+         border: 0;
+         outline: 0;
+      }
+   </style>
    <div class="button-poup-wrap">
       <!-- Button trigger modal -->
       <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#editstudents">
@@ -92,6 +103,9 @@
       </button>
       <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#key">
          key
+      </button>
+      <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#refund">
+         Refund
       </button>
    </div>
 
@@ -1482,148 +1496,148 @@
                               </div>
                            </div>
                            <div class="ad-scroll-wrap">
-                           <div class="row add-adress-row">
-                              <div class="col-md-4 ">
-                                 <div class="field-wrap">
-                                    <div class="label-wrap">
-                                       <label for="" class="label">Address</label>
-                                       <button class="primary-btn active">
-                                          <svg width="11" height="11" viewBox="0 0 11 11" fill="none"
-                                             xmlns="http://www.w3.org/2000/svg">
-                                             <path
-                                                d="M7.97 3.845a.611.611 0 0 1 0 .866L5.117 7.563a.611.611 0 0 1-.866 0L3.03 6.341a.612.612 0 0 1 .865-.866l.79.789 2.42-2.42a.611.611 0 0 1 .864.001ZM11 5.5A5.5 5.5 0 1 1 5.5 0 5.506 5.506 0 0 1 11 5.5Zm-1.222 0a4.278 4.278 0 1 0-8.556 0 4.278 4.278 0 0 0 8.556 0Z"
-                                                fill="#4A6DAC" />
-                                          </svg>
-                                          <span>Primary</span>
-                                       </button>
-                                    </div>
-                                    <div class="input-wrap">
-                                       <input type="text" placeholder="6495 Tremblay Track, West Albinshire">
-                                    </div>
-                                 </div>
-                              </div>
-                              <div class="col-md-4">
-                                 <div class="row">
-                                    <div class="col-md-6">
-                                       <div class="field-wrap">
-                                          <label for="" class="label">City</label>
-                                          <div class="select-wrap">
-                                             <select name="" id="" class="form-select">
-                                                <option value="">Middle East</option>
-                                             </select>
-                                          </div>
+                              <div class="row add-adress-row">
+                                 <div class="col-md-4 ">
+                                    <div class="field-wrap">
+                                       <div class="label-wrap">
+                                          <label for="" class="label">Address</label>
+                                          <button class="primary-btn active">
+                                             <svg width="11" height="11" viewBox="0 0 11 11" fill="none"
+                                                xmlns="http://www.w3.org/2000/svg">
+                                                <path
+                                                   d="M7.97 3.845a.611.611 0 0 1 0 .866L5.117 7.563a.611.611 0 0 1-.866 0L3.03 6.341a.612.612 0 0 1 .865-.866l.79.789 2.42-2.42a.611.611 0 0 1 .864.001ZM11 5.5A5.5 5.5 0 1 1 5.5 0 5.506 5.506 0 0 1 11 5.5Zm-1.222 0a4.278 4.278 0 1 0-8.556 0 4.278 4.278 0 0 0 8.556 0Z"
+                                                   fill="#4A6DAC" />
+                                             </svg>
+                                             <span>Primary</span>
+                                          </button>
                                        </div>
-                                    </div>
-                                    <div class="col-md-6">
-                                       <div class="field-wrap">
-                                          <label for="" class="label">State</label>
-                                          <div class="select-wrap">
-                                             <select name="" id="" class="form-select">
-                                                <option value="">Select</option>
-                                             </select>
-                                          </div>
+                                       <div class="input-wrap">
+                                          <input type="text" placeholder="6495 Tremblay Track, West Albinshire">
                                        </div>
                                     </div>
                                  </div>
-                              </div>
-                              <div class="col-md-4">
-                                 <div class="row">
-                                    <div class="col-md-6">
-                                       <div class="field-wrap">
-                                          <label for="" class="label">Zip code</label>
-                                          <div class="select-wrap">
-                                             <div class="input-wrap">
-                                                <input type="text" placeholder="90686">
+                                 <div class="col-md-4">
+                                    <div class="row">
+                                       <div class="col-md-6">
+                                          <div class="field-wrap">
+                                             <label for="" class="label">City</label>
+                                             <div class="select-wrap">
+                                                <select name="" id="" class="form-select">
+                                                   <option value="">Middle East</option>
+                                                </select>
+                                             </div>
+                                          </div>
+                                       </div>
+                                       <div class="col-md-6">
+                                          <div class="field-wrap">
+                                             <label for="" class="label">State</label>
+                                             <div class="select-wrap">
+                                                <select name="" id="" class="form-select">
+                                                   <option value="">Select</option>
+                                                </select>
                                              </div>
                                           </div>
                                        </div>
                                     </div>
-                                    <div class="col-md-6">
-                                       <div class="field-wrap">
-                                          <label for="" class="label">Country</label>
-                                          <div class="select-wrap">
-                                             <select name="" id="" class="form-select">
-                                                <option value="">Select</option>
-                                             </select>
+                                 </div>
+                                 <div class="col-md-4">
+                                    <div class="row">
+                                       <div class="col-md-6">
+                                          <div class="field-wrap">
+                                             <label for="" class="label">Zip code</label>
+                                             <div class="select-wrap">
+                                                <div class="input-wrap">
+                                                   <input type="text" placeholder="90686">
+                                                </div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                       <div class="col-md-6">
+                                          <div class="field-wrap">
+                                             <label for="" class="label">Country</label>
+                                             <div class="select-wrap">
+                                                <select name="" id="" class="form-select">
+                                                   <option value="">Select</option>
+                                                </select>
+                                             </div>
                                           </div>
                                        </div>
                                     </div>
                                  </div>
+                                 <img src="img/address-close.svg" alt="" class="close-add">
                               </div>
-                              <img src="img/address-close.svg" alt="" class="close-add">
-                           </div>
                            </div>
                            <div class="ad-scroll-wrap">
-                           <div class="row add-adress-row">
-                              <div class="col-md-4">
-                                 <div class="field-wrap">
-                                    <div class="label-wrap">
-                                       <label for="" class="label">Address</label>
-                                       <button class="primary-btn active">
-                                          <svg width="11" height="11" viewBox="0 0 11 11" fill="none"
-                                             xmlns="http://www.w3.org/2000/svg">
-                                             <path
-                                                d="M7.97 3.845a.611.611 0 0 1 0 .866L5.117 7.563a.611.611 0 0 1-.866 0L3.03 6.341a.612.612 0 0 1 .865-.866l.79.789 2.42-2.42a.611.611 0 0 1 .864.001ZM11 5.5A5.5 5.5 0 1 1 5.5 0 5.506 5.506 0 0 1 11 5.5Zm-1.222 0a4.278 4.278 0 1 0-8.556 0 4.278 4.278 0 0 0 8.556 0Z"
-                                                fill="#4A6DAC" />
-                                          </svg>
-                                          <span>Primary</span>
-                                       </button>
-                                    </div>
-                                    <div class="input-wrap">
-                                       <input type="text" placeholder="6495 Tremblay Track, West Albinshire">
-                                    </div>
-                                 </div>
-                              </div>
-                              <div class="col-md-4">
-                                 <div class="row">
-                                    <div class="col-md-6">
-                                       <div class="field-wrap">
-                                          <label for="" class="label">City</label>
-                                          <div class="select-wrap">
-                                             <select name="" id="" class="form-select">
-                                                <option value="">Middle East</option>
-                                             </select>
-                                          </div>
+                              <div class="row add-adress-row">
+                                 <div class="col-md-4">
+                                    <div class="field-wrap">
+                                       <div class="label-wrap">
+                                          <label for="" class="label">Address</label>
+                                          <button class="primary-btn active">
+                                             <svg width="11" height="11" viewBox="0 0 11 11" fill="none"
+                                                xmlns="http://www.w3.org/2000/svg">
+                                                <path
+                                                   d="M7.97 3.845a.611.611 0 0 1 0 .866L5.117 7.563a.611.611 0 0 1-.866 0L3.03 6.341a.612.612 0 0 1 .865-.866l.79.789 2.42-2.42a.611.611 0 0 1 .864.001ZM11 5.5A5.5 5.5 0 1 1 5.5 0 5.506 5.506 0 0 1 11 5.5Zm-1.222 0a4.278 4.278 0 1 0-8.556 0 4.278 4.278 0 0 0 8.556 0Z"
+                                                   fill="#4A6DAC" />
+                                             </svg>
+                                             <span>Primary</span>
+                                          </button>
                                        </div>
-                                    </div>
-                                    <div class="col-md-6">
-                                       <div class="field-wrap">
-                                          <label for="" class="label">State</label>
-                                          <div class="select-wrap">
-                                             <select name="" id="" class="form-select">
-                                                <option value="">Select</option>
-                                             </select>
-                                          </div>
+                                       <div class="input-wrap">
+                                          <input type="text" placeholder="6495 Tremblay Track, West Albinshire">
                                        </div>
                                     </div>
                                  </div>
-                              </div>
-                              <div class="col-md-4">
-                                 <div class="row">
-                                    <div class="col-md-6">
-                                       <div class="field-wrap">
-                                          <label for="" class="label">Zip code</label>
-                                          <div class="select-wrap">
-                                             <div class="input-wrap">
-                                                <input type="text" placeholder="90686">
+                                 <div class="col-md-4">
+                                    <div class="row">
+                                       <div class="col-md-6">
+                                          <div class="field-wrap">
+                                             <label for="" class="label">City</label>
+                                             <div class="select-wrap">
+                                                <select name="" id="" class="form-select">
+                                                   <option value="">Middle East</option>
+                                                </select>
+                                             </div>
+                                          </div>
+                                       </div>
+                                       <div class="col-md-6">
+                                          <div class="field-wrap">
+                                             <label for="" class="label">State</label>
+                                             <div class="select-wrap">
+                                                <select name="" id="" class="form-select">
+                                                   <option value="">Select</option>
+                                                </select>
                                              </div>
                                           </div>
                                        </div>
                                     </div>
-                                    <div class="col-md-6">
-                                       <div class="field-wrap">
-                                          <label for="" class="label">Country</label>
-                                          <div class="select-wrap">
-                                             <select name="" id="" class="form-select">
-                                                <option value="">Select</option>
-                                             </select>
+                                 </div>
+                                 <div class="col-md-4">
+                                    <div class="row">
+                                       <div class="col-md-6">
+                                          <div class="field-wrap">
+                                             <label for="" class="label">Zip code</label>
+                                             <div class="select-wrap">
+                                                <div class="input-wrap">
+                                                   <input type="text" placeholder="90686">
+                                                </div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                       <div class="col-md-6">
+                                          <div class="field-wrap">
+                                             <label for="" class="label">Country</label>
+                                             <div class="select-wrap">
+                                                <select name="" id="" class="form-select">
+                                                   <option value="">Select</option>
+                                                </select>
+                                             </div>
                                           </div>
                                        </div>
                                     </div>
                                  </div>
+                                 <img src="img/address-close.svg" alt="" class="close-add">
                               </div>
-                              <img src="img/address-close.svg" alt="" class="close-add">
-                           </div>
                            </div>
 
                            <div class="tag-col-wrap">
@@ -1645,48 +1659,49 @@
                               <div class="subtitle">Salutations</div>
                            </div>
                            <div class="grid-field-scroll-wrap">
-                           <div class="grid-field-wrap">
-                              <div class="field-wrap">
-                                 <label for="" class="label">Label</label>
-                                 <div class="select-wrap">
-                                    <div class="input-wrap">
-                                       <input type="text" placeholder="Rabbi and Mrs. Mosche ">
+                              <div class="grid-field-wrap">
+                                 <div class="field-wrap">
+                                    <label for="" class="label">Label</label>
+                                    <div class="select-wrap">
+                                       <div class="input-wrap">
+                                          <input type="text" placeholder="Rabbi and Mrs. Mosche ">
+                                       </div>
+                                    </div>
+                                 </div>
+                                 <div class="field-wrap">
+                                    <label for="" class="label">Formal</label>
+                                    <div class="select-wrap">
+                                       <div class="input-wrap">
+                                          <input type="text" placeholder="Rabbi and Mrs. Mosche ">
+                                       </div>
+                                    </div>
+                                 </div>
+                                 <div class="field-wrap">
+                                    <label for="" class="label">Informal</label>
+                                    <div class="select-wrap">
+                                       <div class="input-wrap">
+                                          <input type="text" placeholder="Rabbi and Mrs. Mosche ">
+                                       </div>
+                                    </div>
+                                 </div>
+                                 <div class="field-wrap">
+                                    <label for="" class="label">His</label>
+                                    <div class="select-wrap">
+                                       <div class="input-wrap">
+                                          <input type="text" placeholder="Rabbi and Mrs. Mosche ">
+                                       </div>
+                                    </div>
+                                 </div>
+                                 <div class="field-wrap">
+                                    <label for="" class="label">Her</label>
+                                    <div class="select-wrap">
+                                       <div class="input-wrap">
+                                          <input type="text" placeholder="Rabbi and Mrs. Mosche ">
+                                       </div>
                                     </div>
                                  </div>
                               </div>
-                              <div class="field-wrap">
-                                 <label for="" class="label">Formal</label>
-                                 <div class="select-wrap">
-                                    <div class="input-wrap">
-                                       <input type="text" placeholder="Rabbi and Mrs. Mosche ">
-                                    </div>
-                                 </div>
-                              </div>
-                              <div class="field-wrap">
-                                 <label for="" class="label">Informal</label>
-                                 <div class="select-wrap">
-                                    <div class="input-wrap">
-                                       <input type="text" placeholder="Rabbi and Mrs. Mosche ">
-                                    </div>
-                                 </div>
-                              </div>
-                              <div class="field-wrap">
-                                 <label for="" class="label">His</label>
-                                 <div class="select-wrap">
-                                    <div class="input-wrap">
-                                       <input type="text" placeholder="Rabbi and Mrs. Mosche ">
-                                    </div>
-                                 </div>
-                              </div>
-                              <div class="field-wrap">
-                                 <label for="" class="label">Her</label>
-                                 <div class="select-wrap">
-                                    <div class="input-wrap">
-                                       <input type="text" placeholder="Rabbi and Mrs. Mosche ">
-                                    </div>
-                                 </div>
-                              </div>
-                           </div></div>
+                           </div>
                         </div>
                      </div>
                      <div class="btn-wrap">
@@ -1923,159 +1938,160 @@
                               </div>
                            </div>
                            <div class="ad-scroll-wrap">
-                           <div class="row add-adress-row">
-                              <div class="col-md-4">
-                                 <div class="field-wrap">
-                                    <div class="label-wrap">
-                                       <label for="" class="label">Address</label>
-                                       <button class="primary-btn active">
-                                          <svg width="11" height="11" viewBox="0 0 11 11" fill="none"
-                                             xmlns="http://www.w3.org/2000/svg">
-                                             <path
-                                                d="M7.97 3.845a.611.611 0 0 1 0 .866L5.117 7.563a.611.611 0 0 1-.866 0L3.03 6.341a.612.612 0 0 1 .865-.866l.79.789 2.42-2.42a.611.611 0 0 1 .864.001ZM11 5.5A5.5 5.5 0 1 1 5.5 0 5.506 5.506 0 0 1 11 5.5Zm-1.222 0a4.278 4.278 0 1 0-8.556 0 4.278 4.278 0 0 0 8.556 0Z"
-                                                fill="#4A6DAC" />
-                                          </svg>
-                                          <span>Primary</span>
-                                       </button>
-                                    </div>
-                                    <div class="input-wrap">
-                                       <input type="text" placeholder="6495 Tremblay Track, West Albinshire">
-                                    </div>
-                                 </div>
-                              </div>
-                              <div class="col-md-4">
-                                 <div class="row">
-                                    <div class="col-md-6">
-                                       <div class="field-wrap">
-                                          <label for="" class="label">City</label>
-                                          <div class="select-wrap">
-                                             <select name="" id="" class="form-select">
-                                                <option value="">Middle East</option>
-                                             </select>
-                                          </div>
+                              <div class="row add-adress-row">
+                                 <div class="col-md-4">
+                                    <div class="field-wrap">
+                                       <div class="label-wrap">
+                                          <label for="" class="label">Address</label>
+                                          <button class="primary-btn active">
+                                             <svg width="11" height="11" viewBox="0 0 11 11" fill="none"
+                                                xmlns="http://www.w3.org/2000/svg">
+                                                <path
+                                                   d="M7.97 3.845a.611.611 0 0 1 0 .866L5.117 7.563a.611.611 0 0 1-.866 0L3.03 6.341a.612.612 0 0 1 .865-.866l.79.789 2.42-2.42a.611.611 0 0 1 .864.001ZM11 5.5A5.5 5.5 0 1 1 5.5 0 5.506 5.506 0 0 1 11 5.5Zm-1.222 0a4.278 4.278 0 1 0-8.556 0 4.278 4.278 0 0 0 8.556 0Z"
+                                                   fill="#4A6DAC" />
+                                             </svg>
+                                             <span>Primary</span>
+                                          </button>
                                        </div>
-                                    </div>
-                                    <div class="col-md-6">
-                                       <div class="field-wrap">
-                                          <label for="" class="label">State</label>
-                                          <div class="select-wrap">
-                                             <select name="" id="" class="form-select">
-                                                <option value="">Select</option>
-                                             </select>
-                                          </div>
+                                       <div class="input-wrap">
+                                          <input type="text" placeholder="6495 Tremblay Track, West Albinshire">
                                        </div>
                                     </div>
                                  </div>
-                              </div>
-                              <div class="col-md-4">
-                                 <div class="row">
-                                    <div class="col-md-6">
-                                       <div class="field-wrap">
-                                          <label for="" class="label">Zip code</label>
-                                          <div class="select-wrap">
-                                             <div class="input-wrap">
-                                                <input type="text" placeholder="90686">
+                                 <div class="col-md-4">
+                                    <div class="row">
+                                       <div class="col-md-6">
+                                          <div class="field-wrap">
+                                             <label for="" class="label">City</label>
+                                             <div class="select-wrap">
+                                                <select name="" id="" class="form-select">
+                                                   <option value="">Middle East</option>
+                                                </select>
+                                             </div>
+                                          </div>
+                                       </div>
+                                       <div class="col-md-6">
+                                          <div class="field-wrap">
+                                             <label for="" class="label">State</label>
+                                             <div class="select-wrap">
+                                                <select name="" id="" class="form-select">
+                                                   <option value="">Select</option>
+                                                </select>
                                              </div>
                                           </div>
                                        </div>
                                     </div>
-                                    <div class="col-md-6">
-                                       <div class="field-wrap">
-                                          <label for="" class="label">Country</label>
-                                          <div class="select-wrap">
-                                             <select name="" id="" class="form-select">
-                                                <option value="">Select</option>
-                                             </select>
+                                 </div>
+                                 <div class="col-md-4">
+                                    <div class="row">
+                                       <div class="col-md-6">
+                                          <div class="field-wrap">
+                                             <label for="" class="label">Zip code</label>
+                                             <div class="select-wrap">
+                                                <div class="input-wrap">
+                                                   <input type="text" placeholder="90686">
+                                                </div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                       <div class="col-md-6">
+                                          <div class="field-wrap">
+                                             <label for="" class="label">Country</label>
+                                             <div class="select-wrap">
+                                                <select name="" id="" class="form-select">
+                                                   <option value="">Select</option>
+                                                </select>
+                                             </div>
                                           </div>
                                        </div>
                                     </div>
                                  </div>
+                                 <img src="img/address-close.svg" alt="" class="close-add">
                               </div>
-                              <img src="img/address-close.svg" alt="" class="close-add">
+                              <div class="ad-scroll-wrap">
+                                 <div class="row add-adress-row">
+                                    <div class="col-md-4">
+                                       <div class="field-wrap">
+                                          <div class="label-wrap">
+                                             <label for="" class="label">Address</label>
+                                             <button class="primary-btn active">
+                                                <svg width="11" height="11" viewBox="0 0 11 11" fill="none"
+                                                   xmlns="http://www.w3.org/2000/svg">
+                                                   <path
+                                                      d="M7.97 3.845a.611.611 0 0 1 0 .866L5.117 7.563a.611.611 0 0 1-.866 0L3.03 6.341a.612.612 0 0 1 .865-.866l.79.789 2.42-2.42a.611.611 0 0 1 .864.001ZM11 5.5A5.5 5.5 0 1 1 5.5 0 5.506 5.506 0 0 1 11 5.5Zm-1.222 0a4.278 4.278 0 1 0-8.556 0 4.278 4.278 0 0 0 8.556 0Z"
+                                                      fill="#4A6DAC" />
+                                                </svg>
+                                                <span>Primary</span>
+                                             </button>
+                                          </div>
+                                          <div class="input-wrap">
+                                             <input type="text" placeholder="6495 Tremblay Track, West Albinshire">
+                                          </div>
+                                       </div>
+                                    </div>
+                                    <div class="col-md-4">
+                                       <div class="row">
+                                          <div class="col-md-6">
+                                             <div class="field-wrap">
+                                                <label for="" class="label">City</label>
+                                                <div class="select-wrap">
+                                                   <select name="" id="" class="form-select">
+                                                      <option value="">Middle East</option>
+                                                   </select>
+                                                </div>
+                                             </div>
+                                          </div>
+                                          <div class="col-md-6">
+                                             <div class="field-wrap">
+                                                <label for="" class="label">State</label>
+                                                <div class="select-wrap">
+                                                   <select name="" id="" class="form-select">
+                                                      <option value="">Select</option>
+                                                   </select>
+                                                </div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </div>
+                                    <div class="col-md-4">
+                                       <div class="row">
+                                          <div class="col-md-6">
+                                             <div class="field-wrap">
+                                                <label for="" class="label">Zip code</label>
+                                                <div class="select-wrap">
+                                                   <div class="input-wrap">
+                                                      <input type="text" placeholder="90686">
+                                                   </div>
+                                                </div>
+                                             </div>
+                                          </div>
+                                          <div class="col-md-6">
+                                             <div class="field-wrap">
+                                                <label for="" class="label">Country</label>
+                                                <div class="select-wrap">
+                                                   <select name="" id="" class="form-select">
+                                                      <option value="">Select</option>
+                                                   </select>
+                                                </div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </div>
+                                    <img src="img/address-close.svg" alt="" class="close-add">
+                                 </div>
+                              </div>
                            </div>
-                           <div class="ad-scroll-wrap">
-                           <div class="row add-adress-row">
-                              <div class="col-md-4">
-                                 <div class="field-wrap">
-                                    <div class="label-wrap">
-                                       <label for="" class="label">Address</label>
-                                       <button class="primary-btn active">
-                                          <svg width="11" height="11" viewBox="0 0 11 11" fill="none"
-                                             xmlns="http://www.w3.org/2000/svg">
-                                             <path
-                                                d="M7.97 3.845a.611.611 0 0 1 0 .866L5.117 7.563a.611.611 0 0 1-.866 0L3.03 6.341a.612.612 0 0 1 .865-.866l.79.789 2.42-2.42a.611.611 0 0 1 .864.001ZM11 5.5A5.5 5.5 0 1 1 5.5 0 5.506 5.506 0 0 1 11 5.5Zm-1.222 0a4.278 4.278 0 1 0-8.556 0 4.278 4.278 0 0 0 8.556 0Z"
-                                                fill="#4A6DAC" />
-                                          </svg>
-                                          <span>Primary</span>
-                                       </button>
-                                    </div>
-                                    <div class="input-wrap">
-                                       <input type="text" placeholder="6495 Tremblay Track, West Albinshire">
-                                    </div>
-                                 </div>
-                              </div>
-                              <div class="col-md-4">
-                                 <div class="row">
-                                    <div class="col-md-6">
-                                       <div class="field-wrap">
-                                          <label for="" class="label">City</label>
-                                          <div class="select-wrap">
-                                             <select name="" id="" class="form-select">
-                                                <option value="">Middle East</option>
-                                             </select>
-                                          </div>
-                                       </div>
-                                    </div>
-                                    <div class="col-md-6">
-                                       <div class="field-wrap">
-                                          <label for="" class="label">State</label>
-                                          <div class="select-wrap">
-                                             <select name="" id="" class="form-select">
-                                                <option value="">Select</option>
-                                             </select>
-                                          </div>
-                                       </div>
-                                    </div>
-                                 </div>
-                              </div>
-                              <div class="col-md-4">
-                                 <div class="row">
-                                    <div class="col-md-6">
-                                       <div class="field-wrap">
-                                          <label for="" class="label">Zip code</label>
-                                          <div class="select-wrap">
-                                             <div class="input-wrap">
-                                                <input type="text" placeholder="90686">
-                                             </div>
-                                          </div>
-                                       </div>
-                                    </div>
-                                    <div class="col-md-6">
-                                       <div class="field-wrap">
-                                          <label for="" class="label">Country</label>
-                                          <div class="select-wrap">
-                                             <select name="" id="" class="form-select">
-                                                <option value="">Select</option>
-                                             </select>
-                                          </div>
-                                       </div>
-                                    </div>
-                                 </div>
-                              </div>
-                              <img src="img/address-close.svg" alt="" class="close-add">
-                           </div></div>
                         </div>
-                     </div>
-                     <div class="btn-wrap">
-                        <a href="#" class="btn"><span>Back</span></a>
-                        <a href="#" class="btn submit"><span>Submit</span></a>
+                        <div class="btn-wrap">
+                           <a href="#" class="btn"><span>Back</span></a>
+                           <a href="#" class="btn submit"><span>Submit</span></a>
+                        </div>
                      </div>
                   </div>
                </div>
             </div>
          </div>
       </div>
-   </div>
    </div>
    <!-- Modal Edit People -->
    <div class="modal fade popup-modal-wrap edit-people-wrap" id="edit-people2" tabindex="-1"
@@ -2205,20 +2221,21 @@
                                           </div>
                                        </div>
                                        <div class="scroll-pay-wrap">
-                                       <div class="payment-plan-wrap">
-                                          <div class="box-wrap">
-                                             <div class="label-name">Basic Tuition Amount</div>
-                                             <div class="label-value">Platinum</div>
+                                          <div class="payment-plan-wrap">
+                                             <div class="box-wrap">
+                                                <div class="label-name">Basic Tuition Amount</div>
+                                                <div class="label-value">Platinum</div>
+                                             </div>
+                                             <div class="box-wrap">
+                                                <div class="label-name">Scholarships or Discounts</div>
+                                                <div class="label-value">Online</div>
+                                             </div>
+                                             <div class="box-wrap">
+                                                <div class="label-name">Start Date</div>
+                                                <div class="label-value">Online</div>
+                                             </div>
                                           </div>
-                                          <div class="box-wrap">
-                                             <div class="label-name">Scholarships or Discounts</div>
-                                             <div class="label-value">Online</div>
-                                          </div>
-                                          <div class="box-wrap">
-                                             <div class="label-name">Start Date</div>
-                                             <div class="label-value">Online</div>
-                                          </div>
-                                       </div></div>
+                                       </div>
                                     </div>
 
 
@@ -2228,29 +2245,31 @@
                                           <div class="add-title-wrap">
                                              <div class="subtitle">Payment Plan Info</div>
                                           </div>
-                                       </div><div class="scroll-pay-wrap">
-                                       <div class="payment-plan-wrap">
-                                          <div class="box-wrap">
-                                             <div class="label-name">Payment Plan Name</div>
-                                             <div class="label-value">Platinum</div>
+                                       </div>
+                                       <div class="scroll-pay-wrap">
+                                          <div class="payment-plan-wrap">
+                                             <div class="box-wrap">
+                                                <div class="label-name">Payment Plan Name</div>
+                                                <div class="label-value">Platinum</div>
+                                             </div>
+                                             <div class="box-wrap">
+                                                <div class="label-name">Plan Mode</div>
+                                                <div class="label-value">Online</div>
+                                             </div>
+                                             <div class="box-wrap">
+                                                <div class="label-name">Interval Type</div>
+                                                <div class="label-value">Month</div>
+                                             </div>
+                                             <div class="box-wrap">
+                                                <div class="label-name">Frequency</div>
+                                                <div class="label-value">3</div>
+                                             </div>
+                                             <div class="box-wrap">
+                                                <div class="label-name">Start Date</div>
+                                                <div class="label-value">Apr 21 ,2025</div>
+                                             </div>
                                           </div>
-                                          <div class="box-wrap">
-                                             <div class="label-name">Plan Mode</div>
-                                             <div class="label-value">Online</div>
-                                          </div>
-                                          <div class="box-wrap">
-                                             <div class="label-name">Interval Type</div>
-                                             <div class="label-value">Month</div>
-                                          </div>
-                                          <div class="box-wrap">
-                                             <div class="label-name">Frequency</div>
-                                             <div class="label-value">3</div>
-                                          </div>
-                                          <div class="box-wrap">
-                                             <div class="label-name">Start Date</div>
-                                             <div class="label-value">Apr 21 ,2025</div>
-                                          </div>
-                                       </div></div>
+                                       </div>
                                     </div>
 
 
@@ -2262,15 +2281,16 @@
                                           </div>
                                        </div>
                                        <div class="scroll-pay-wrap">
-                                       <div class="payment-plan-wrap">
-                                          <div class="box-wrap">
-                                             <div class="label-name">Title</div>
-                                             <div class="label-value">Tour Fee</div>
+                                          <div class="payment-plan-wrap">
+                                             <div class="box-wrap">
+                                                <div class="label-name">Title</div>
+                                                <div class="label-value">Tour Fee</div>
+                                             </div>
+                                             <div class="box-wrap">
+                                                <div class="label-name">Amount</div>
+                                                <div class="label-value">$ 35</div>
+                                             </div>
                                           </div>
-                                          <div class="box-wrap">
-                                             <div class="label-name">Amount</div>
-                                             <div class="label-value">$ 35</div>
-                                          </div></div>
                                        </div>
                                     </div>
 
@@ -2614,28 +2634,29 @@
                                           </div>
                                        </div>
                                        <div class="scroll-pay-wrap">
-                                       <div class="payment-plan-wrap">
-                                          <div class="box-wrap">
-                                             <div class="label-name">Payment Plan Name</div>
-                                             <div class="label-value">Platinum</div>
+                                          <div class="payment-plan-wrap">
+                                             <div class="box-wrap">
+                                                <div class="label-name">Payment Plan Name</div>
+                                                <div class="label-value">Platinum</div>
+                                             </div>
+                                             <div class="box-wrap">
+                                                <div class="label-name">Plan Mode</div>
+                                                <div class="label-value">Online</div>
+                                             </div>
+                                             <div class="box-wrap">
+                                                <div class="label-name">Interval Type</div>
+                                                <div class="label-value">Month</div>
+                                             </div>
+                                             <div class="box-wrap">
+                                                <div class="label-name">Frequency</div>
+                                                <div class="label-value">3</div>
+                                             </div>
+                                             <div class="box-wrap">
+                                                <div class="label-name">Start Date</div>
+                                                <div class="label-value">Apr 21 ,2025</div>
+                                             </div>
                                           </div>
-                                          <div class="box-wrap">
-                                             <div class="label-name">Plan Mode</div>
-                                             <div class="label-value">Online</div>
-                                          </div>
-                                          <div class="box-wrap">
-                                             <div class="label-name">Interval Type</div>
-                                             <div class="label-value">Month</div>
-                                          </div>
-                                          <div class="box-wrap">
-                                             <div class="label-name">Frequency</div>
-                                             <div class="label-value">3</div>
-                                          </div>
-                                          <div class="box-wrap">
-                                             <div class="label-name">Start Date</div>
-                                             <div class="label-value">Apr 21 ,2025</div>
-                                          </div>
-                                       </div></div>
+                                       </div>
                                     </div>
 
                                  </div>
@@ -2697,29 +2718,30 @@
                                           <div class="add-title-wrap no-border">
                                              <div class="subtitle">Payment Plan Info</div>
                                           </div>
-                                       </div><div class="scroll-pay-wrap">
-                                       <div class="payment-plan-wrap">
-                                          <div class="box-wrap">
-                                             <div class="label-name">Payment Plan Name</div>
-                                             <div class="label-value">Platinum</div>
-                                          </div>
-                                          <div class="box-wrap">
-                                             <div class="label-name">Plan Mode</div>
-                                             <div class="label-value">Online</div>
-                                          </div>
-                                          <div class="box-wrap">
-                                             <div class="label-name">Interval Type</div>
-                                             <div class="label-value">Month</div>
-                                          </div>
-                                          <div class="box-wrap">
-                                             <div class="label-name">Frequency</div>
-                                             <div class="label-value">3</div>
-                                          </div>
-                                          <div class="box-wrap">
-                                             <div class="label-name">Start Date</div>
-                                             <div class="label-value">Apr 21 ,2025</div>
-                                          </div>
                                        </div>
+                                       <div class="scroll-pay-wrap">
+                                          <div class="payment-plan-wrap">
+                                             <div class="box-wrap">
+                                                <div class="label-name">Payment Plan Name</div>
+                                                <div class="label-value">Platinum</div>
+                                             </div>
+                                             <div class="box-wrap">
+                                                <div class="label-name">Plan Mode</div>
+                                                <div class="label-value">Online</div>
+                                             </div>
+                                             <div class="box-wrap">
+                                                <div class="label-name">Interval Type</div>
+                                                <div class="label-value">Month</div>
+                                             </div>
+                                             <div class="box-wrap">
+                                                <div class="label-name">Frequency</div>
+                                                <div class="label-value">3</div>
+                                             </div>
+                                             <div class="box-wrap">
+                                                <div class="label-name">Start Date</div>
+                                                <div class="label-value">Apr 21 ,2025</div>
+                                             </div>
+                                          </div>
                                        </div>
                                     </div>
 
@@ -2782,29 +2804,30 @@
                                           <div class="add-title-wrap no-border">
                                              <div class="subtitle">Payment Plan Info</div>
                                           </div>
-                                       </div><div class="scroll-pay-wrap">
-                                       <div class="payment-plan-wrap">
-                                          <div class="box-wrap">
-                                             <div class="label-name">Payment Plan Name</div>
-                                             <div class="label-value">Platinum</div>
-                                          </div>
-                                          <div class="box-wrap">
-                                             <div class="label-name">Plan Mode</div>
-                                             <div class="label-value">Online</div>
-                                          </div>
-                                          <div class="box-wrap">
-                                             <div class="label-name">Interval Type</div>
-                                             <div class="label-value">Month</div>
-                                          </div>
-                                          <div class="box-wrap">
-                                             <div class="label-name">Frequency</div>
-                                             <div class="label-value">3</div>
-                                          </div>
-                                          <div class="box-wrap">
-                                             <div class="label-name">Start Date</div>
-                                             <div class="label-value">Apr 21 ,2025</div>
-                                          </div>
                                        </div>
+                                       <div class="scroll-pay-wrap">
+                                          <div class="payment-plan-wrap">
+                                             <div class="box-wrap">
+                                                <div class="label-name">Payment Plan Name</div>
+                                                <div class="label-value">Platinum</div>
+                                             </div>
+                                             <div class="box-wrap">
+                                                <div class="label-name">Plan Mode</div>
+                                                <div class="label-value">Online</div>
+                                             </div>
+                                             <div class="box-wrap">
+                                                <div class="label-name">Interval Type</div>
+                                                <div class="label-value">Month</div>
+                                             </div>
+                                             <div class="box-wrap">
+                                                <div class="label-name">Frequency</div>
+                                                <div class="label-value">3</div>
+                                             </div>
+                                             <div class="box-wrap">
+                                                <div class="label-name">Start Date</div>
+                                                <div class="label-value">Apr 21 ,2025</div>
+                                             </div>
+                                          </div>
                                        </div>
                                     </div>
 
@@ -2867,29 +2890,30 @@
                                           <div class="add-title-wrap no-border">
                                              <div class="subtitle">Payment Plan Info</div>
                                           </div>
-                                       </div><div class="scroll-pay-wrap">
-                                       <div class="payment-plan-wrap">
-                                          <div class="box-wrap">
-                                             <div class="label-name">Payment Plan Name</div>
-                                             <div class="label-value">Platinum</div>
-                                          </div>
-                                          <div class="box-wrap">
-                                             <div class="label-name">Plan Mode</div>
-                                             <div class="label-value">Online</div>
-                                          </div>
-                                          <div class="box-wrap">
-                                             <div class="label-name">Interval Type</div>
-                                             <div class="label-value">Month</div>
-                                          </div>
-                                          <div class="box-wrap">
-                                             <div class="label-name">Frequency</div>
-                                             <div class="label-value">3</div>
-                                          </div>
-                                          <div class="box-wrap">
-                                             <div class="label-name">Start Date</div>
-                                             <div class="label-value">Apr 21 ,2025</div>
-                                          </div>
                                        </div>
+                                       <div class="scroll-pay-wrap">
+                                          <div class="payment-plan-wrap">
+                                             <div class="box-wrap">
+                                                <div class="label-name">Payment Plan Name</div>
+                                                <div class="label-value">Platinum</div>
+                                             </div>
+                                             <div class="box-wrap">
+                                                <div class="label-name">Plan Mode</div>
+                                                <div class="label-value">Online</div>
+                                             </div>
+                                             <div class="box-wrap">
+                                                <div class="label-name">Interval Type</div>
+                                                <div class="label-value">Month</div>
+                                             </div>
+                                             <div class="box-wrap">
+                                                <div class="label-name">Frequency</div>
+                                                <div class="label-value">3</div>
+                                             </div>
+                                             <div class="box-wrap">
+                                                <div class="label-name">Start Date</div>
+                                                <div class="label-value">Apr 21 ,2025</div>
+                                             </div>
+                                          </div>
                                        </div>
                                     </div>
 
@@ -4360,6 +4384,125 @@
          </div>
       </div>
    </div>
+
+
+
+
+
+
+   <!-- refund model starts -->
+   <div class="modal fade popup-modal-wrap refund-modal-wrap" id="refund" tabindex="-1" aria-labelledby="key"
+      aria-hidden="true">
+      <div class="modal-dialog custom-dialog">
+         <div class="modal-content">
+
+
+
+   <div class="popup-wrap refund-popup-wrap">
+      <img src="img/close.svg" alt="" class="close" data-bs-dismiss="modal">
+
+      <div class="right-box-wrap">
+         <div class="content-wrap">
+
+            <div class="refund-head">
+               <div class="title">Refund</div>
+               <div class="amount">
+                  <span class="txt">Transaction Amount</span><span class="num">$254</span>
+               </div>
+            </div>
+
+            <div class="form-wrap">
+
+               <div class="row">
+
+                  <div class="col-md-8">
+                     <div class="field-wrap">
+                        <label for="" class="label">Refund Method</label>
+                        <div class="radio-group">
+                           <div class="custom-radio">
+                              <input type="radio" id="Cardknox" name="paymentMethod" checked>
+                              <label for="Cardknox">Cardknox</label>
+                           </div>
+                           <div class="custom-radio">
+                              <input type="radio" id="Cash" name="paymentMethod">
+                              <label for="Cash">Cash</label>
+                           </div>
+                           <div class="custom-radio">
+                              <input type="radio" id="Check" name="paymentMethod">
+                              <label for="Check">Check</label>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+
+
+                  <div class="col-md-4">
+                     <div class="field-wrap">
+                        <label for="" class="label">Amount to Refund</label>
+                        <div class="input-group input-wrap">
+                           <span class="input-group-text" id="basic-addon1">$</span>
+                           <input type="text" class="form-control" placeholder="0" aria-label="Username"
+                              aria-describedby="basic-addon1">
+                        </div>
+                     </div>
+
+
+                  </div>
+
+
+
+               </div>
+
+               <div class="row">
+                  <div class="col-md-6">
+                     <div class="field-wrap">
+                        <label for="" class="label">Check Number <span class="mandatory">*</span></label>
+                        <div class="input-wrap">
+                           <input type="text" placeholder="X12343">
+                        </div>
+                     </div>
+                  </div>
+                  <div class="col-md-6">
+                     <div class="field-wrap">
+                        <label for="" class="label">Date </label>
+                        <div class="input-wrap">
+                           <input type="date" placeholder="Apr 21, 2025">
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <div class="row">
+                  <div class="col-md-12">
+                     <div class="field-wrap">
+                        <label for="" class="label">Upload image </label>
+
+                        <div class="upload-box">
+                           <img src="img/browse.svg" class="img" />
+                           <p class="browse-title">Choose a file or drag & drop it here</p>
+                           <button type="button" class="btn btn-outline-danger browse">Browse</button>
+                        </div>
+
+
+                     </div>
+                  </div>
+               </div>
+
+
+
+            </div>
+            <div class="btn-wrap">
+               <a href="#" class="btn"><span>Back</span></a>
+               <a href="#" class="btn submit"><span>Submit</span></a>
+            </div>
+         </div>
+      </div>
+   </div>
+
+</div>
+</div>
+</div>
+
+
 
 
    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
