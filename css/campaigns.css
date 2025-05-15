@@ -1,0 +1,167 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap");
+/*** all Mobile Screen (iphone 6,7,8) ***/
+/*** all Mobile Screen (iphone 6,7,8) ***/
+/*** mobile Landscape Size ***/
+/*** medium devices (tablets, less than 992px) ***/
+/*** iPad in landscape ***/
+/**** smaller than desktop 1200 (devices and browsers) ***/
+/*** laptop with MDPI (medium density per inch) resolution ***/
+/*** SP developers resolution ***/
+/*** laptop with HiDPI (High Dots Per Inch) resolution ***/
+/*** WSXGA (Wide Super Extended Graphics Array) resolution ***/
+.table-wrap.campaigns-table .table-th-wrap th.campaigns-th-col-1 {
+  min-width: 170px;
+}
+.table-wrap.campaigns-table .table-th-wrap th.campaigns-th-col-2 {
+  min-width: 180px;
+}
+.table-wrap.campaigns-table .table-th-wrap th.campaigns-th-col-3 {
+  min-width: 170px;
+}
+.table-wrap.campaigns-table .table-th-wrap th.campaigns-th-col-4 {
+  min-width: 190px;
+}
+.table-wrap.campaigns-table .table-th-wrap th.campaigns-th-col-5 {
+  min-width: 190px;
+}
+.table-wrap.campaigns-table .table-th-wrap th.campaigns-th-col-6 {
+  min-width: 230px;
+}
+.table-wrap.campaigns-table .table-th-wrap th.campaigns-th-col-7 {
+  min-width: 160px;
+}
+.table-wrap.campaigns-table .table-th-wrap th.campaigns-th-col-8 {
+  min-width: 200px;
+}
+
+.view-res-wrap {
+  background: #fff;
+  width: 100%;
+  margin: 15px 0 15px 0;
+  height: calc(100vh - 315px);
+  overflow: auto;
+  scrollbar-color: #7697c1 #d5e5ef;
+  scrollbar-width: thin;
+  border-radius: 11px;
+  background: #fff;
+}
+@media (max-width: 1679px) {
+  .view-res-wrap {
+    height: calc(100vh - 290px);
+  }
+}
+@media (max-width: 1480px) {
+  .view-res-wrap {
+    height: calc(100vh - 285px);
+  }
+}
+@media (max-width: 1199px) {
+  .view-res-wrap {
+    height: calc(100vh - 310px);
+  }
+}
+@media (max-width: 991px) {
+  .view-res-wrap {
+    min-height: 260px;
+    height: calc(100vh - 390px);
+  }
+}
+@media (max-width: 767px) {
+  .view-res-wrap {
+    height: auto;
+    max-height: 500px;
+  }
+}
+.view-res-wrap .row-align {
+  row-gap: 24px;
+}
+.view-res-wrap .content {
+  padding: 40px;
+}
+.view-res-wrap .content .box-wrap {
+  border: 1px solid #C2DAE8;
+  padding: 15px;
+  border-radius: 20px;
+}
+.view-res-wrap .content .box-wrap .box-head-wrap {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 0 25px 0;
+}
+.view-res-wrap .content .box-wrap .box-head-wrap .user-wrap {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.view-res-wrap .content .box-wrap .box-head-wrap .user-wrap .img {
+  width: 35px;
+  height: 35px;
+  border-radius: 100%;
+  object-fit: cover;
+}
+.view-res-wrap .content .box-wrap .box-head-wrap .user-wrap .sub-title {
+  font-size: 15px;
+  color: #0D295B;
+  font-weight: 600;
+}
+.view-res-wrap .content .box-wrap .box-head-wrap .btn-wrap {
+  font-size: 15px;
+  color: #0D295B;
+  font-weight: 600;
+  display: flex;
+  gap: 10px;
+}
+.view-res-wrap .content .box-wrap .box-head-wrap .btn-wrap img {
+  display: block;
+  width: 33px;
+}
+.view-res-wrap .content .box-wrap .box-content-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.view-res-wrap .content .box-wrap .box-content-wrap .left-wrap .txt {
+  font-size: 13px;
+  color: #0D295B;
+  font-weight: 500;
+  font-family: "Raleway", sans-serif;
+  line-height: 1;
+  padding: 0 0 5px 0;
+  opacity: 0.5;
+}
+.view-res-wrap .content .box-wrap .box-content-wrap .left-wrap .date {
+  font-size: 15px;
+  color: #0D295B;
+  font-weight: 500;
+  line-height: 1;
+}
+.view-res-wrap .content .box-wrap .box-content-wrap .status-wrap .status-btn {
+  background: #C2DAE8;
+  height: 27px;
+  font-size: 12px;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  border-radius: 20px;
+  padding: 5px 10px;
+}
+.view-res-wrap .content .box-wrap .box-content-wrap .status-wrap .status-btn.sent {
+  color: #16AB1D;
+  background: rgba(22, 171, 29, 0.2);
+}
+.view-res-wrap .content .box-wrap .box-content-wrap .status-wrap .status-btn.delivered {
+  color: #F88639;
+  background: rgba(248, 134, 57, 0.2);
+}
+.view-res-wrap .content .box-wrap .box-content-wrap .status-wrap .status-btn.failed {
+  color: #BB1F36;
+  background: rgba(187, 31, 54, 0.2);
+}
+.view-res-wrap .content .box-wrap .box-content-wrap .status-wrap .status-btn.opened {
+  color: #1E4690;
+  background: rgba(30, 70, 144, 0.2);
+}
+
+/*# sourceMappingURL=campaigns.css.map */

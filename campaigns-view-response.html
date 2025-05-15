@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Framework</title>
+    <link rel="icon" type="image/x-icon" href="./img/fav_icon.ico">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/side-nav.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/campaigns.css">
+</head>
+
+<body>
+    <div class="dashboard-wrap">
+        <div class="sidebar-wrap">
+            <div class="sidebar-content">
+                <figure class="logo-wrap">
+                    <img src="img/logo.svg" alt="">
+                </figure>
+
+
+
+                <div class="menu-wrap">
+                    <ul class="listing">
+                        <li>
+                            <a href="#" class="link">
+                                <div class="menu-list">
+                                    <div class="icon"><img src="img/icon-1.svg" alt=""></div>
+                                    <span>Dashboard</span>
+                                </div>
+                            </a>
+                        </li>
+                        <li class="active">
+                            <a href="#" class="link">
+                                <div class="menu-list">
+                                    <div class="icon"><img src="img/icon-2.svg" alt=""></div>
+                                    <span>Students</span>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="link">
+                                <div class="menu-list">
+                                    <div class="icon"><img src="img/icon-3.svg" alt=""></div>
+                                    <span>People</span>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="link">
+                                <div class="menu-list">
+                                    <div class="icon"><img src="img/icon-4.svg" alt=""></div>
+                                    <span>Transactions</span>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="link">
+                                <div class="menu-list">
+                                    <div class="icon"><img src="img/icon-5.svg" alt=""></div>
+                                    <span>Tags</span>
+                                </div>
+                            </a>
+                        </li>
+                        <li class="dropdown">
+                            <div class="menu-list">
+                                <div class="icon"><img src="img/icon-6.svg" alt=""></div>
+                                <span>Forms</span>
+                            </div>
+                            <ul class="sublist" style="display: none;">
+                                <li><a href="#">Manage Forms</a></li>
+                                <li><a href="#">Manage Templates</a></li>
+                            </ul>
+                        </li>
+                        <li class="dropdown">
+                            <div class="menu-list">
+                                <div class="icon"><img src="img/icon-7.svg" alt=""></div>
+                                <span>Grade Management</span>
+                            </div>
+                            <ul class="sublist" style="display: none;">
+                                <li><a href="#">Grade Levels</a></li>
+                                <li><a href="#">Academic Years</a></li>
+                                <li><a href="#">Custom Charges</a></li>
+                            </ul>
+                        </li>
+                        <li class="dropdown">
+                            <div class="menu-list">
+                                <div class="icon"><img src="img/icon-8.svg" alt=""></div>
+                                <span>Users</span>
+                            </div>
+                            <ul class="sublist" style="display: none;">
+                                <li><a href="#">Manage Users</a></li>
+                                <li><a href="#">User Roles</a></li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="#" class="link">
+                                <div class="menu-list">
+                                    <div class="icon"><img src="img/icon-9.svg" alt=""></div>
+                                    <span>Notifications</span>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="link">
+                                <div class="menu-list">
+                                    <div class="icon"><img src="img/icon-10.svg" alt=""></div>
+                                    <span>My Account</span>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="link">
+                                <div class="menu-list">
+                                    <div class="icon"><img src="img/icon-11.svg" alt=""></div>
+                                    <span>Logout</span>
+                                </div>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer-sidebar">
+                    <p class="text">
+                        © 2025 Whizdom<br />
+                        Powered by Kornerstone Media
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div class="dash-content-wrap">
+            <div class="dash-head-wrap">
+                <div class="search-menu-wrap d-flex">
+                    <div class="menu-btn-block">
+                        <button class="side-menu-toggle">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </button>
+                    </div>
+
+                </div>
+                <div class="right-wrap">
+                    <div class="alert-wrap">
+                        <a href="#" class="link"><img src="img/alert.svg" alt=""></a>
+                        <div class="num">1</div>
+                    </div>
+                    <div class="user-header">
+                        <div class="btn-group">
+                            <button type="button" class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                <img src="img/profile-img.png" alt="user" class="user">
+                                <h4>Ronald Cooper<span>Admin</span></h4>
+                            </button>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">
+                                        <span class="txt">Logout</span>
+                                        <span class="ico"><img src="img/logout-small.svg" alt="logout"></span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="table-scroll-wrap">
+                <div class="header-white-wrap">
+                    <div class="title-wrap">
+                        <div class="icon-wrap"><img src="img/nature-icon.svg" alt=""></div>
+                        <div class="des-wrap">
+                            <div class="title">Nature Club Event</div>
+                            <div class="num">5 Responses</div>
+                        </div>
+                    </div>
+
+                    <div class="head-right-wrap">
+                        <div class="search-wrap">
+                            <div class="input-wrap">
+                                <input type="text" class="txt" placeholder="Search">
+                            </div>
+                        </div>
+
+                        <div class="button-wrap">
+                            <button class="btn">
+                                <div class="icon"><img src="img/step.svg" alt=""></div>
+                            </button>
+                            <button class="btn">
+                                <div class="icon"><img src="img/bulk.svg" alt=""></div>
+                                <span>Bulk Import</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="view-res-wrap">
+                    <div class="content">
+                        <div class="row row-align">
+
+                            <div class="col-lg-4">
+                                <div class="box-wrap">
+                                    <div class="box-head-wrap">
+                                        <div class="user-wrap">
+                                            <img src="img/my-profile.png" alt="" class="img">
+                                            <div class="sub-title">Alice Johnson</div>
+                                        </div>
+                                        <div class="btn-wrap">
+                                            <a href="#"><img src="img/eye.svg" alt=""></a>
+                                            <a href="#"><img src="img/download.svg" alt=""></a>
+                                        </div>
+                                    </div>
+                                    <div class="box-content-wrap">
+                                        <div class="left-wrap">
+                                            <div class="txt">Response date and time</div>
+                                            <div class="date">April 21,2025 5:27 am</div>
+                                        </div>
+                                        <div class="status-wrap">
+                                            <div class="status-btn sent">Sent</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-4">
+                                <div class="box-wrap">
+                                    <div class="box-head-wrap">
+                                        <div class="user-wrap">
+                                            <img src="img/my-profile.png" alt="" class="img">
+                                            <div class="sub-title">Alice Johnson</div>
+                                        </div>
+                                        <div class="btn-wrap">
+                                            <a href="#"><img src="img/eye.svg" alt=""></a>
+                                            <a href="#"><img src="img/download.svg" alt=""></a>
+                                        </div>
+                                    </div>
+                                    <div class="box-content-wrap">
+                                        <div class="left-wrap">
+                                            <div class="txt">Response date and time</div>
+                                            <div class="date">April 21,2025 5:27 am</div>
+                                        </div>
+                                        <div class="status-wrap">
+                                            <div class="status-btn delivered">Delivered</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-4">
+                                <div class="box-wrap">
+                                    <div class="box-head-wrap">
+                                        <div class="user-wrap">
+                                            <img src="img/my-profile.png" alt="" class="img">
+                                            <div class="sub-title">Alice Johnson</div>
+                                        </div>
+                                        <div class="btn-wrap">
+                                            <a href="#"><img src="img/eye.svg" alt=""></a>
+                                            <a href="#"><img src="img/download.svg" alt=""></a>
+                                        </div>
+                                    </div>
+                                    <div class="box-content-wrap">
+                                        <div class="left-wrap">
+                                            <div class="txt">Response date and time</div>
+                                            <div class="date">April 21,2025 5:27 am</div>
+                                        </div>
+                                        <div class="status-wrap">
+                                            <div class="status-btn failed">Failed</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-4">
+                                <div class="box-wrap">
+                                    <div class="box-head-wrap">
+                                        <div class="user-wrap">
+                                            <img src="img/my-profile.png" alt="" class="img">
+                                            <div class="sub-title">Alice Johnson</div>
+                                        </div>
+                                        <div class="btn-wrap">
+                                            <a href="#"><img src="img/eye.svg" alt=""></a>
+                                            <a href="#"><img src="img/download.svg" alt=""></a>
+                                        </div>
+                                    </div>
+                                    <div class="box-content-wrap">
+                                        <div class="left-wrap">
+                                            <div class="txt">Response date and time</div>
+                                            <div class="date">April 21,2025 5:27 am</div>
+                                        </div>
+                                        <div class="status-wrap">
+                                            <div class="status-btn opened">Opened</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-4">
+                                <div class="box-wrap">
+                                    <div class="box-head-wrap">
+                                        <div class="user-wrap">
+                                            <img src="img/my-profile.png" alt="" class="img">
+                                            <div class="sub-title">Alice Johnson</div>
+                                        </div>
+                                        <div class="btn-wrap">
+                                            <a href="#"><img src="img/eye.svg" alt=""></a>
+                                            <a href="#"><img src="img/download.svg" alt=""></a>
+                                        </div>
+                                    </div>
+                                    <div class="box-content-wrap">
+                                        <div class="left-wrap">
+                                            <div class="txt">Response date and time</div>
+                                            <div class="date">April 21,2025 5:27 am</div>
+                                        </div>
+                                        <div class="status-wrap">
+                                            <div class="status-btn sent">Sent</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <div class="col-lg-4">
+                                <div class="box-wrap">
+                                    <div class="box-head-wrap">
+                                        <div class="user-wrap">
+                                            <img src="img/my-profile.png" alt="" class="img">
+                                            <div class="sub-title">Alice Johnson</div>
+                                        </div>
+                                        <div class="btn-wrap">
+                                            <a href="#"><img src="img/eye.svg" alt=""></a>
+                                            <a href="#"><img src="img/download.svg" alt=""></a>
+                                        </div>
+                                    </div>
+                                    <div class="box-content-wrap">
+                                        <div class="left-wrap">
+                                            <div class="txt">Response date and time</div>
+                                            <div class="date">April 21,2025 5:27 am</div>
+                                        </div>
+                                        <div class="status-wrap">
+                                            <div class="status-btn sent">Sent</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-4">
+                                <div class="box-wrap">
+                                    <div class="box-head-wrap">
+                                        <div class="user-wrap">
+                                            <img src="img/my-profile.png" alt="" class="img">
+                                            <div class="sub-title">Alice Johnson</div>
+                                        </div>
+                                        <div class="btn-wrap">
+                                            <a href="#"><img src="img/eye.svg" alt=""></a>
+                                            <a href="#"><img src="img/download.svg" alt=""></a>
+                                        </div>
+                                    </div>
+                                    <div class="box-content-wrap">
+                                        <div class="left-wrap">
+                                            <div class="txt">Response date and time</div>
+                                            <div class="date">April 21,2025 5:27 am</div>
+                                        </div>
+                                        <div class="status-wrap">
+                                            <div class="status-btn sent">Sent</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-4">
+                                <div class="box-wrap">
+                                    <div class="box-head-wrap">
+                                        <div class="user-wrap">
+                                            <img src="img/my-profile.png" alt="" class="img">
+                                            <div class="sub-title">Alice Johnson</div>
+                                        </div>
+                                        <div class="btn-wrap">
+                                            <a href="#"><img src="img/eye.svg" alt=""></a>
+                                            <a href="#"><img src="img/download.svg" alt=""></a>
+                                        </div>
+                                    </div>
+                                    <div class="box-content-wrap">
+                                        <div class="left-wrap">
+                                            <div class="txt">Response date and time</div>
+                                            <div class="date">April 21,2025 5:27 am</div>
+                                        </div>
+                                        <div class="status-wrap">
+                                            <div class="status-btn sent">Sent</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+
+
+                    </div>
+                </div>
+
+                <div class="footer-pagination-wrap">
+                    <div class="left-wrap">
+                        <div class="entry-wrap">
+                            <span>Show</span>
+                            <select name="" id="" class="select">
+                                <option value="">1</option>
+                                <option value="">2</option>
+                            </select>
+                            <span>Entries</span>
+                        </div>
+                    </div>
+                    <div class="right-wrap">
+                        <div class="pagination-wrap">
+                            <ul class="list">
+                                <li class="active">
+                                    <div class="num"><a href="">1</a></div>
+                                </li>
+                                <li>
+                                    <div class="num"><a href="">2</a></div>
+                                </li>
+                                <li>
+                                    <div class="num"><a href="">3</a></div>
+                                </li>
+                                <li>
+                                    <div class="num"><a href="">4</a></div>
+                                </li>
+                                <li>
+                                    <div class="num"><a href="">5</a></div>
+                                </li>
+                                <li>
+                                    <a href=""><img src="img/arrow-right.svg" alt=""></a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        $(document).ready(function () {
+            $('.dropdown').click(function (e) {
+                e.preventDefault();
+
+                // Close all other sublists
+                $('.dropdown').not(this).removeClass('open').children('.sublist').slideUp();
+
+                // Toggle the clicked one
+                $(this).toggleClass('open').children('.sublist').slideToggle();
+            });
+        });
+
+        $('.side-menu-toggle').click(function () {
+            $(this).toggleClass('close');
+            $('.dashboard-wrap').toggleClass('nav-collapse');
+        });
+        $('.sidebar-wrap .menu-wrap .listing li.dropdown').click(function () {
+            $('.dashboard-wrap').removeClass('nav-collapse');
+
+        });
+    </script>
+</body>
+
+</html>
