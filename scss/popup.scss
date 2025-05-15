@@ -3641,8 +3641,21 @@ h2.react-datepicker__current-month {
     background: #fff !important;
 }
 
+/* refund modal */
+.refund-modal-wrap {
+    .custom-dialog {
+        max-width: 780px;
+        @media ($sm-991) {
+            max-width: 700px;
+        }
+        @media ($sm-767) {
+            max-width: 95%;
+            margin-left: auto;
+            margin-right: auto;
+        }
+    }
+}
 .refund-popup-wrap {
-    width: 780px;
     position: relative;
     .refund-head {
         display: flex;
@@ -3650,6 +3663,12 @@ h2.react-datepicker__current-month {
         align-items: center;
         width: 100%;
         padding: 0 0 50px 0;
+        @media ($sm-1679) {
+            padding: 0 0 30px 0;
+        }
+        @media ($sm-991) {
+            padding: 0 30px 20px 0;
+        }
         .title {
             padding: 0;
         }
@@ -3657,12 +3676,24 @@ h2.react-datepicker__current-month {
             .txt {
                 font-size: 14px;
                 color: #4f4d5f;
+                @media ($sm-1679) {
+                    font-size: 12px;
+                }
+                @media ($sm-479) {
+                    display: block;
+                }
             }
             .num {
                 font-size: 21px;
                 color: #4f4d5f;
                 font-weight: 600;
                 padding-left: 10px;
+                @media ($sm-1679) {
+                    font-size: 18px;
+                }
+                @media ($sm-479) {
+                    padding: 0;
+                }
             }
         }
     }
@@ -3683,6 +3714,9 @@ h2.react-datepicker__current-month {
         .img {
             width: 35px;
             margin: 0 0 5px;
+            @media ($sm-1679) {
+                width: 30px;
+            }
         }
         .browse-title {
             font-family: $primaryFont;
@@ -3727,6 +3761,7 @@ h2.react-datepicker__current-month {
     .radio-group {
         display: flex;
         gap: 10px;
+        flex-wrap: wrap;
         .custom-radio {
             position: relative;
             display: flex;
