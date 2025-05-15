@@ -322,6 +322,11 @@
   padding: 0 0 10px 0;
   margin: 0;
 }
+@media (max-width: 1679px) {
+  .popup-wrap .field-wrap .label {
+    font-size: 12px;
+  }
+}
 @media (max-width: 767px) {
   .popup-wrap .field-wrap .label {
     padding-bottom: 5px;
@@ -477,6 +482,11 @@
   font-weight: 400;
   position: relative;
   white-space: nowrap;
+}
+@media (max-width: 1679px) {
+  .popup-wrap .field-wrap .bg-info-wrap .name {
+    font-size: 12px;
+  }
 }
 .popup-wrap .field-wrap .bg-info-wrap .name .status {
   font-size: 14px;
@@ -693,9 +703,10 @@
 }
 .popup-wrap .btn-wrap .btn.cancel {
   background: #fff;
-  color: #BB1F36;
-  border-color: #BB1F36;
+  color: #bb1f36;
+  border-color: #bb1f36;
   width: auto;
+  display: inline-flex;
 }
 .popup-wrap .user-wrap {
   width: 177px;
@@ -4157,7 +4168,7 @@ h2.react-datepicker__current-month {
 .edit-campaign-modal-wrap .custom-dialog {
   max-width: 880px;
 }
-@media (max-width: 991px) {
+@media (max-width: 1679px) {
   .edit-campaign-modal-wrap .custom-dialog {
     max-width: 700px;
   }
@@ -4187,7 +4198,17 @@ h2.react-datepicker__current-month {
 }
 @media (max-width: 1679px) {
   .editcamp-popup-wrap .upload-box {
+    padding: 20px;
+  }
+}
+@media (max-width: 1679px) {
+  .editcamp-popup-wrap .upload-box {
     padding: 15px;
+  }
+}
+@media (max-width: 1679px) and (max-width: 1679px) {
+  .editcamp-popup-wrap .upload-box {
+    padding: 10px;
   }
 }
 .editcamp-popup-wrap .upload-box .img {
@@ -4253,6 +4274,11 @@ h2.react-datepicker__current-month {
   padding: 15px;
   margin: 0 0 50px 0;
 }
+@media (max-width: 1679px) {
+  .editcamp-popup-wrap .search-popup-wrap {
+    margin: 0 0 20px 0;
+  }
+}
 .editcamp-popup-wrap .search-popup-wrap .txt {
   height: 52px;
   background: #fff;
@@ -4286,6 +4312,18 @@ h2.react-datepicker__current-month {
   display: flex;
   justify-content: space-between;
 }
+@media (max-width: 479px) {
+  .editcamp-popup-wrap .btn-wrap {
+    flex-direction: column;
+    justify-content: center;
+  }
+}
+@media (max-width: 479px) {
+  .editcamp-popup-wrap .btn-wrap .left-wrap {
+    display: flex;
+    justify-content: center;
+  }
+}
 .editcamp-popup-wrap .btn-wrap .right-wrap {
   display: flex;
   gap: 10px;
@@ -4296,9 +4334,14 @@ h2.react-datepicker__current-month {
   position: relative;
 }
 .editcamp-view-popup-wrap .pdf-view-wrap {
-  background: #EDF2FA;
+  background: #edf2fa;
   padding: 20px;
   border-radius: 10px;
+}
+@media (max-width: 1679px) {
+  .editcamp-view-popup-wrap .pdf-view-wrap {
+    padding: 15px;
+  }
 }
 .editcamp-view-popup-wrap .pdf-view-wrap .list {
   margin: 0;
@@ -4306,6 +4349,11 @@ h2.react-datepicker__current-month {
   display: flex;
   flex-wrap: wrap;
   gap: 20px;
+}
+@media (max-width: 1679px) {
+  .editcamp-view-popup-wrap .pdf-view-wrap .list {
+    gap: 15px;
+  }
 }
 .editcamp-view-popup-wrap .pdf-view-wrap .list li {
   list-style: none;
@@ -4316,9 +4364,45 @@ h2.react-datepicker__current-month {
   border-radius: 11px;
   object-fit: contain;
 }
+@media (max-width: 1679px) {
+  .editcamp-view-popup-wrap .pdf-view-wrap .list li img {
+    width: 100px;
+    height: 100px;
+  }
+}
+@media (max-width: 767px) {
+  .editcamp-view-popup-wrap .pdf-view-wrap .list li img {
+    width: 80px;
+    height: 80px;
+  }
+}
+@media (max-width: 579px) {
+  .editcamp-view-popup-wrap .pdf-view-wrap .list li img {
+    width: 70px;
+    height: 70px;
+  }
+}
+@media (max-width: 479px) {
+  .editcamp-view-popup-wrap .pdf-view-wrap .list li img {
+    width: 60px;
+    height: 60px;
+  }
+}
 .editcamp-view-popup-wrap .btn-wrap {
   display: flex;
   justify-content: space-between;
+}
+@media (max-width: 479px) {
+  .editcamp-view-popup-wrap .btn-wrap {
+    flex-direction: column;
+    justify-content: center;
+  }
+}
+@media (max-width: 479px) {
+  .editcamp-view-popup-wrap .btn-wrap .left-wrap {
+    display: flex;
+    justify-content: center;
+  }
 }
 .editcamp-view-popup-wrap .btn-wrap .right-wrap {
   display: flex;

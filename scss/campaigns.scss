@@ -4,35 +4,44 @@
         .table-th-wrap {
             th {
                 &.campaigns-th-col-1 {
-                    min-width:170px ;
+                    min-width: 170px;
                 }
                 &.campaigns-th-col-2 {
-                    min-width:180px ;
+                    min-width: 180px;
                 }
                 &.campaigns-th-col-3 {
-                    min-width:170px ;
+                    min-width: 170px;
                 }
                 &.campaigns-th-col-4 {
-                    min-width:190px ;
+                    min-width: 190px;
                 }
                 &.campaigns-th-col-5 {
-                    min-width:190px ;
+                    min-width: 190px;
                 }
                 &.campaigns-th-col-6 {
-                    min-width:230px ;
+                    min-width: 230px;
                 }
                 &.campaigns-th-col-7 {
-                    min-width:160px ;
+                    min-width: 160px;
                 }
                 &.campaigns-th-col-8 {
-                    min-width:200px ;
+                    min-width: 200px;
                 }
             }
         }
     }
 }
 
-.view-res-wrap{ background: #fff; width: 100%; margin: 15px 0 15px 0; height: calc(100vh - 315px); overflow: auto; scrollbar-color: #7697c1 #d5e5ef; scrollbar-width: thin; border-radius: 11px; background: #fff;
+.view-res-wrap {
+    background: #fff;
+    width: 100%;
+    margin: 15px 0 15px 0;
+    height: calc(100vh - 315px);
+    overflow: auto;
+    scrollbar-color: #7697c1 #d5e5ef;
+    scrollbar-width: thin;
+    border-radius: 11px;
+    background: #fff;
     @media ($sm-1679) {
         height: calc(100vh - 290px);
     }
@@ -50,29 +59,147 @@
         height: auto;
         max-height: 500px;
     }
-    .row-align{row-gap: 24px;}
-    .content{ padding: 40px;
-        .box-wrap{ border: 1px solid #C2DAE8; padding: 15px; border-radius: 20px;
-            .box-head-wrap{ display:flex; gap: 10px; align-items: center; justify-content: space-between; padding: 0 0 25px 0;
-                .user-wrap{display:flex; gap: 10px; align-items: center;
-                    .img{width: 35px; height: 35px; border-radius: 100%; object-fit: cover;}
-                    .sub-title{ font-size: 15px; color: #0D295B; font-weight: 600;}
+    .row-align {
+        row-gap: 24px;
+        @media ($sm-1199) {
+            row-gap: 20px;
+        }
+    }
+    .content {
+        padding: 40px;
+        @media ($sm-1679) {
+            padding: 30px 25px;
+        }
+        .box-wrap {
+            border: 1px solid #c2dae8;
+            padding: 15px;
+            border-radius: 20px;
+            .box-head-wrap {
+                display: flex;
+                gap: 10px;
+                align-items: center;
+                justify-content: space-between;
+                padding: 0 0 25px 0;
+                @media ($sm-1199) {
+                    padding-bottom: 20px;
                 }
-                .btn-wrap{ font-size: 15px; color: #0D295B; font-weight: 600; display: flex; gap: 10px;
-                    img{display: block; width: 33px;}
+                @media ($sm-479) {
+                    flex-direction: column;
+                }
+                .user-wrap {
+                    display: flex;
+                    gap: 10px;
+                    align-items: center;
+                    @media ($sm-1199) {
+                        gap: 8px;
+                    }
+                    .img {
+                        width: 35px;
+                        height: 35px;
+                        border-radius: 100%;
+                        object-fit: cover;
+                        @media ($sm-1679) {
+                            width: 30px;
+                            height: 30px;
+                        }
+                        @media ($sm-1199) {
+                            width: 28px;
+                            height: 28px;
+                        }
+                    }
+                    .sub-title {
+                        font-size: 15px;
+                        color: #0d295b;
+                        font-weight: 600;
+                        @media (max-width: 1899px) {
+                            font-size: 14px;
+                        }
+                        @media ($sm-1199) {
+                            font-size: 12px;
+                        }
+                    }
+                }
+                .btn-wrap {
+                    font-size: 15px;
+                    color: #0d295b;
+                    font-weight: 600;
+                    display: flex;
+                    gap: 10px;
+                    img {
+                        display: block;
+                        width: 33px;
+                        @media ($sm-1679) {
+                            width: 30px;
+                        }
+                        @media ($sm-1199) {
+                            width: 25px;
+                        }
+                    }
                 }
             }
-            .box-content-wrap{ display: flex; align-items: center; justify-content: space-between;
-                .left-wrap{
-                    .txt{ font-size: 13px; color: #0D295B; font-weight: 500; font-family: $ralewayFont; line-height: 1; padding: 0 0 5px 0; opacity: .5;}
-                    .date{font-size: 15px; color: #0D295B; font-weight: 500; line-height: 1;}
+            .box-content-wrap {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                @media ($sm-479) {
+                    flex-direction: column;
+                    gap: 10px;
                 }
-                .status-wrap{
-                    .status-btn{ background: #C2DAE8; height: 27px; font-size: 12px; color: #fff; display: flex; align-items: center; border-radius: 20px; padding: 5px 10px;
-                        &.sent{ color: #16AB1D; background: rgba(22,171,29,.2);}
-                        &.delivered{ color: #F88639; background: rgba(248,134,57,.2);}
-                        &.failed{ color: #BB1F36; background: rgba(187,31,54,.2);}
-                        &.opened{ color: #1E4690; background: rgba(30,70,144,.2);}
+                .left-wrap {
+                    .txt {
+                        font-size: 13px;
+                        color: #0d295b;
+                        font-weight: 500;
+                        font-family: $ralewayFont;
+                        line-height: 1;
+                        padding: 0 0 5px 0;
+                        opacity: 0.5;
+                        @media (max-width: 1899px) {
+                            font-size: 12px;
+                        }
+                    }
+                    .date {
+                        font-size: 15px;
+                        color: #0d295b;
+                        font-weight: 500;
+                        line-height: 1;
+                        @media (max-width: 1899px) {
+                            font-size: 14px;
+                        }
+                    }
+                }
+                .status-wrap {
+                    .status-btn {
+                        background: #c2dae8;
+                        height: 27px;
+                        font-size: 12px;
+                        color: #fff;
+                        display: flex;
+                        align-items: center;
+                        border-radius: 20px;
+                        padding: 5px 10px;
+                        @media ($sm-1679) {
+                            height: 25px;
+                        }
+                        @media ($sm-1199) {
+                            font-size: 10px;
+                        }
+                        &.sent {
+                            color: #16ab1d;
+                            background: rgba(22, 171, 29, 0.2);
+                        }
+                        &.delivered {
+                            color: #f88639;
+                            background: rgba(248, 134, 57, 0.2);
+                        }
+                        &.failed {
+                            color: #bb1f36;
+                            background: rgba(187, 31, 54, 0.2);
+                        }
+                        &.opened {
+                            color: #1e4690;
+                            background: rgba(30, 70, 144, 0.2);
+                        }
                     }
                 }
             }
