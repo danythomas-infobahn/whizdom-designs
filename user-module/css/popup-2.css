@@ -22,6 +22,112 @@
   }
 }
 
+.field-wrap {
+  padding: 0 0 40px 0;
+  position: relative;
+}
+@media (max-width: 1679px) {
+  .field-wrap {
+    padding-bottom: 30px;
+  }
+}
+@media (max-width: 991px) {
+  .field-wrap {
+    padding-bottom: 20px;
+  }
+}
+.field-wrap .form-check {
+  min-height: inherit;
+}
+.field-wrap .label {
+  font-size: 14px;
+  color: #4f4d5f;
+  font-weight: 400;
+  padding: 0 0 10px 0;
+  margin: 0;
+}
+@media (max-width: 767px) {
+  .field-wrap .label {
+    padding-bottom: 5px;
+  }
+}
+.field-wrap .label .mandatory {
+  color: #d9475c;
+  font-size: smaller;
+  vertical-align: super;
+}
+.field-wrap .input-wrap input {
+  font-size: 14px;
+  background: #fff;
+  border: 1px solid #e8e6fe;
+  outline: 0;
+  height: 52px;
+  border-radius: 30px;
+  width: 100%;
+  padding: 10px 20px;
+  color: #0c234c;
+  box-shadow: none;
+}
+@media (max-width: 1679px) {
+  .field-wrap .input-wrap input {
+    font-size: 12px;
+    height: 48px;
+    padding: 8px 15px;
+  }
+}
+@media (max-width: 479px) {
+  .field-wrap .input-wrap input {
+    height: 42px;
+  }
+}
+.field-wrap .input-wrap input::placeholder {
+  opacity: 1;
+  color: #0c234c;
+}
+
+.btn-wrap {
+  display: flex;
+  justify-content: end;
+  gap: 20px;
+  padding: 20px 0 0 0;
+}
+.btn-wrap .btn {
+  cursor: pointer;
+  border: 0;
+  outline: 0;
+  min-width: 245px;
+  height: 60px;
+  border: 1px solid #E7EDF9;
+  background: #E7EDF9;
+  border-radius: 30px;
+  font-size: 20px;
+  color: #0C234C;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Raleway", sans-serif;
+}
+@media (max-width: 1679px) {
+  .btn-wrap .btn {
+    font-size: 12px;
+    width: 120px;
+    height: 38px;
+    gap: 10px;
+  }
+}
+.btn-wrap .btn.submit {
+  background: #bc2036;
+  color: #ffffff;
+  border: 0;
+}
+.btn-wrap .btn.cancel {
+  background: #fff;
+  color: #BB1F36;
+  border-color: #BB1F36;
+  width: auto;
+}
+
 .donation-details-modal .modal-dialog {
   max-width: calc(100% - 108px);
 }
@@ -147,8 +253,7 @@
   width: 76px;
   height: 76px;
   border-radius: 50%;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
 }
 .edit-student-popup-wrap .head-wrap .user-wrap .title {
   font-size: 28px;
@@ -1070,8 +1175,7 @@
   width: 50px;
   height: 50px;
   border-radius: 50%;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
 }
 .edit-student-popup-wrap .tution-plan-details .right-wrap .parent-wrap li .des .name {
   font-size: 18px;
@@ -1135,8 +1239,7 @@
   width: 100%;
   display: flex;
   justify-content: flex-end;
-  -moz-column-gap: 10px;
-       column-gap: 10px;
+  column-gap: 10px;
 }
 @media (max-width: 579px) {
   .edit-student-popup-wrap .grand-total-wrap .right-wrap.full {
@@ -1214,3 +1317,138 @@
   color: #ffffff;
   font-family: "Raleway", sans-serif;
 }
+
+/* confirm popup */
+.confirm-modal .custom-modal {
+  max-width: 760px;
+}
+@media (max-width: 991px) {
+  .confirm-modal .custom-modal {
+    max-width: 370px;
+  }
+}
+.confirm-modal .custom-content {
+  border-radius: 40px;
+  padding: 80px;
+}
+.confirm-modal .close {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  cursor: pointer;
+}
+.confirm-modal .confirm-data {
+  padding-bottom: 40px;
+  text-align: center;
+}
+.confirm-modal .confirm-data .img-block {
+  margin-bottom: 50px;
+}
+.confirm-modal .confirm-data .img-block img {
+  max-width: 120px;
+}
+@media (max-width: 1679px) {
+  .confirm-modal .confirm-data .img-block img {
+    max-width: 50px;
+  }
+}
+@media (max-width: 479px) {
+  .confirm-modal .confirm-data .img-block img {
+    max-width: 30px;
+  }
+}
+.confirm-modal .confirm-data h2.title {
+  width: 100%;
+  font-size: 35px;
+  font-weight: 600;
+  color: #0C234C;
+  font-family: "Raleway", sans-serif;
+  margin-bottom: 10px;
+}
+@media (max-width: 1679px) {
+  .confirm-modal .confirm-data h2.title {
+    font-size: 20px;
+  }
+}
+@media (max-width: 479px) {
+  .confirm-modal .confirm-data h2.title {
+    font-size: 18px;
+  }
+}
+.confirm-modal .confirm-data p.para {
+  color: #8090ac;
+  font-size: 20px;
+  max-width: 415px;
+  margin: 0 auto;
+}
+@media (max-width: 1679px) {
+  .confirm-modal .confirm-data p.para {
+    font-size: 14px;
+  }
+}
+@media (max-width: 479px) {
+  .confirm-modal .confirm-data p.para {
+    font-size: 13px;
+  }
+}
+.confirm-modal .popup-wrap .btn-wrap {
+  padding-top: 25px;
+  justify-content: center;
+}
+.confirm-modal .popup-wrap .btn-wrap .btn {
+  width: 145px;
+}
+
+.change-pass-modal .custom-modal {
+  max-width: 625px;
+}
+.change-pass-modal .custom-modal .close {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  cursor: pointer;
+}
+.change-pass-modal .custom-content {
+  border-radius: 40px;
+  padding: 60px;
+}
+.change-pass-modal .head-wrap {
+  padding: 0 0 40px 0;
+}
+.change-pass-modal .head-wrap .sub-title {
+  font-size: 35px;
+  color: #0C234C;
+  font-family: "Raleway", sans-serif;
+  padding: 0 0 5px 0;
+  margin: 0;
+  font-weight: 600;
+}
+.change-pass-modal .head-wrap .para {
+  font-size: 20px;
+  color: #8694AD;
+  font-family: "Raleway", sans-serif;
+  padding: 0;
+  margin: 0;
+}
+.change-pass-modal .field-wrap .label {
+  font-size: 18px;
+  color: #0C234C;
+  font-family: "Raleway", sans-serif;
+}
+.change-pass-modal .field-wrap .input-wrap .txt {
+  height: 60px;
+  border: 1px solid #A8B8D4;
+  font-size: 18px;
+  color: #A8B8D4;
+  background: url(../img/show.svg) no-repeat 95% center;
+  padding: 10px 70px 10px 30px;
+}
+.change-pass-modal .field-wrap .input-wrap .txt::placeholder {
+  opacity: 1;
+  color: #A8B8D4;
+}
+.change-pass-modal .btn-wrap .btn {
+  width: 100%;
+}
+
+/*# sourceMappingURL=popup-2.css.map */
