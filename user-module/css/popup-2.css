@@ -43,7 +43,8 @@
   width: 76px;
   height: 76px;
   border-radius: 50%;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
 }
 .edit-student-popup-wrap .head-wrap .user-wrap .title {
   font-size: 28px;
@@ -150,7 +151,8 @@
   width: 50px;
   height: 50px;
   border-radius: 50%;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
 }
 .edit-student-popup-wrap .tution-plan-details .right-wrap .parent-wrap li .des .name {
   font-size: 18px;
@@ -206,5 +208,3 @@
   font-weight: 600;
   font-family: "Raleway", sans-serif;
 }
-
-/*# sourceMappingURL=popup-2.css.map */

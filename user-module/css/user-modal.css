@@ -12,6 +12,11 @@
 .modal .modal-content {
   border-radius: 42px;
 }
+@media (max-width: 991px) {
+  .modal .modal-content {
+    border-radius: 20px;
+  }
+}
 .modal .modal-content .btn-close {
   background: url(../img/modal-close-icon.png) no-repeat center;
   width: 29px;
@@ -270,6 +275,12 @@
     flex: 0 0 calc(50% - 10px);
   }
 }
+@media (max-width: 579px) {
+  .user-profile-modal .modal-dialog .modal-body .grade-wrp .blks-col {
+    width: 100%;
+    flex: 0 0 100%;
+  }
+}
 .user-profile-modal .modal-dialog .modal-body .grade-wrp .blks-col .title {
   color: rgba(11, 34, 75, 0.5882352941);
   font-size: 18px;
@@ -314,6 +325,11 @@
   width: auto;
   flex: 0 0 auto;
   max-width: 480px;
+}
+@media (max-width: 579px) {
+  .user-profile-modal .modal-dialog .modal-body .grade-wrp .blks-col.two {
+    max-width: 100%;
+  }
 }
 .user-profile-modal .modal-dialog .modal-body .grade-wrp .blks-col.one {
   width: 40%;
