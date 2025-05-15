@@ -16,6 +16,11 @@
 .popup-student-details .custom-modal {
   border-radius: 40px;
 }
+@media (max-width: 991px) {
+  .popup-student-details .custom-modal {
+    border-radius: 20px;
+  }
+}
 
 .donation-details-modal .modal-dialog {
   max-width: calc(100% - 108px);

@@ -6,6 +6,9 @@
   }
   .custom-modal {
     border-radius: 40px;
+    @media ($sm-991){
+            border-radius: 20px;
+        }
   }
 }
 .donation-details-modal{
