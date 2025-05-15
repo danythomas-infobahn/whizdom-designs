@@ -365,6 +365,12 @@
 .popup-wrap .field-wrap .input-wrap.error textarea {
   border-color: #bc2036;
 }
+.popup-wrap .field-wrap .input-wrap.time-icon input {
+  background-image: url(../img/time.svg);
+  background-repeat: no-repeat;
+  background-position: 94% center;
+  padding: 8px 55px 8px 15px;
+}
 .popup-wrap .field-wrap .li-custom-chk {
   display: inline-flex;
   align-items: center;
@@ -684,6 +690,12 @@
   background: #bc2036;
   color: #ffffff;
   border: 0;
+}
+.popup-wrap .btn-wrap .btn.cancel {
+  background: #fff;
+  color: #BB1F36;
+  border-color: #BB1F36;
+  width: auto;
 }
 .popup-wrap .user-wrap {
   width: 177px;
@@ -4139,6 +4151,178 @@ h2.react-datepicker__current-month {
 }
 .refund-popup-wrap .input-wrap.input-group input {
   width: auto;
+}
+
+/* Edit campaign */
+.edit-campaign-modal-wrap .custom-dialog {
+  max-width: 880px;
+}
+@media (max-width: 991px) {
+  .edit-campaign-modal-wrap .custom-dialog {
+    max-width: 700px;
+  }
+}
+@media (max-width: 767px) {
+  .edit-campaign-modal-wrap .custom-dialog {
+    max-width: 95%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+.editcamp-popup-wrap {
+  max-width: 880px;
+  position: relative;
+}
+.editcamp-popup-wrap .upload-box {
+  border: 2px dashed #bc2036;
+  border-radius: 10px;
+  padding: 25px;
+  text-align: center;
+  color: #999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+@media (max-width: 1679px) {
+  .editcamp-popup-wrap .upload-box {
+    padding: 15px;
+  }
+}
+.editcamp-popup-wrap .upload-box .img {
+  width: 35px;
+  margin: 0 0 5px;
+}
+@media (max-width: 1679px) {
+  .editcamp-popup-wrap .upload-box .img {
+    width: 30px;
+  }
+}
+.editcamp-popup-wrap .upload-box .browse-title {
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  font-size: 18px;
+  text-align: center;
+  color: #292d32;
+}
+@media (max-width: 1679px) {
+  .editcamp-popup-wrap .upload-box .browse-title {
+    font-size: 16px;
+  }
+}
+@media (max-width: 1441px) {
+  .editcamp-popup-wrap .upload-box .browse-title {
+    font-size: 14px;
+  }
+}
+@media (max-width: 767px) {
+  .editcamp-popup-wrap .upload-box .browse-title {
+    font-size: 12px;
+  }
+}
+.editcamp-popup-wrap .upload-box .browse {
+  background-color: #ffe5e9;
+  height: 29px;
+  width: 107px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  font-size: 12px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #bc2036;
+  border: none;
+  border-radius: 14px;
+}
+@media (max-width: 1679px) {
+  .editcamp-popup-wrap .upload-box .browse {
+    font-size: 11px;
+    height: 26px;
+  }
+}
+@media (max-width: 1441px) {
+  .editcamp-popup-wrap .upload-box .browse {
+    font-size: 10px;
+  }
+}
+.editcamp-popup-wrap .search-popup-wrap {
+  background: rgba(223, 231, 239, 0.47);
+  border-radius: 20px;
+  padding: 15px;
+  margin: 0 0 50px 0;
+}
+.editcamp-popup-wrap .search-popup-wrap .txt {
+  height: 52px;
+  background: #fff;
+  border-radius: 30px;
+  border: 0px;
+  width: 100%;
+  font-size: 14px;
+  background: #fff;
+  outline: 0;
+  padding: 10px 20px;
+  color: #0c234c;
+  box-shadow: none;
+}
+@media (max-width: 1679px) {
+  .editcamp-popup-wrap .search-popup-wrap .txt {
+    font-size: 12px;
+    height: 48px;
+    padding: 8px 15px;
+  }
+}
+@media (max-width: 479px) {
+  .editcamp-popup-wrap .search-popup-wrap .txt {
+    height: 42px;
+  }
+}
+.editcamp-popup-wrap .search-popup-wrap .txt::placeholder {
+  opacity: 1;
+  color: #0c234c;
+}
+.editcamp-popup-wrap .btn-wrap {
+  display: flex;
+  justify-content: space-between;
+}
+.editcamp-popup-wrap .btn-wrap .right-wrap {
+  display: flex;
+  gap: 10px;
+}
+
+.editcamp-view-popup-wrap {
+  max-width: 880px;
+  position: relative;
+}
+.editcamp-view-popup-wrap .pdf-view-wrap {
+  background: #EDF2FA;
+  padding: 20px;
+  border-radius: 10px;
+}
+.editcamp-view-popup-wrap .pdf-view-wrap .list {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.editcamp-view-popup-wrap .pdf-view-wrap .list li {
+  list-style: none;
+}
+.editcamp-view-popup-wrap .pdf-view-wrap .list li img {
+  width: 121px;
+  height: 117px;
+  border-radius: 11px;
+  object-fit: contain;
+}
+.editcamp-view-popup-wrap .btn-wrap {
+  display: flex;
+  justify-content: space-between;
+}
+.editcamp-view-popup-wrap .btn-wrap .right-wrap {
+  display: flex;
+  gap: 10px;
 }
 
 /*# sourceMappingURL=popup.css.map */
