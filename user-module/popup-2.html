@@ -21,12 +21,15 @@
       Donation-details
    </button>
 
+   <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#paymentModal">
+      Payment
+   </button>
+
    <!-- Modal Edit Students -->
    <div class="modal fade popup-student-details" id="studentdetails" tabindex="-1" aria-labelledby="studentdetails"
       aria-hidden="true">
       <div class="modal-dialog custom-dialog">
          <div class="modal-content custom-modal">
-
             <div class="edit-student-popup-wrap">
                <div class="head-wrap">
                   <div class="user-wrap">
@@ -213,9 +216,6 @@
                </div>
 
             </div>
-
-
-
          </div>
       </div>
    </div>
@@ -228,6 +228,154 @@
                <div class="head-wrap modal-title">
                   <div class="title-modal">
                      Donation detail
+                  </div>
+                  <img src="img/close.svg" alt="" class="close" data-bs-dismiss="modal">
+               </div>
+               <div class="full-data">
+                  <div class="row row-align">
+                     <div class="col-xl col-lg-3 col-md-4 col-sm-6 col-blk">
+                        <div class="data-wrap">
+                           <div class="label">Donation name</div>
+                           <div class="value ">Donation</div>
+                        </div>
+                     </div>
+                     <div class="col-xl col-lg-3 col-md-4 col-sm-6 col-blk">
+                        <div class="data-wrap">
+                           <div class="label">Valid till</div>
+                           <div class="value ">April 21, 2025</div>
+                        </div>
+                     </div>
+                     <div class="col-xl col-lg-3 col-md-4 col-sm-6 col-blk">
+                        <div class="data-wrap">
+                           <div class="label">Payment type</div>
+                           <div class="value ">Single payment</div>
+                        </div>
+                     </div>
+                     <div class="col-xl col-lg-3 col-md-4 col-sm-6 col-blk">
+                        <div class="data-wrap">
+                           <div class="label">Amount paid</div>
+                           <div class="value ">$ 5245</div>
+                        </div>
+                     </div>
+                     <div class="col-xl col-lg-3 col-md-4 col-sm-6 col-blk">
+                        <div class="data-wrap">
+                           <div class="label">Amount to be paid</div>
+                           <div class="value ">$ 1200</div>
+                        </div>
+                     </div>
+                     <div class="col-xl col-lg-3 col-md-4 col-sm-6 col-blk">
+                        <div class="data-wrap">
+                           <div class="label">Total amount</div>
+                           <div class="value ">$ 6445</div>
+                        </div>
+                     </div>
+                     <div class="col-xl col-lg-3 col-md-4 col-sm-6 col-blk">
+                        <div class="data-wrap">
+                           <div class="label">Status</div>
+                           <div class="value ">Completed</div>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="row row-align">
+                     <div class="col-md-6">
+                        <div class="data-wrap">
+                           <div class="label">Notes</div>
+                           <div class="value ">Notes Lorem Ipsum is simply dummy text of the printing and typesetting
+                              industry.
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="donation-plan-dtls">
+                     <div class="sec-title">
+                        Donation Plan details
+                     </div>
+                     <div class="inner-wrp">
+                        <div class="top-blk">
+                           <div class="top-title">
+                              School Donation
+                           </div>
+                           <div class="sec-rt">
+                              <div class="amt-blk">
+                                 <div class="input-group">
+                                    <span class="input-group-text" id="basic-addon3">Total <span class="exchange">$</span></span>
+                                    <input type="text" class="form-control" id="basic-url" value="254" aria-describedby="basic-addon3 basic-addon4">
+                                 </div>
+                                 <div class="input-group">
+                                    <span class="input-group-text" id="basic-addon3">Total <span class="exchange">$</span></span>
+                                    <input type="text" class="form-control" id="basic-url" value="254" aria-describedby="basic-addon3 basic-addon4">
+                                 </div>
+                              </div>
+                              <div class="status paid">Paid</div>
+                              <div class="right-wrap">
+                                 <div class="add-link-wrap">
+                                    <button class="link" fdprocessedid="tbhfyu">
+                                       <div class="img">
+                                          <img src="img/add-adderess.svg" alt="">
+                                       </div>
+                                       <span>Payment Plan</span>
+                                    </button>
+                                    <button class="link pmt-history" fdprocessedid="z48rq">
+                                       <div class="img">
+                                          <img src="img/payment-history-icon.svg" alt="">
+                                       </div>
+                                       <span>Payment History</span>
+                                    </button>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="payment-blk">
+                           <div class="info-title">
+                                 Payment Info
+                           </div>
+                           <div class="payment-blks">
+                              <div class="blks">
+                                 <div class="blk-title">Payment Plan Name</div>
+                                 <div class="blk-desc">Online</div>
+                              </div>
+                              <div class="blks">
+                                 <div class="blk-title">Plan Mode</div>
+                                 <div class="blk-desc">Online</div>
+                              </div>
+                              <div class="blks">
+                                 <div class="blk-title">Frequency</div>
+                                 <div class="blk-desc">3</div>
+                              </div>
+                              <div class="blks">
+                                 <div class="blk-title">Payment Interval</div>
+                                 <div class="blk-desc">3 Months</div>
+                              </div>
+                              <div class="blks">
+                                 <div class="blk-title">Start Date</div>
+                                 <div class="blk-desc">April 21, 2025</div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+
+
+               <div class="grand-total-wrap end">
+                  <div class="right-wrap">
+                     <button class="btn"> <img src="./img/donate-btn-icon.svg" alt="" class="img"><span>Donate Now</span></button>
+                  </div>
+               </div>
+
+            </div>
+         </div>
+      </div>
+   </div>
+
+      <div class="modal fade popup-student-details payment-modal" id="paymentModal" tabindex="-1"
+      aria-labelledby="donationDetailsModal" aria-hidden="true">
+      <div class="modal-dialog">
+         <div class="modal-content custom-modal">
+            <div class="edit-student-popup-wrap">
+               <div class="head-wrap modal-title">
+                  <div class="title-modal">
+                     Payment
                   </div>
                   <img src="img/close.svg" alt="" class="close" data-bs-dismiss="modal">
                </div>
