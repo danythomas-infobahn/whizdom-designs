@@ -3903,8 +3903,24 @@ h2.react-datepicker__current-month {
   background: #fff !important;
 }
 
+/* refund modal */
+.refund-modal-wrap .custom-dialog {
+  max-width: 780px;
+}
+@media (max-width: 991px) {
+  .refund-modal-wrap .custom-dialog {
+    max-width: 700px;
+  }
+}
+@media (max-width: 767px) {
+  .refund-modal-wrap .custom-dialog {
+    max-width: 95%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
 .refund-popup-wrap {
-  width: 780px;
   position: relative;
 }
 .refund-popup-wrap .refund-head {
@@ -3914,6 +3930,16 @@ h2.react-datepicker__current-month {
   width: 100%;
   padding: 0 0 50px 0;
 }
+@media (max-width: 1679px) {
+  .refund-popup-wrap .refund-head {
+    padding: 0 0 30px 0;
+  }
+}
+@media (max-width: 991px) {
+  .refund-popup-wrap .refund-head {
+    padding: 0 30px 20px 0;
+  }
+}
 .refund-popup-wrap .refund-head .title {
   padding: 0;
 }
@@ -3921,11 +3947,31 @@ h2.react-datepicker__current-month {
   font-size: 14px;
   color: #4f4d5f;
 }
+@media (max-width: 1679px) {
+  .refund-popup-wrap .refund-head .amount .txt {
+    font-size: 12px;
+  }
+}
+@media (max-width: 479px) {
+  .refund-popup-wrap .refund-head .amount .txt {
+    display: block;
+  }
+}
 .refund-popup-wrap .refund-head .amount .num {
   font-size: 21px;
   color: #4f4d5f;
   font-weight: 600;
   padding-left: 10px;
+}
+@media (max-width: 1679px) {
+  .refund-popup-wrap .refund-head .amount .num {
+    font-size: 18px;
+  }
+}
+@media (max-width: 479px) {
+  .refund-popup-wrap .refund-head .amount .num {
+    padding: 0;
+  }
 }
 .refund-popup-wrap .upload-box {
   border: 2px dashed #bc2036;
@@ -3946,6 +3992,11 @@ h2.react-datepicker__current-month {
 .refund-popup-wrap .upload-box .img {
   width: 35px;
   margin: 0 0 5px;
+}
+@media (max-width: 1679px) {
+  .refund-popup-wrap .upload-box .img {
+    width: 30px;
+  }
 }
 .refund-popup-wrap .upload-box .browse-title {
   font-family: "Inter", sans-serif;
@@ -3998,6 +4049,7 @@ h2.react-datepicker__current-month {
 .refund-popup-wrap .radio-group {
   display: flex;
   gap: 10px;
+  flex-wrap: wrap;
 }
 .refund-popup-wrap .radio-group .custom-radio {
   position: relative;
