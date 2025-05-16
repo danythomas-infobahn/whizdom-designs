@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Framework</title>
+    <link rel="icon" type="image/x-icon" href="./img/fav_icon.ico">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/side-nav.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body>
+    <div class="dashboard-wrap">
+        <div class="sidebar-wrap">
+            <div class="sidebar-content">
+                <figure class="logo-wrap">
+                    <img src="img/logo.svg" alt="">
+                </figure>
+
+
+                <div class="menu-wrap">
+                    <ul class="listing">
+                        <li>
+                            <a href="#" class="link">
+                                <div class="menu-list">
+                                    <div class="icon"><img src="img/icon-1.svg" alt=""></div>
+                                    <span>Dashboard</span>
+                                </div>
+                            </a>
+                        </li>
+                        <li class="active">
+                            <a href="#" class="link">
+                                <div class="menu-list">
+                                    <div class="icon"><img src="img/icon-12.svg" alt=""></div>
+                                    <span>Schools</span>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="link">
+                                <div class="menu-list">
+                                    <div class="icon"><img src="img/icon-13.svg" alt=""></div>
+                                    <span>Subscriptions</span>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="link">
+                                <div class="menu-list">
+                                    <div class="icon"><img src="img/icon-14.svg" alt=""></div>
+                                    <span>Notification</span>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="link">
+                                <div class="menu-list">
+                                    <div class="icon"><img src="img/icon-15.svg" alt=""></div>
+                                    <span>API's</span>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="link">
+                                <div class="menu-list">
+                                    <div class="icon"><img src="img/icon-16.svg" alt=""></div>
+                                    <span>Transactions</span>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="link">
+                                <div class="menu-list">
+                                    <div class="icon"><img src="img/icon-17.svg" alt=""></div>
+                                    <span>My Account</span>
+                                </div>
+                            </a>
+                        </li>
+
+                    </ul>
+                </div>
+                <div class="footer-sidebar">
+                    <p class="text">
+                        © 2025 Whizdom<br />
+                        Powered by Kornerstone Media
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div class="dash-content-wrap">
+            <div class="dash-head-wrap">
+                <div class="search-menu-wrap d-flex">
+                    <div class="menu-btn-block">
+                        <button class="side-menu-toggle">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </button>
+                    </div>
+                    <div class="search-wrap">
+                        <div class="input-wrap">
+                            <input type="text" class="txt" placeholder="Search">
+                        </div>
+                    </div>
+                </div>
+                <div class="right-wrap">
+                    <div class="alert-wrap">
+                        <a href="#" class="link"><img src="img/alert.svg" alt=""></a>
+                        <div class="num">1</div>
+                    </div>
+                    <div class="user-header">
+                        <div class="btn-group">
+                            <button type="button" class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                <img src="img/profile-img.png" alt="user" class="user">
+                                <h4>Ronald Cooper<span>Admin</span></h4>
+                            </button>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">
+                                        <span class="txt">Logout</span>
+                                        <span class="ico"><img src="img/logout-small.svg" alt="logout"></span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="search-mob-wrap">
+                <div class="input-wrap">
+                    <input type="text" class="txt" placeholder="Search">
+                </div>
+            </div>
+
+            <div class="table-scroll-wrap">
+                <div class="header-white-wrap">
+                    <div class="title-wrap">
+                        <div class="icon-wrap"><img src="img/school.svg" alt=""></div>
+                        <div class="des-wrap">
+                            <div class="title">Schools</div>
+                            <div class="num">254 Schools</div>
+                        </div>
+                    </div>
+                    <div class="button-wrap">
+                        <button class="btn">
+                            <div class="icon"><img src="img/step.svg" alt=""></div>
+                        </button>
+                        <div class="filter-wrapper status-only">
+                            <div class="filter-container">
+                                <div class="filter-group">
+                                    <select class="form-control">
+                                        <option selected disabled>Status</option>
+                                        <option>Active</option>
+                                        <option>Expired</option>
+                                        <option>Pending</option>
+                                    </select>
+                                </div>
+
+                                <button class="reset-button"><span>✕</span> Reset</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="button-wrap btn-only">
+                        <button class="btn btn-blue">
+                            <div class="icon"><img src="img/add.svg" alt=""></div>
+                            <span>Add Subscription</span>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        $(document).ready(function () {
+            $('.dropdown').click(function (e) {
+                e.preventDefault();
+
+                // Close all other sublists
+                $('.dropdown').not(this).removeClass('open').children('.sublist').slideUp();
+
+                // Toggle the clicked one
+                $(this).toggleClass('open').children('.sublist').slideToggle();
+            });
+        });
+
+        $('.side-menu-toggle').click(function () {
+            $(this).toggleClass('close');
+            $('.dashboard-wrap').toggleClass('nav-collapse');
+        });
+        $('.sidebar-wrap .menu-wrap .listing li.dropdown').click(function () {
+            $('.dashboard-wrap').removeClass('nav-collapse');
+
+        });
+    </script>
+</body>
+
+</html>
