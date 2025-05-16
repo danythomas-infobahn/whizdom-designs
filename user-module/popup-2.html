@@ -24,6 +24,12 @@
    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#paymentModal">
       Payment
    </button>
+   <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#deleteConfirm">
+      Loog out
+   </button>
+   <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#changepass">
+      Change Password
+   </button>
 
    <!-- Modal Edit Students -->
    <div class="modal fade popup-student-details" id="studentdetails" tabindex="-1" aria-labelledby="studentdetails"
@@ -298,12 +304,16 @@
                            <div class="sec-rt">
                               <div class="amt-blk">
                                  <div class="input-group">
-                                    <span class="input-group-text" id="basic-addon3">Total <span class="exchange">$</span></span>
-                                    <input type="text" class="form-control" id="basic-url" value="254" aria-describedby="basic-addon3 basic-addon4">
+                                    <span class="input-group-text" id="basic-addon3">Total <span
+                                          class="exchange">$</span></span>
+                                    <input type="text" class="form-control" id="basic-url" value="254"
+                                       aria-describedby="basic-addon3 basic-addon4">
                                  </div>
                                  <div class="input-group">
-                                    <span class="input-group-text" id="basic-addon3">Total <span class="exchange">$</span></span>
-                                    <input type="text" class="form-control" id="basic-url" value="254" aria-describedby="basic-addon3 basic-addon4">
+                                    <span class="input-group-text" id="basic-addon3">Total <span
+                                          class="exchange">$</span></span>
+                                    <input type="text" class="form-control" id="basic-url" value="254"
+                                       aria-describedby="basic-addon3 basic-addon4">
                                  </div>
                               </div>
                               <div class="status paid">Paid</div>
@@ -327,7 +337,7 @@
                         </div>
                         <div class="payment-blk">
                            <div class="info-title">
-                                 Payment Info
+                              Payment Info
                            </div>
                            <div class="payment-blks">
                               <div class="blks">
@@ -359,7 +369,8 @@
 
                <div class="grand-total-wrap end">
                   <div class="right-wrap full">
-                     <button class="btn"> <img src="./img/donate-btn-icon.svg" alt="" class="img"><span>Donate Now</span></button>
+                     <button class="btn"> <img src="./img/donate-btn-icon.svg" alt="" class="img"><span>Donate
+                           Now</span></button>
                   </div>
                </div>
 
@@ -368,7 +379,7 @@
       </div>
    </div>
 
-      <div class="modal fade popup-student-details payment-modal" id="paymentModal" tabindex="-1"
+   <div class="modal fade popup-student-details payment-modal" id="paymentModal" tabindex="-1"
       aria-labelledby="donationDetailsModal" aria-hidden="true">
       <div class="modal-dialog">
          <div class="modal-content custom-modal">
@@ -380,99 +391,101 @@
                   <img src="img/close.svg" alt="" class="close" data-bs-dismiss="modal">
                </div>
                <div class="full-data">
-                     <div class="payment-box-wrp">
-                        <div class="box-left">
-                           <div class="total-amt-blk">
-                              <div class="icon">
-                                 <img src="./img/payment-icon-usr.svg" alt="">
+                  <div class="payment-box-wrp">
+                     <div class="box-left">
+                        <div class="total-amt-blk">
+                           <div class="icon">
+                              <img src="./img/payment-icon-usr.svg" alt="">
+                           </div>
+                           <div class="txt">Total amount <span class="tooltip-icon"><img src="./img/info-icon.svg"
+                                    alt=""></span></div>
+                        </div>
+                        <div class="amt">
+                           $ 5245
+                        </div>
+                     </div>
+                     <div class="box-rt">
+                        <div class="type-blk">
+                           <div class="type-info">Payment type :</div>
+                           <div class="type-pmt">
+                              <div class="form-check">
+                                 <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
+                                 <label class="form-check-label" for="radioDefault1">
+                                    Recurring
+                                 </label>
                               </div>
-                              <div class="txt">Total amount <span class="tooltip-icon"><img src="./img/info-icon.svg" alt=""></span></div>
-                           </div>
-                           <div class="amt">
-                              $ 5245
-                           </div>
-                        </div>
-                        <div class="box-rt">
-                           <div class="type-blk">
-                              <div class="type-info">Payment type :</div>
-                              <div class="type-pmt">
-                                 <div class="form-check">
-                                    <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault1">
-                                    <label class="form-check-label" for="radioDefault1">
-                                       Recurring
-                                    </label>
-                                 </div>
-                                 <div class="form-check">
-                                    <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault2" checked>
-                                    <label class="form-check-label" for="radioDefault2">
-                                       Single payment
-                                    </label>
-                                 </div>
+                              <div class="form-check">
+                                 <input class="form-check-input" type="radio" name="radioDefault" id="radioDefault2"
+                                    checked>
+                                 <label class="form-check-label" for="radioDefault2">
+                                    Single payment
+                                 </label>
                               </div>
                            </div>
                         </div>
                      </div>
-                     <div class="address-box">
-                        <div class="title-sec">Payment Address</div>
-                        <div class="form-wrp-area">
-                           <div class="form-group address">
-                              <label for="" class="form-label">Address</label>
-                              <input type="text" class="form-control" placeholder="Payment Address">
-                              <span class="error">Error please check</span>
-                           </div>
-                           <div class="form-group short">
-                              <label for="" class="form-label">Pincode</label>
-                              <input type="text" class="form-control" placeholder="Pincode">
-                              <span class="error">Error please check</span>
-                           </div>
-                           <div class="form-group  short">
-                              <label for="" class="form-label">State</label>
-                              <select name="" id="" class="form-control">
-                                 <option value="">Select</option>
-                                 <option value="">State</option>
-                                 <option value="">State</option>
-                                 <option value="">State</option>
-                              </select>
-                              <span class="error">Error please check</span>
-                           </div>
-                           <div class="form-group  short">
-                              <label for="" class="form-label">Country</label>
-                              <select name="" id="" class="form-control">
-                                 <option value="">Select</option>
-                                 <option value="">State</option>
-                                 <option value="">State</option>
-                                 <option value="">State</option>
-                              </select>
-                              <span class="error">Error please check</span>
-                           </div>
+                  </div>
+                  <div class="address-box">
+                     <div class="title-sec">Payment Address</div>
+                     <div class="form-wrp-area">
+                        <div class="form-group address">
+                           <label for="" class="form-label">Address</label>
+                           <input type="text" class="form-control" placeholder="Payment Address">
+                           <span class="error">Error please check</span>
+                        </div>
+                        <div class="form-group short">
+                           <label for="" class="form-label">Pincode</label>
+                           <input type="text" class="form-control" placeholder="Pincode">
+                           <span class="error">Error please check</span>
+                        </div>
+                        <div class="form-group  short">
+                           <label for="" class="form-label">State</label>
+                           <select name="" id="" class="form-control">
+                              <option value="">Select</option>
+                              <option value="">State</option>
+                              <option value="">State</option>
+                              <option value="">State</option>
+                           </select>
+                           <span class="error">Error please check</span>
+                        </div>
+                        <div class="form-group  short">
+                           <label for="" class="form-label">Country</label>
+                           <select name="" id="" class="form-control">
+                              <option value="">Select</option>
+                              <option value="">State</option>
+                              <option value="">State</option>
+                              <option value="">State</option>
+                           </select>
+                           <span class="error">Error please check</span>
                         </div>
                      </div>
-                                          <div class="address-box">
-                        <div class="title-sec">Card Details</div>
-                        <div class="form-wrp-area">
-                           <div class="form-group address">
-                              <label for="" class="form-label">Card Number</label>
-                              <input type="text" class="form-control" placeholder="Payment Address">
-                              <span class="error">Error please check</span>
-                           </div>
-                           <div class="form-group short">
-                              <label for="" class="form-label">CVV</label>
-                              <input type="text" class="form-control" placeholder="CVV">
-                              <span class="error">Error please check</span>
-                           </div>
-                           <div class="form-group  short">
-                              <label for="" class="form-label">Expiry Date</label>
-                              <input type="text" class="form-control" placeholder="Expiry Date">
-                              <span class="error">Error please check</span>
-                           </div>
+                  </div>
+                  <div class="address-box">
+                     <div class="title-sec">Card Details</div>
+                     <div class="form-wrp-area">
+                        <div class="form-group address">
+                           <label for="" class="form-label">Card Number</label>
+                           <input type="text" class="form-control" placeholder="Payment Address">
+                           <span class="error">Error please check</span>
+                        </div>
+                        <div class="form-group short">
+                           <label for="" class="form-label">CVV</label>
+                           <input type="text" class="form-control" placeholder="CVV">
+                           <span class="error">Error please check</span>
+                        </div>
+                        <div class="form-group  short">
+                           <label for="" class="form-label">Expiry Date</label>
+                           <input type="text" class="form-control" placeholder="Expiry Date">
+                           <span class="error">Error please check</span>
                         </div>
                      </div>
+                  </div>
                </div>
 
 
                <div class="grand-total-wrap end">
                   <div class="right-wrap full">
-                                          <button class="btn btn-outline"><span>Cancel</span></button>
+                     <button class="btn btn-outline"><span>Cancel</span></button>
                      <button class="btn"><span>Pay Now</span></button>
                   </div>
                </div>
@@ -484,7 +497,93 @@
 
 
 
+   <!-- Delete confirm -->
+   <div class="modal fade popup-modal-wrap confirm-modal" id="deleteConfirm" tabindex="-1"
+      aria-labelledby="deleteConfirm" aria-hidden="true">
+      <div class="modal-dialog custom-modal">
+         <div class="modal-content custom-content">
 
+            <div class="popup-wrap"><img src="img/close.svg" alt="" class="close" data-bs-dismiss="modal">
+               <div class="confirm-data">
+                  <div class="img-block">
+                     <img src="img/log-out.svg" alt="">
+                  </div>
+                  <h2 class="title">You’ve Logged Out</h2>
+                  <p class="para">You have successfully logged out of your account. See you again soon!</p>
+               </div>
+
+               <div class="btn-wrap">
+                  <a href="#" data-bs-dismiss="modal" aria-label="Close" class="btn"><span>Cancel</span></a>
+                  <a href="#" class="btn submit"><span>log out</span></a>
+               </div>
+
+            </div>
+
+         </div>
+      </div>
+   </div>
+
+
+   <!-- chnage password -->
+   <div class="modal fade popup-modal-wrap change-pass-modal" id="changepass" tabindex="-1"
+      aria-labelledby="deleteConfirm" aria-hidden="true">
+      <div class="modal-dialog custom-modal">
+         <div class="modal-content custom-content">
+
+            <div class="popup-wrap"><img src="img/close.svg" alt="" class="close" data-bs-dismiss="modal">
+
+               <div class="head-wrap">
+                  <div class="sub-title">Change Password</div>
+                  <div class="para">Update your password to keep your account secure.</div>
+               </div>
+
+               <form action="">
+
+                  <div class="form-content-wrap">
+
+                     <div class="row">
+                        <div class="col-lg-12">
+                           <div class="field-wrap">
+                              <label for="" class="label">Old Password</label>
+                              <div class="input-wrap">
+                                 <input type="password" placeholder="*******" class="txt">
+                              </div>
+                           </div>
+                        </div>
+                        <div class="col-lg-12">
+                           <div class="field-wrap">
+                              <label for="" class="label">New Password</label>
+                              <div class="input-wrap">
+                                 <input type="password" placeholder="*******" class="txt">
+                              </div>
+                           </div>
+                        </div>
+                        <div class="col-lg-12">
+                           <div class="field-wrap">
+                              <label for="" class="label">Confirm Password</label>
+                              <div class="input-wrap">
+                                 <input type="password" placeholder="*******" class="txt">
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+
+
+
+                  </div>
+
+                  <div class="btn-wrap">
+                     <a href="#" class="btn submit"><span>Submit</span></a>
+                  </div>
+
+               </form>
+
+
+            </div>
+
+         </div>
+      </div>
+   </div>
 
    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>

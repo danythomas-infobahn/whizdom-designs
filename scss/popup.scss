@@ -272,6 +272,9 @@
             color: #4f4d5f;
             font-weight: 400;
             padding: 0 0 10px 0;
+            @media ($sm-1679) {
+                font-size: 12px;
+            }
             @media ($sm-767) {
                 padding-bottom: 5px;
             }
@@ -313,6 +316,14 @@
                 select,
                 textarea {
                     border-color: #bc2036;
+                }
+            }
+            &.time-icon {
+                input {
+                    background-image: url(../img/time.svg);
+                    background-repeat: no-repeat;
+                    background-position: 94% center;
+                    padding: 8px 55px 8px 15px;
                 }
             }
         }
@@ -416,6 +427,9 @@
                 font-weight: 400;
                 position: relative;
                 white-space: nowrap;
+                @media ($sm-1679) {
+                    font-size: 12px;
+                }
                 .status {
                     font-size: 14px;
                     font-weight: 500;
@@ -633,6 +647,13 @@
                 background: #bc2036;
                 color: #ffffff;
                 border: 0;
+            }
+            &.cancel {
+                background: #fff;
+                color: #bb1f36;
+                border-color: #bb1f36;
+                width: auto;
+                display: inline-flex;
             }
         }
     }
@@ -3853,6 +3874,211 @@ h2.react-datepicker__current-month {
         }
         input {
             width: auto;
+        }
+    }
+}
+
+/* Edit campaign */
+.edit-campaign-modal-wrap {
+    .custom-dialog {
+        max-width: 880px;
+        @media ($sm-1679) {
+            max-width: 700px;
+        }
+        @media ($sm-767) {
+            max-width: 95%;
+            margin-left: auto;
+            margin-right: auto;
+        }
+    }
+}
+.editcamp-popup-wrap {
+    max-width: 880px;
+    position: relative;
+    .upload-box {
+        border: 2px dashed #bc2036;
+        border-radius: 10px;
+        padding: 25px;
+        text-align: center;
+        color: #999;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        @media ($sm-1679) {
+            padding: 20px;
+        }
+        @media ($sm-1679) {
+            padding: 15px;
+            @media ($sm-1679) {
+                padding: 10px;
+            }
+        }
+        .img {
+            width: 35px;
+            margin: 0 0 5px;
+            @media ($sm-1679) {
+                width: 30px;
+            }
+        }
+        .browse-title {
+            font-family: $primaryFont;
+            font-weight: 500;
+            font-size: 18px;
+            text-align: center;
+            color: #292d32;
+            @media ($sm-1679) {
+                font-size: 16px;
+            }
+            @media ($sm-1441) {
+                font-size: 14px;
+            }
+            @media ($sm-767) {
+                font-size: 12px;
+            }
+        }
+        .browse {
+            background-color: #ffe5e9;
+            height: 29px;
+            width: 107px;
+            font-family: $primaryFont;
+            font-weight: 500;
+            font-size: 12px;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #bc2036;
+            border: none;
+            border-radius: 14px;
+            @media ($sm-1679) {
+                font-size: 11px;
+                height: 26px;
+            }
+            @media ($sm-1441) {
+                font-size: 10px;
+            }
+        }
+    }
+    .search-popup-wrap {
+        background: rgba(223, 231, 239, 0.47);
+        border-radius: 20px;
+        padding: 15px;
+        margin: 0 0 50px 0;
+        @media ($sm-1679) {
+            margin: 0 0 20px 0;
+        }
+        .txt {
+            height: 52px;
+            background: #fff;
+            border-radius: 30px;
+            border: 0px;
+            width: 100%;
+
+            font-size: 14px;
+            background: #fff;
+            outline: 0;
+            padding: 10px 20px;
+            color: #0c234c;
+            box-shadow: none;
+            @media ($sm-1679) {
+                font-size: 12px;
+                height: 48px;
+                padding: 8px 15px;
+            }
+            @media ($sm-479) {
+                height: 42px;
+            }
+            &::placeholder {
+                opacity: 1;
+                color: #0c234c;
+            }
+        }
+    }
+    .btn-wrap {
+        display: flex;
+        justify-content: space-between;
+        @media ($sm-479) {
+            flex-direction: column;
+            justify-content: center;
+        }
+        .left-wrap {
+            @media ($sm-479) {
+                display: flex;
+                justify-content: center;
+            }
+        }
+        .right-wrap {
+            display: flex;
+            gap: 10px;
+        }
+    }
+}
+
+.editcamp-view-popup-wrap {
+    max-width: 880px;
+    position: relative;
+
+    .pdf-view-wrap {
+        background: #edf2fa;
+        padding: 20px;
+        border-radius: 10px;
+        @media ($sm-1679) {
+            padding: 15px;
+        }
+        .list {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            @media ($sm-1679) {
+                gap: 15px;
+            }
+            li {
+                list-style: none;
+                img {
+                    width: 121px;
+                    height: 117px;
+                    border-radius: 11px;
+                    object-fit: contain;
+                    @media ($sm-1679) {
+                        width: 100px;
+                        height: 100px;
+                    }
+                    @media ($sm-767) {
+                        width: 80px;
+                        height: 80px;
+                    }
+                    @media ($sm-579) {
+                        width: 70px;
+                        height: 70px;
+                    }
+                    @media ($sm-479) {
+                        width: 60px;
+                        height: 60px;
+                    }
+                }
+            }
+        }
+    }
+
+    .btn-wrap {
+        display: flex;
+        justify-content: space-between;
+        @media ($sm-479) {
+            flex-direction: column;
+            justify-content: center;
+        }
+        .left-wrap {
+            @media ($sm-479) {
+                display: flex;
+                justify-content: center;
+            }
+        }
+        .right-wrap {
+            display: flex;
+            gap: 10px;
         }
     }
 }

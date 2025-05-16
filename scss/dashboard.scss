@@ -461,9 +461,12 @@
     @media ($sm-1481) {
         height: calc(100vh - 285px);
     }
+    @media ($sm-1199) {
+        height: calc(100vh - 310px);
+    }
     @media ($sm-991) {
-        min-height: 300px;
-        height: calc(100vh - 337px);
+        min-height: 260px;
+        height: calc(100vh - 390px);
     }
     @media ($sm-767) {
         height: auto;

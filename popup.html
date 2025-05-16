@@ -107,6 +107,12 @@
       <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#refund">
          Refund
       </button>
+      <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#edit-campaign">
+         Edit Campaign
+      </button>
+      <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#confirm-campaign">
+         Confirm Campaign
+      </button>
    </div>
 
 
@@ -4401,100 +4407,100 @@
             <div class="popup-wrap refund-popup-wrap">
                <img src="img/close.svg" alt="" class="close" data-bs-dismiss="modal">
 
-               <div class="right-box-wrap">
-                  <div class="content-wrap">
 
-                     <div class="refund-head">
-                        <div class="title">Refund</div>
-                        <div class="amount">
-                           <span class="txt">Transaction Amount</span><span class="num">$254</span>
-                        </div>
-                     </div>
+               <div class="content-wrap">
 
-                     <div class="form-wrap">
-
-                        <div class="row">
-
-                           <div class="col-md-8">
-                              <div class="field-wrap">
-                                 <label for="" class="label">Refund Method</label>
-                                 <div class="radio-group">
-                                    <div class="custom-radio">
-                                       <input type="radio" id="Cardknox" name="paymentMethod" checked>
-                                       <label for="Cardknox">Cardknox</label>
-                                    </div>
-                                    <div class="custom-radio">
-                                       <input type="radio" id="Cash" name="paymentMethod">
-                                       <label for="Cash">Cash</label>
-                                    </div>
-                                    <div class="custom-radio">
-                                       <input type="radio" id="Check" name="paymentMethod">
-                                       <label for="Check">Check</label>
-                                    </div>
-                                 </div>
-                              </div>
-                           </div>
-
-
-                           <div class="col-md-4">
-                              <div class="field-wrap">
-                                 <label for="" class="label">Amount to Refund</label>
-                                 <div class="input-group input-wrap">
-                                    <span class="input-group-text" id="basic-addon1">$</span>
-                                    <input type="text" class="form-control" placeholder="0" aria-label="Username"
-                                       aria-describedby="basic-addon1">
-                                 </div>
-                              </div>
-
-
-                           </div>
-
-
-
-                        </div>
-
-                        <div class="row">
-                           <div class="col-md-6">
-                              <div class="field-wrap">
-                                 <label for="" class="label">Check Number <span class="mandatory">*</span></label>
-                                 <div class="input-wrap">
-                                    <input type="text" placeholder="X12343">
-                                 </div>
-                              </div>
-                           </div>
-                           <div class="col-md-6">
-                              <div class="field-wrap">
-                                 <label for="" class="label">Date </label>
-                                 <div class="input-wrap">
-                                    <input type="date" placeholder="Apr 21, 2025">
-                                 </div>
-                              </div>
-                           </div>
-                        </div>
-                        <div class="row">
-                           <div class="col-md-12">
-                              <div class="field-wrap">
-                                 <label for="" class="label">Upload image </label>
-
-                                 <div class="upload-box">
-                                    <img src="img/browse.svg" class="img" />
-                                    <p class="browse-title">Choose a file or drag & drop it here</p>
-                                    <button type="button" class="btn btn-outline-danger browse">Browse</button>
-                                 </div>
-
-
-                              </div>
-                           </div>
-                        </div>
-
-
-
-                     </div>
-                     <div class="btn-wrap">
-                        <a href="#" class="btn"><span>Back</span></a>
-                        <a href="#" class="btn submit"><span>Submit</span></a>
+                  <div class="refund-head">
+                     <div class="title">Refund</div>
+                     <div class="amount">
+                        <span class="txt">Transaction Amount</span><span class="num">$254</span>
                      </div>
                   </div>
+
+                  <div class="form-wrap">
+
+                     <div class="row">
+
+                        <div class="col-md-8">
+                           <div class="field-wrap">
+                              <label for="" class="label">Refund Method</label>
+                              <div class="radio-group">
+                                 <div class="custom-radio">
+                                    <input type="radio" id="Cardknox" name="paymentMethod" checked>
+                                    <label for="Cardknox">Cardknox</label>
+                                 </div>
+                                 <div class="custom-radio">
+                                    <input type="radio" id="Cash" name="paymentMethod">
+                                    <label for="Cash">Cash</label>
+                                 </div>
+                                 <div class="custom-radio">
+                                    <input type="radio" id="Check" name="paymentMethod">
+                                    <label for="Check">Check</label>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+
+
+                        <div class="col-md-4">
+                           <div class="field-wrap">
+                              <label for="" class="label">Amount to Refund</label>
+                              <div class="input-group input-wrap">
+                                 <span class="input-group-text" id="basic-addon1">$</span>
+                                 <input type="text" class="form-control" placeholder="0" aria-label="Username"
+                                    aria-describedby="basic-addon1">
+                              </div>
+                           </div>
+
+
+                        </div>
+
+
+
+                     </div>
+
+                     <div class="row">
+                        <div class="col-md-6">
+                           <div class="field-wrap">
+                              <label for="" class="label">Check Number <span class="mandatory">*</span></label>
+                              <div class="input-wrap">
+                                 <input type="text" placeholder="X12343">
+                              </div>
+                           </div>
+                        </div>
+                        <div class="col-md-6">
+                           <div class="field-wrap">
+                              <label for="" class="label">Date </label>
+                              <div class="input-wrap">
+                                 <input type="date" placeholder="Apr 21, 2025">
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="row">
+                        <div class="col-md-12">
+                           <div class="field-wrap">
+                              <label for="" class="label">Upload image </label>
+
+                              <div class="upload-box">
+                                 <img src="img/browse.svg" class="img" />
+                                 <p class="browse-title">Choose a file or drag & drop it here</p>
+                                 <button type="button" class="btn btn-outline-danger browse">Browse</button>
+                              </div>
+
+
+                           </div>
+                        </div>
+                     </div>
+
+
+
+                  </div>
+                  <div class="btn-wrap">
+                     <a href="#" class="btn"><span>Back</span></a>
+                     <a href="#" class="btn submit"><span>Submit</span></a>
+                  </div>
+
                </div>
             </div>
 
@@ -4502,6 +4508,293 @@
       </div>
    </div>
 
+
+   <!-- edit campaign model starts -->
+
+   <div class="modal fade popup-modal-wrap edit-campaign-modal-wrap" id="edit-campaign" tabindex="-1"
+      aria-labelledby="key" aria-hidden="true">
+      <div class="modal-dialog custom-dialog">
+         <div class="modal-content">
+
+
+            <div class="popup-wrap editcamp-popup-wrap">
+               <img src="img/close.svg" alt="" class="close" data-bs-dismiss="modal">
+
+               <div class="content-wrap">
+                  <div class="title">Edit Campaign</div>
+
+                  <div class="form-wrap">
+
+
+                     <div class="search-popup-wrap">
+                        <input type="text" class="txt" placeholder="Enter Title Here ..">
+                     </div>
+
+                     <div class="row">
+
+                        <div class="col-md-6 col-lg-6">
+                           <div class="field-wrap">
+                              <label for="" class="label">Email Template </label>
+                              <div class="select-wrap">
+                                 <select name="" id="" class="form-select">
+                                    <option value="">Select Email Template</option>
+                                    <option value="">Select </option>
+                                    <option value="">Select 2</option>
+                                 </select>
+                              </div>
+                           </div>
+                        </div>
+
+                        <div class="col-md-6 col-lg-6">
+                           <div class="field-wrap">
+                              <label for="" class="label">Form</label>
+                              <div class="select-wrap">
+                                 <select name="" id="" class="form-select">
+                                    <option value="">Sports</option>
+                                    <option value="">Select </option>
+                                    <option value="">Select 2</option>
+                                 </select>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+
+                     <div class="row">
+                        <div class="col-md-6">
+                           <div class="field-wrap">
+                              <label for="" class="label">Form Button Label</label>
+                              <div class="input-wrap">
+                                 <input type="text" placeholder="View Form">
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+
+                     <div class="row">
+
+                        <div class="col-md-6 col-lg-6">
+                           <div class="field-wrap">
+                              <label for="" class="label">From</label>
+                              <div class="select-wrap">
+                                 <select name="" id="" class="form-select">
+                                    <option value="">Alice Johnson</option>
+                                    <option value="">Select </option>
+                                    <option value="">Select 2</option>
+                                 </select>
+                              </div>
+                           </div>
+                        </div>
+
+                        <div class="col-md-6 col-lg-6">
+                           <div class="field-wrap">
+                              <label for="" class="label">CC</label>
+                              <div class="select-wrap">
+                                 <select name="" id="" class="form-select">
+                                    <option value="">David Johnson</option>
+                                    <option value="">Select </option>
+                                    <option value="">Select 2</option>
+                                 </select>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+
+                     <div class="row">
+                        <div class="col-md-6 col-lg-6">
+                           <div class="field-wrap">
+                              <label for="" class="label">Scheduled Date </label>
+                              <div class="input-wrap">
+                                 <input type="date" placeholder="April 21,2025">
+                              </div>
+                           </div>
+                        </div>
+
+                        <div class="col-md-6 col-lg-6">
+                           <div class="field-wrap">
+                              <label for="" class="label">Scheduled Time</label>
+                              <div class="input-wrap time-icon">
+                                 <input type="type" placeholder="00:00:00">
+                              </div>
+                           </div>
+                        </div>
+
+
+                     </div>
+
+                     <div class="row">
+                        <div class="col-lg-12">
+                           <div class="field-wrap">
+                              <label for="" class="label">Attach Files</label>
+                              <div class="upload-box">
+                                 <img src="img/browse.svg" class="img" />
+                                 <p class="browse-title">Choose a file or drag & drop it here</p>
+                                 <button type="button" class="btn btn-outline-danger browse">Browse</button>
+                              </div>
+                           </div>
+
+                        </div>
+                     </div>
+
+
+
+                  </div>
+                  <div class="btn-wrap">
+                     <div class="left-wrap">
+                        <a href="#" class="btn cancel"><span>Cancel Campaign</span></a>
+                     </div>
+                     <div class="right-wrap">
+                        <a href="#" class="btn"><span>Back</span></a>
+                        <a href="#" class="btn submit"><span>Submit</span></a>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+
+
+
+<!-- edit campaign view model starts -->
+
+   <div class="modal fade popup-modal-wrap edit-campaign-modal-wrap" id="confirm-campaign" tabindex="-1"
+      aria-labelledby="key" aria-hidden="true">
+      <div class="modal-dialog custom-dialog">
+         <div class="modal-content">
+
+
+   <div class="popup-wrap editcamp-view-popup-wrap">
+      <img src="img/close.svg" alt="" class="close" data-bs-dismiss="modal">
+
+      <div class="content-wrap">
+         <div class="title">Confirm</div>
+
+         <div class="row">
+
+            <div class="col-md-12">
+               <div class="field-wrap">
+                  <label for="" class="label">Campaign Name</label>
+                  <div class="bg-info-wrap">
+                     <div class="img">
+                        <img src="img/cn-icon-1.svg" alt="">
+                     </div>
+                     <div class="name">Nature Club Campaigns </div>
+                  </div>
+               </div>
+            </div>
+
+         </div>
+
+         <div class="row">
+            <div class="col-md-6">
+               <div class="field-wrap">
+                  <label for="" class="label">Email Template</label>
+                  <div class="bg-info-wrap">
+                     <div class="img">
+                        <img src="img/cn-icon-1.svg" alt="">
+                     </div>
+                     <div class="name">James</div>
+                  </div>
+               </div>
+            </div>
+            <div class="col-md-6">
+               <div class="field-wrap">
+                  <label for="" class="label">Form</label>
+                  <div class="bg-info-wrap">
+                     <div class="img">
+                        <img src="img/cn-icon-2.svg" alt="">
+                     </div>
+                     <div class="name">James</div>
+                  </div>
+               </div>
+            </div>
+         </div>
+
+         <div class="row">
+            <div class="col-md-6">
+               <div class="field-wrap">
+                  <label for="" class="label">Form Button Label</label>
+                  <div class="bg-info-wrap">
+                     <div class="name">View Form</div>
+                  </div>
+               </div>
+            </div>
+         </div>
+
+         <div class="row">
+            <div class="col-md-6">
+               <div class="field-wrap">
+                  <label for="" class="label">From</label>
+                  <div class="bg-info-wrap">
+
+                     <div class="name">Alice Johnson</div>
+                  </div>
+               </div>
+            </div>
+            <div class="col-md-6">
+               <div class="field-wrap">
+                  <label for="" class="label">CC</label>
+                  <div class="bg-info-wrap">
+
+                     <div class="name">James Sam</div>
+                  </div>
+               </div>
+            </div>
+         </div>
+
+         <div class="row">
+            <div class="col-md-6">
+               <div class="field-wrap">
+                  <label for="" class="label">Scheduled Date</label>
+                  <div class="bg-info-wrap">
+                     <div class="img">
+                        <img src="img/cn-icon-3.svg" alt="">
+                     </div>
+                     <div class="name">April 21,2025</div>
+                  </div>
+               </div>
+            </div>
+            <div class="col-md-6">
+               <div class="field-wrap">
+                  <label for="" class="label">Scheduled Time</label>
+                  <div class="bg-info-wrap">
+                     <div class="img">
+                        <img src="img/cn-icon-4.svg" alt="">
+                     </div>
+                     <div class="name">Apr 21, 2025</div>
+                  </div>
+               </div>
+            </div>
+         </div>
+
+         <div class="field-wrap"><label for="" class="label">Attached Files</label>
+            <div class="pdf-view-wrap">
+               <ul class="list">
+                  <li>
+                     <img src="../img/pdf-icon.svg" class="img" />
+                  </li>
+                  <li>
+                     <img src="../img/user-pdf-img.png" class="img" />
+                  </li>
+               </ul>
+            </div>
+         </div>
+
+         <div class="btn-wrap">
+            <div class="left-wrap">
+               <a href="#" class="btn cancel"><span>Cancel Campaign</span></a>
+            </div>
+            <div class="right-wrap">
+               <a href="#" class="btn"><span>Back</span></a>
+               <a href="#" class="btn submit"><span>Submit</span></a>
+            </div>
+         </div>
+
+
+      </div>
+   </div>
+
+</div></div></div>
 
 
 
