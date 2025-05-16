@@ -1102,3 +1102,54 @@
         }
       }
     }
+
+
+.admin-dashboard-wrap{display: flex; align-items: start; margin: -20px -45px 0 0; height: calc(100vh - 85px);  overflow: auto;
+    scrollbar-color: #7697c1 #d5e5ef;
+    scrollbar-width: thin;
+    .left-wrap{ width:70%; padding: 30px 25px 0 0;
+        .welcome-bg{ height: 220px; border-radius: 25px; background:#0B224B url(../img/welcome-pattern.svg) no-repeat top right / cover; display: flex; align-items: center; position: relative; margin: 0 0 20px 0;
+            .txt-wrap{ padding: 0 0 0 80px;
+                .txt1{ font-size: 18px; color: #FFFFFF; font-family: $ralewayFont; line-height: 1; padding: 0 0 5px 0;}
+                .txt2{ font-size: 30px; color: #FFFFFF; font-family: $ralewayFont; font-weight: 700; line-height: 1;}
+            }
+            .img{position: absolute; right: 150px; bottom: -24px;}
+        }
+        // .last-row{
+        //     .box-wrap{margin-bottom: 0 !important;}
+        // }
+    }
+    .right-wrap{width:30%; background: #fff; border-radius: 40px 0 0 0; padding:30px 20px;
+        .box-wrap{ border: 1px solid #C3CAF7;}
+        .trans-wrap{ padding: 20px 0 0 0;
+            .sub-title{ font-size: 17px; color: #1B2559; font-weight: 500; font-family: $ralewayFont; padding: 0 0 25px 0;}
+            .listing{margin: 0; padding: 0;
+                li{list-style: none; border: 1px solid #C3CAF7; padding: 20px; display: flex; justify-content: space-between; border-radius: 20px; align-items: end;
+                    .trans-left-wrap{
+                        .user-wrap{ display: flex;
+                            .img{ width: 41px; height: 41px; object-fit: cover; margin-right: 10px;}
+                            .txt-wrap{
+                                .txt1{ font-size: 15px; color: #0D295B; opacity: .80;}
+                                .txt2{ font-size: 15px; color: #0D295B; font-weight: 600;}
+                            }
+                        }
+                    }
+                    .trans-right-wrap{
+                        .status{ background: #C3CAF7; border-radius: 20px; font-size: 12px; height: 27px; padding: 5px 15px;
+                            &.success{ color: #15B01A; background: rgba(21,176,26,.20);}
+                        }
+                    }
+                    &+li{margin-top: 20px;}
+                }
+            }
+        }
+    }
+
+    .admin-data-wrap{ }
+
+    .box-title{font-size: 14px; color: rgba(16,53,118,.79);}
+        .box-wrap{ background: #FFFFFF; padding: 10px 15px; border-radius: 20px; margin-bottom: 20px;
+            img{max-width: 100%;}
+        }
+
+}
