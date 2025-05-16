@@ -390,6 +390,26 @@
         max-width: 450px;
         @media ($sm-991){
           max-width: 380px;
+          right: -88px;
+        }
+        &::before {
+          @media ($sm-991){
+            right: 99px;
+          }
+        }
+         &::after {
+          @media ($sm-991){
+            right: 99px;
+          }
+        }
+        @media (max-width:500px){
+          right: auto;
+          left: auto;
+        }
+        @media (max-width:400px){
+          max-width: 300px;
+          right: auto;
+          left: auto;
         }
         .filter-container{
           padding:37px 18px 18px 42px;
@@ -560,7 +580,154 @@
 .table-scroll-wrap {
   padding: 0 5px 0 0;
 }
-
+.inegration-wrp{
+    margin-top: 25px;
+    overflow-y: auto;
+    max-height: calc(100vh - 220px);
+}
+.integrate-lsiting-wrp{
+      border-radius: 20px;
+    background-color: #fff;
+  display: flex;
+  column-gap: 36px;
+  row-gap: 30px;
+    padding: 38px 35px;
+        flex-wrap: wrap;
+        @media ($sm-1679){
+          gap: 25px;
+        }
+        @media ($sm-1441){
+          gap: 20px;
+        }
+  .blks{
+    border: 1px solid #D6E6F1;
+    border-radius: 20px;
+    background-color: #fff;
+    width: calc((100% / 4) - 36px);
+    flex: 1 0 calc((100% / 4) - 36px);
+    @media ($sm-1679){
+          width: calc((100% / 3) - 25px);
+          flex: 0 0 calc((100% / 3) - 25px);
+    }
+    @media (max-width:1300px){
+          width: calc((100% / 2) - 20px);
+          flex: 0 0 calc((100% / 2) - 20px);
+    }
+    @media ($sm-991){
+          width: 100%;
+          flex: 0 0 100%;
+    }
+    .top-blk{
+      padding: 15px;
+      border-bottom: 1px solid #D6E6F0;
+      margin-bottom: 11px;
+      position: relative;
+      .left-sec{
+      display: flex;
+      align-items: center;
+      max-width: 227px;
+      @media ($sm-1679){
+              max-width: calc(227px - 78px);
+      }
+      }
+      .rt-sec{
+        display: flex;
+        position: absolute;
+        right: 13px;
+        top: 10px;
+        .btn{
+          margin: 0 3px;
+          &.circle-btn{
+            width: 33px;
+            height: 33px;
+            border-radius: 33px;
+            background-color: #ECF3FF;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0;
+            img{
+              max-width: 13px;
+            }
+          }
+        }
+      }
+      .icon{
+        width: 43px;
+        margin-right: 12px;
+        @media ($sm-1679){
+          width: 35px;
+        }
+        @media ($sm-1199){
+          width: 30px;
+        }
+        img{
+          max-width: 100%;
+          object-fit: contain;
+        }
+      }
+      .name{
+        font-weight: 700;
+        color: #35475E;
+        font-size: 16px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        max-width: 185px;
+         @media ($sm-1679){
+          font-size: 15px;
+         }
+          @media ($sm-1441){
+          font-size: 14px;
+         }
+         @media ($sm-991){
+          font-size: 13px;
+         }
+      }
+    }
+    .btm-blk{
+      display: flex;
+      align-items: center;
+      padding: 10px 15px;
+      .user{
+        background-color: #ECF3FF;
+        border-radius: 60px;
+        padding: 3px;
+        max-width: 150px;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        .icon{
+          width: 22px;
+          height: 22px;
+          border-radius: 22px;
+          margin-right: 6px;
+          img{
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+          }
+        }
+        .txt{
+          color: #0D295B;
+          font-size: 13px;
+        }
+      }
+      .status{
+        background-color: #d0efd1;
+        border-radius: 60px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #15B01A;
+        font-size: 12px;
+        margin-left: auto;
+        padding: 6px 16px;
+      }
+    }
+  }
+}
 .content-listing-wrap {
   width: 100%;
   margin: 15px 0 15px 0;

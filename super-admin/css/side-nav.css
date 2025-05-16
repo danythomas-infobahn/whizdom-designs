@@ -27,6 +27,7 @@
 @media (max-width: 991px) {
   .sidebar-wrap {
     height: auto;
+    width: 230px;
   }
 }
 @media (max-width: 767px) {
