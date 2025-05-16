@@ -661,6 +661,9 @@
       &.th-col-10 {
         min-width: 60px;
       }
+      &.th-amount {
+        min-width: 100px;
+      }
 
       &:first-child {
         border-radius: 11px 0 0 11px;
@@ -688,6 +691,8 @@
       }
     }
   }
+
+
   // .list-last-col {
   //     td {
   //         &:first-child {
@@ -914,6 +919,20 @@
       .action-wrap {
         opacity: 1;
         visibility: visible;
+      }
+    }
+  }
+  &.transaction{
+    tr{
+      th{
+        &:first-child{
+        padding-left: 17px;
+        }
+      }
+      td{
+        &:first-child{
+          padding-left: 32px;
+        }
       }
     }
   }
