@@ -99,6 +99,18 @@
         @media ($sm-767) {
             padding-bottom: 20px;
         }
+        .input-group{
+            .input-group-text{
+                border-top-left-radius: 30px;
+                border-bottom-left-radius: 30px;
+                width: 56px;
+                background-color: #fff;
+                padding-left: 29px;
+            }
+            .form-control{
+                width: calc(100% - 56px);
+            }
+        }
         .form-check {
             min-height: inherit;
         }

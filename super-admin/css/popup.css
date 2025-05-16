@@ -117,6 +117,16 @@
     padding-bottom: 20px;
   }
 }
+.popup-wrap .field-wrap .input-group .input-group-text {
+  border-top-left-radius: 30px;
+  border-bottom-left-radius: 30px;
+  width: 56px;
+  background-color: #fff;
+  padding-left: 29px;
+}
+.popup-wrap .field-wrap .input-group .form-control {
+  width: calc(100% - 56px);
+}
 .popup-wrap .field-wrap .form-check {
   min-height: inherit;
 }
