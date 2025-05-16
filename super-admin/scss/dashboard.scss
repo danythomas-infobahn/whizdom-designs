@@ -302,12 +302,16 @@
     display: flex;
     gap: 15px;
     position: relative;
+    margin-left: auto;
     @media ($sm-579) {
       gap: 5px;
     }
     @media ($sm-479) {
       flex-wrap: wrap;
       justify-content: center;
+    }
+    &.btn-only{
+      margin-left: 12px;
     }
     .btn {
       display: flex;
@@ -382,7 +386,28 @@
       @media ($sm-479) {
         max-width: 300px;
       }
-            &::before {
+      &.status-only{
+        max-width: 450px;
+        @media ($sm-991){
+          max-width: 380px;
+        }
+        .filter-container{
+          padding:37px 18px 18px 42px;
+          @media ($sm-991){
+            flex-wrap: wrap;
+            padding:20px 18px 18px 20px;
+          }
+          .filter-group{
+            max-width: 230px;
+            margin-left: 0;
+            @media ($sm-991){
+              max-width: 100%;
+              width: 100%;
+            }
+          }
+        }
+      }
+     &::before {
         content: "";
         position: absolute;
         top: -9px;
@@ -661,6 +686,12 @@
       &.th-col-10 {
         min-width: 60px;
       }
+      &.th-amount {
+        min-width: 100px;
+      }
+      &.th-date {
+        min-width: 175px;
+      }
 
       &:first-child {
         border-radius: 11px 0 0 11px;
@@ -688,6 +719,8 @@
       }
     }
   }
+
+
   // .list-last-col {
   //     td {
   //         &:first-child {
@@ -914,6 +947,21 @@
       .action-wrap {
         opacity: 1;
         visibility: visible;
+      }
+    }
+  }
+  &.transaction{
+    tr{
+      th{
+        white-space: nowrap;
+        &:first-child{
+        padding-left: 17px;
+        }
+      }
+      td{
+        &:first-child{
+          padding-left: 32px;
+        }
       }
     }
   }

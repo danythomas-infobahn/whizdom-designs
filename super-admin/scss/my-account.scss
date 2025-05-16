@@ -15,6 +15,147 @@
     @media ($sm-1679) {
         height: calc(100vh - 210px);
     }
+    &.full-width{
+        padding: 65px 89px;
+        @media ($sm-1679){
+            padding: 55px 80px;
+        }
+        @media ($sm-1441){
+            padding: 50px 70px;
+        }
+        @media ($sm-1199){
+            padding: 40px 50px;
+        }
+        @media ($sm-991){
+            padding: 40px;
+        }
+        @media ($sm-767){
+            padding: 30px;
+        }
+        @media ($sm-767){
+            margin-bottom: 20px;
+        }
+        .my-account-cover{
+            max-width: 100%;
+            border: none;
+            padding: 0;
+            .det-top-block{
+                .img-block{
+                    width: 130px;
+                    height: 130px;
+                    border-radius: 130px;
+                    @media ($sm-1679){
+                        width: 110px;
+                        height: 110px;
+                        border-radius: 110px;
+                    }
+                    @media ($sm-1441){
+                        width: 90px;
+                        height: 90px;
+                        border-radius: 90px;
+                    }
+                    @media ($sm-1199){
+                        width: 70px;
+                        height: 70px;
+                        border-radius: 70px;
+                    }
+                    @media ($sm-991){
+                        width: 50px;
+                        height: 50px;
+                        border-radius: 50px;
+                    }
+                    img{
+                        max-width: 100%;
+                        object-fit: cover;
+                        
+                    }
+                }
+                .name-info{
+                    @media ($sm-1679) {
+                            padding-left: 25px;
+                        }
+                        @media ($sm-1199) {
+                             padding-left: 20px;
+                        }
+                        @media ($sm-991) {
+                             padding-left: 15px;
+                        }
+                        @media ($sm-767) {
+                             padding-left: 10px;
+                        }
+                    .title{
+                        color: #35475E;
+                        font-size: 26px;
+                        font-weight: 700;
+                        @media ($sm-1679) {
+                            font-size: 24px;
+                        }
+                        @media ($sm-1441) {
+                            font-size: 22px;
+                        }
+                        @media ($sm-1199) {
+                            font-size: 20px;
+                        }
+                        @media ($sm-991) {
+                            font-size: 18px;
+                        }
+                        @media ($sm-767) {
+                            font-size: 16px;
+                        }
+                    }
+                }
+            }
+            .more-det-cover{
+                border-bottom: 0;
+            }
+            .more-det-col{
+                display: flex;
+                align-items: center;
+                margin-bottom: 93px;
+                @media ($sm-1679){
+                    margin-bottom: 70px;
+                }
+                @media ($sm-1441){
+                    margin-bottom: 50px;
+                }
+                @media ($sm-1199){
+                    margin-bottom: 40px;
+                }
+                @media ($sm-991){
+                    margin-bottom: 30px;
+                }
+                @media ($sm-767){
+                    margin-bottom: 20px;
+                }
+                .icon{
+                    width: 45px;
+                    margin-right: 19px;
+                    @media ($sm-1679){
+                        width: 40px;
+                        margin-right: 15px;
+                    }
+                    @media ($sm-1199){
+                        width: 35px;
+                        margin-right: 10px;
+                    }
+                    img{
+                        max-width: 100%;
+                        object-fit: contain;
+                    }
+                }
+                .status{
+                    font-weight: 500;
+                    padding: 5px 12px;
+                    width: auto;
+                    display: inline-block;
+                    background-color: #F6FCF6;
+                    &.green{
+                        color: #15B01A;
+                    }
+                }
+            }
+        }
+    }
     .my-account-cover{
         max-width: 830px;
         border: 1px solid #D5E5EF;
@@ -31,6 +172,10 @@
         }
         @media (max-width: 370px) {
             padding: 15px;
+        }
+        &.full-width{
+            max-width: 100%;
+            border: none;
         }
         .det-top-block{
             display: flex;
