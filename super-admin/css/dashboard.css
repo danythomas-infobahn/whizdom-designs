@@ -339,6 +339,7 @@
   display: flex;
   gap: 15px;
   position: relative;
+  margin-left: auto;
 }
 @media (max-width: 579px) {
   .header-white-wrap .button-wrap {
@@ -350,6 +351,9 @@
     flex-wrap: wrap;
     justify-content: center;
   }
+}
+.header-white-wrap .button-wrap.btn-only {
+  margin-left: 12px;
 }
 .header-white-wrap .button-wrap .btn {
   display: flex;
@@ -441,6 +445,33 @@
 @media (max-width: 479px) {
   .header-white-wrap .button-wrap .filter-wrapper {
     max-width: 300px;
+  }
+}
+.header-white-wrap .button-wrap .filter-wrapper.status-only {
+  max-width: 450px;
+}
+@media (max-width: 991px) {
+  .header-white-wrap .button-wrap .filter-wrapper.status-only {
+    max-width: 380px;
+  }
+}
+.header-white-wrap .button-wrap .filter-wrapper.status-only .filter-container {
+  padding: 37px 18px 18px 42px;
+}
+@media (max-width: 991px) {
+  .header-white-wrap .button-wrap .filter-wrapper.status-only .filter-container {
+    flex-wrap: wrap;
+    padding: 20px 18px 18px 20px;
+  }
+}
+.header-white-wrap .button-wrap .filter-wrapper.status-only .filter-container .filter-group {
+  max-width: 230px;
+  margin-left: 0;
+}
+@media (max-width: 991px) {
+  .header-white-wrap .button-wrap .filter-wrapper.status-only .filter-container .filter-group {
+    max-width: 100%;
+    width: 100%;
   }
 }
 .header-white-wrap .button-wrap .filter-wrapper::before {
