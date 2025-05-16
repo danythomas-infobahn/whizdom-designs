@@ -1,7 +1,7 @@
 @import "partials";
 
 .dashboard-wrap {
-  background: #0b224b url(../img/user-bg.svg) no-repeat left bottom;
+  background: #0b224b url(../img/user-bg.svg) no-repeat; background-position: 0 160px;
   height: 100vh;
   display: flex;
   @media ($sm-1199) {
@@ -28,6 +28,7 @@
     scrollbar-color: #7697c1 #0b224b;
     scrollbar-width: thin;
   }
+  @media ($sm-767) { padding:20px 15px;}
 }
 
 .dash-head-wrap {
@@ -38,6 +39,7 @@
   @media ($sm-991) {
     //flex-direction: column;
   }
+  @media ($sm-767) { padding-right: 0; padding-bottom: 20px;}
   .search-menu-wrap {
     align-items: center;
   }
@@ -237,7 +239,7 @@
   @media ($sm-767) {
     display: block;
     padding: 10px;
-    border-radius: 10px;
+    border-radius: 10px; padding: 12px 10px;
   }
   .input-wrap {
     width: 100%;
@@ -262,13 +264,15 @@
 }
 
 .user-student-content {
-  height: calc(100vh - 94px);
+  height: calc(100vh - 93px);
   background: #e7edf9;
   border-radius: 30px 0 0 0;
   margin: 30px 0 0 0;
   overflow-y: auto;
   scrollbar-color: #7697c1 #e7edf9;
   scrollbar-width: thin;
+  @media ($sm-991){height: calc(100vh - 90px);}
+  @media ($sm-767) { margin: 0; border-radius: 15px; height: auto;}
   .scoll-wrap {
   }
   .content-wrap {
@@ -280,6 +284,7 @@
     @media ($sm-1679) {
       padding: 30px;
     }
+    @media ($sm-767) { padding: 20px 20px;}
     .top-blk-wrp {
       display: flex;
       flex-wrap: nowrap;
@@ -411,11 +416,13 @@
       align-items: center;
       gap: 10px;
       padding-bottom: 30px;
+      @media ($sm-991) { padding-bottom: 20px;}
       .img {
         max-width: 22px;
         @media ($sm-1679) {
           max-width: 20px;
         }
+        @media ($sm-991) { max-width: 16px;}
       }
       .title {
         font-weight: 300;
@@ -427,6 +434,8 @@
         @media ($sm-1679) {
           font-size: 23px;
         }
+        @media ($sm-991) { font-size: 22px;}
+        @media ($sm-479) { font-size: 20px;}
       }
     }
   }
@@ -720,13 +729,15 @@
     }
 }
   .linked-student-wrap {
-    padding-bottom: 40px;
+    padding-bottom: 20px;
     .linked-student-content {
       background: #fff;
       border-radius: 30px;
+      margin-bottom: 20px;
       @media ($sm-1679) {
         border-radius: 20px;
       }
+      @media ($sm-767) { border-radius: 20px;}
       .head-shot {
         display: flex;
         flex-direction: column;
@@ -740,6 +751,9 @@
           margin-bottom: -10px;
           position: relative;
           cursor: pointer;
+          button{outline: 0; border: 0; padding: 0; margin: 0;
+            &:after{display: none;}
+          }
           img {
             width: 40px;
             @media ($sm-1679) {
@@ -754,12 +768,12 @@
             border-radius: 10px;
             box-shadow: 0px 4px 4px 0px rgba(213, 229, 239, 0.44);
             position: absolute;
-            right: 0;
+            left: 0;
             top: 40px;
             background: #fff;
             width: 150px;
-            opacity: 0;
-            pointer-events: none;
+            //opacity: 0;
+            //pointer-events: none;
             @media ($sm-1679) {
               top: 35px;
               padding: 15px;
@@ -782,12 +796,12 @@
               }
             }
           }
-          &:hover {
-            .liting {
-              opacity: 1;
-              pointer-events: all;
-            }
-          }
+          // &:hover {
+          //   .liting {
+          //     opacity: 1;
+          //     pointer-events: all;
+          //   }
+          // }
         }
         .head-img {
           border-radius: 30px;
@@ -805,10 +819,11 @@
         .subtitle {
           font-size: 21px;
           color: #284d8e;
-          font-weight: 500;
+          font-weight: 500; margin: 0;
           @media ($sm-1679) {
             font-size: 18px;
           }
+          @media ($sm-991) { font-size: 16px;}
         }
       }
       .link-details-wrap {
@@ -876,6 +891,8 @@
       background: #ffffff;
       border-radius: 30px;
       padding: 20px;
+      @media ($sm-767) { border-radius: 20px;}
+      @media ($sm-479) { padding: 10px;}
       .head-wrap {
         display: flex;
         justify-content: space-between;
@@ -893,6 +910,8 @@
               width: 40px;
               height: 40px;
             }
+            @media ($sm-1199) {width: 35px;
+              height: 35px; gap: 10px;}
           }
           .sub-title {
             margin: 0;
@@ -902,6 +921,7 @@
             @media ($sm-1679) {
               font-size: 16px;
             }
+            @media ($sm-1199) { font-size: 14px;}
           }
         }
         .num-wrap {
@@ -915,6 +935,7 @@
           @media ($sm-1679) {
             font-size: 12px;
           }
+          @media ($sm-1199) {height: 25px; padding: 5px 10px; font-size: 10px;}
         }
       }
       .listing {
@@ -940,11 +961,13 @@
             color: #0c234c;
             opacity: 0.5;
             padding: 0 0 6px 0;
+            @media ($sm-767) { font-size: 12px;}
           }
           .value {
             font-size: 13px;
             color: #0c234c;
             font-weight: 500;
+            @media ($sm-767) { font-size: 12px;}
             &.status {
               &.online {
                 color: #54b768;
