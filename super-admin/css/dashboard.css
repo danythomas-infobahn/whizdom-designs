@@ -753,6 +753,9 @@
 .table-wrap .table-th-wrap th.th-amount {
   min-width: 100px;
 }
+.table-wrap .table-th-wrap th.th-date {
+  min-width: 175px;
+}
 .table-wrap .table-th-wrap th:first-child {
   border-radius: 11px 0 0 11px;
 }
@@ -989,6 +992,9 @@
 .table-wrap .action-hover-wrap:hover .action-wrap {
   opacity: 1;
   visibility: visible;
+}
+.table-wrap.transaction tr th {
+  white-space: nowrap;
 }
 .table-wrap.transaction tr th:first-child {
   padding-left: 17px;

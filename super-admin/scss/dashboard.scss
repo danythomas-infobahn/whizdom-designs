@@ -664,6 +664,9 @@
       &.th-amount {
         min-width: 100px;
       }
+      &.th-date {
+        min-width: 175px;
+      }
 
       &:first-child {
         border-radius: 11px 0 0 11px;
@@ -925,6 +928,7 @@
   &.transaction{
     tr{
       th{
+        white-space: nowrap;
         &:first-child{
         padding-left: 17px;
         }
