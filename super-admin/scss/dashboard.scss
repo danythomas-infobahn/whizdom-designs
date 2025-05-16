@@ -392,24 +392,34 @@
           max-width: 380px;
           right: -88px;
         }
+        .reset-button{
+          @media ($sm-1199){
+            margin-top: 0;
+          }
+        }
         &::before {
           @media ($sm-991){
             right: 99px;
+          }
+          @media (max-width:400px){
+            right: 30px;
           }
         }
          &::after {
           @media ($sm-991){
             right: 99px;
           }
+          @media (max-width:400px){
+            right: 27px;;
+          }
         }
         @media (max-width:500px){
-          right: auto;
-          left: auto;
+          right: -90px;
+          max-width: 300px;
         }
         @media (max-width:400px){
-          max-width: 300px;
-          right: auto;
-          left: auto;
+          right: -10px;
+          max-width: 280px;
         }
         .filter-container{
           padding:37px 18px 18px 42px;
@@ -517,6 +527,9 @@
             margin-left: auto;
             margin-top: 10px;
         }
+      @media ($sm-991) {
+          height: 40px;
+        }
         @media (max-width:600px) {
             width: 100%;
         }
@@ -571,6 +584,9 @@
         }
         @media ($sm-1441) {
           height: 44px;
+        }
+        @media ($sm-991) {
+          height: 40px;
         }
       }
     }
