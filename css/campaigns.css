@@ -124,7 +124,8 @@
   width: 35px;
   height: 35px;
   border-radius: 100%;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
 }
 @media (max-width: 1679px) {
   .view-res-wrap .content .box-wrap .box-head-wrap .user-wrap .img {
@@ -246,5 +247,3 @@
   color: #1e4690;
   background: rgba(30, 70, 144, 0.2);
 }
-
-/*# sourceMappingURL=campaigns.css.map */

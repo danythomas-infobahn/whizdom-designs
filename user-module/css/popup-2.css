@@ -80,6 +80,10 @@
     height: 42px;
   }
 }
+.field-wrap .input-wrap input::-moz-placeholder {
+  opacity: 1;
+  color: #0c234c;
+}
 .field-wrap .input-wrap input::placeholder {
   opacity: 1;
   color: #0c234c;
@@ -253,7 +257,8 @@
   width: 76px;
   height: 76px;
   border-radius: 50%;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
 }
 .edit-student-popup-wrap .head-wrap .user-wrap .title {
   font-size: 28px;
@@ -1175,7 +1180,8 @@
   width: 50px;
   height: 50px;
   border-radius: 50%;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
 }
 .edit-student-popup-wrap .tution-plan-details .right-wrap .parent-wrap li .des .name {
   font-size: 18px;
@@ -1239,7 +1245,8 @@
   width: 100%;
   display: flex;
   justify-content: flex-end;
-  column-gap: 10px;
+  -moz-column-gap: 10px;
+       column-gap: 10px;
 }
 @media (max-width: 579px) {
   .edit-student-popup-wrap .grand-total-wrap .right-wrap.full {
@@ -1443,6 +1450,10 @@
   background: url(../img/show.svg) no-repeat 95% center;
   padding: 10px 70px 10px 30px;
 }
+.change-pass-modal .field-wrap .input-wrap .txt::-moz-placeholder {
+  opacity: 1;
+  color: #A8B8D4;
+}
 .change-pass-modal .field-wrap .input-wrap .txt::placeholder {
   opacity: 1;
   color: #A8B8D4;
@@ -1450,5 +1461,3 @@
 .change-pass-modal .btn-wrap .btn {
   width: 100%;
 }
-
-/*# sourceMappingURL=popup-2.css.map */

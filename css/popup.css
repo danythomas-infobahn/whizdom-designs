@@ -361,6 +361,10 @@
     height: 42px;
   }
 }
+.popup-wrap .field-wrap .input-wrap input::-moz-placeholder {
+  opacity: 1;
+  color: #0c234c;
+}
 .popup-wrap .field-wrap .input-wrap input::placeholder {
   opacity: 1;
   color: #0c234c;
@@ -986,7 +990,8 @@
 .student-popup-wrap .left-box-wrap .content-wrap .profile-wrap .img-wrap img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
   border-radius: 28px;
 }
 .student-popup-wrap .left-box-wrap .content-wrap .profile-wrap .code {
@@ -2448,6 +2453,10 @@
   padding: 15px 20px;
   width: 260px;
 }
+.donation-accordian .custom-header .acc-header-wrap .left-wrap .input-txt-wrap .txt::-moz-placeholder {
+  opacity: 1;
+  color: #0c234c;
+}
 .donation-accordian .custom-header .acc-header-wrap .left-wrap .input-txt-wrap .txt::placeholder {
   opacity: 1;
   color: #0c234c;
@@ -2558,6 +2567,9 @@
   padding: 0 20px;
   background-color: #fff;
   color: #0c234c;
+}
+.edit-acd-year-modal .grade-list-cover .grade-list-block-outer .grade-list-tab-cover .inp-right-block .input-group::-moz-placeholder {
+  color: rgba(79, 77, 95, 0.568627451);
 }
 .edit-acd-year-modal .grade-list-cover .grade-list-block-outer .grade-list-tab-cover .inp-right-block .input-group::placeholder {
   color: rgba(79, 77, 95, 0.568627451);
@@ -2725,6 +2737,9 @@
   padding: 0 20px;
   background-color: #fff;
   color: #0c234c;
+}
+.edit-acd-year-modal .grade-list-cover .grade-list-block-outer .grade-list-tab-cover .inp-right-block .input-group::-moz-placeholder {
+  color: rgba(79, 77, 95, 0.568627451);
 }
 .edit-acd-year-modal .grade-list-cover .grade-list-block-outer .grade-list-tab-cover .inp-right-block .input-group::placeholder {
   color: rgba(79, 77, 95, 0.568627451);
@@ -3142,6 +3157,7 @@
   background-color: #f9fbff;
   border-radius: 20px;
   padding: 15px;
+  width: -moz-fit-content;
   width: fit-content;
 }
 @media (max-width: 579px) {
@@ -3181,6 +3197,10 @@
   .academic-upggrade-modal .modal-search-block .search-inp {
     width: 180px;
   }
+}
+.academic-upggrade-modal .modal-search-block .search-inp::-moz-placeholder {
+  opacity: 1;
+  color: #b8cef5;
 }
 .academic-upggrade-modal .modal-search-block .search-inp::placeholder {
   opacity: 1;
@@ -3285,7 +3305,8 @@
   width: 41px;
   height: 41px;
   border-radius: 50%;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
 }
 @media (max-width: 1679px) {
   .academic-upggrade-modal .select-items-outer .select-card-cover .select-card-col .select-card-item .img-block .img-item img {
@@ -3853,6 +3874,10 @@ h2.react-datepicker__current-month {
     font-size: 12px;
   }
 }
+.react-select__input::-moz-placeholder {
+  opacity: 1 !important;
+  color: #0c234c !important;
+}
 .react-select__input::placeholder {
   opacity: 1 !important;
   color: #0c234c !important;
@@ -4304,6 +4329,10 @@ h2.react-datepicker__current-month {
     height: 42px;
   }
 }
+.editcamp-popup-wrap .search-popup-wrap .txt::-moz-placeholder {
+  opacity: 1;
+  color: #0c234c;
+}
 .editcamp-popup-wrap .search-popup-wrap .txt::placeholder {
   opacity: 1;
   color: #0c234c;
@@ -4362,7 +4391,8 @@ h2.react-datepicker__current-month {
   width: 121px;
   height: 117px;
   border-radius: 11px;
-  object-fit: contain;
+  -o-object-fit: contain;
+     object-fit: contain;
 }
 @media (max-width: 1679px) {
   .editcamp-view-popup-wrap .pdf-view-wrap .list li img {
@@ -4408,5 +4438,3 @@ h2.react-datepicker__current-month {
   display: flex;
   gap: 10px;
 }
-
-/*# sourceMappingURL=popup.css.map */
