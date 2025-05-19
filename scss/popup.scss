@@ -4082,3 +4082,7 @@ h2.react-datepicker__current-month {
         }
     }
 }
+
+.multiple-select{
+    &::after{display: none;}
+}

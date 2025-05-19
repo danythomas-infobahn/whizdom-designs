@@ -1032,173 +1032,181 @@
       }
     }
   }
-  &.tution-content-wrap {
-    .content-wrap {
-      .head-wrap {display: flex;  justify-content: space-between; padding-bottom: 20px;
-        .title-wrap { padding: 0;
-        }
-        .right-content-wrap {  display: flex; gap: 15px;
-          .search-wrap {
-            .input-wrap {
-              .txt {
-                width:350px;
-                height: 43px;
-                border-radius: 30px;
-                border: 0;
-                outline: 0;
-                background: #fff url(../img/search.svg) no-repeat 15px center;
-                padding: 10px 15px 10px 50px;
-                font-size: 13px;
-                color: #0C234C;
-                font-weight: 500;
-                font-family: $ralewayFont;
-                &::placeholder {
-                  opacity: 1;
-                  color: #0C234C;
-                }
-                @media ($sm-1679) {
-                  width: 380px;
-                }
-                @media ($sm-1441) {
-                  width: 350px;
-                }
-                @media ($sm-1199) {
-                  width: 300px;
-                }
-                @media ($sm-991) {
-                  //width: 100%;
-                  height: 34px;
-                  width: 250px;
-                }
-                @media ($sm-479) {
-                  background-size: 12px;
-                  height: 30px;
-                  background-position: 10px center;
-                  padding: 6px 15px 6px 31px;
-                  width: 160px;
-                }
-              }
-            }
-          }
-          .date-wrap {
-            .input-wrap{
-              .txt{ width: 192px; height: 43px; color: #0C234C; border: 0; outline: 0; padding:10px 40px 10px 20px; background:#fff url(../img/date-picker.svg) no-repeat 90% center; border-radius: 20px; font-size: 13px;
-                &::placeholder{opacity: 1; color: #0C234C;}
-              }
-            }
-          }
-        }
-      }
-    }
-  }
 }
 
-
-.tab-content-wrap{
-  .tab-head-wrap{ height: 69px; background:rgba(255,255,255,.80); border-radius: 50px; margin:0 0 15px 0;
-    .list{margin: 0; padding: 0; display: flex;
-      li{ list-style: none;
-        &.active{
-          a{ background: #fff; border: 1px solid #E7EDF9; border-radius: 50px; filter: drop-shadow(7px 4px 4px rgba(0,0,0,.04)); color: #BC2036;}
-        }
-        .link{ font-size: 14px; color: rgba(12,35,76,.50); height: 69px; display: flex; align-items: center; padding: 15px 55px;}
-      }
-    }
+.account-user-wrap {
+  border-radius: 30px;
+  background: #fff;
+  padding: 80px 20px;
+  @media ($sm-1679) {
+    padding: 50px 15px;
   }
-  .tab-table-wrap{ border-radius: 30px; height: calc(100vh - 415px); overflow-y: auto; scrollbar-color: #7697c1 #fff; scrollbar-width: thin; background: #fff;
-    @media ($sm-1679) {height: calc(100vh - 385px);}
-    .table{border-radius: 30px; padding: 0; margin: 0;
-      tr{
-        th{padding: 30px 10px; margin: 0; text-align: left; border-bottom: 3px solid #E0E7F3;
-          span{ font-size: 16px; color: rgba(12,35,76,.99); font-family: $ralewayFont; font-weight: 400;}
-          &.align-center{text-align: center;}
-          &.space{width: 20px;}
-          &.donation-th-1{ min-width: 330px;}
-          &.donation-th-2{ min-width: 200px;}
-          &.donation-th-3{ min-width: 500px;}
-          &.donation-th-4{ min-width: 240px;}
-          &.donation-th-5{min-width: 130px;}
-        }
-        td{vertical-align: middle; margin: 0; padding: 30px 10px; border-bottom: 1px solid #E0E7F3;
-          &.align-center{text-align: center;}
-          span{ font-size: 15px; color:#0D295B; font-weight: 400;}
-          .donation-name{display: flex; align-items: center; gap: 10px;
-            .img{width: 45px; height: 45px; border-radius: 50%; overflow: hidden;}
-          }
-          .list{margin: 0; padding: 0; display: flex; gap: 10px; justify-content: center;
-            li{list-style: none;
-              img{width: 40px;}
-            }
-          }
-          .status-wrap{ height: 30px; border-radius: 30px; padding: 5px 20px; display: inline-block; background: #7697c1; font-size: 12px; font-weight: 500;
-            &.ongoing{ color: #F88639;  background:rgba(248,134,57,.20);}
-          }
-        }
-      }
-    }
-    &.history-table-wrap{
-      .table{
-        tr{
-          th{
-            &.donation-th-1{min-width: 300px;}
-            &.donation-th-2{ min-width: 170px;}
-            &.donation-th-3{min-width: 270px;}
-            &.donation-th-4{min-width: 190px;}
-            &.donation-th-5{min-width: 220px;}
-            &.donation-th-6{min-width: 140px;}
-          }
-        }
-      }
-    }
-    &.tution-table-wrap{
-      .table{
-        tr{
-          th{
-            &.tution-th-1{ min-width:200px ;}
-            &.tution-th-2{ min-width: 165px;}
-            &.tution-th-3{ min-width:240px ;}
-            &.tution-th-4{ min-width:200px ;}
-            &.tution-th-5{ min-width:135px ;}
-            &.tution-th-6{ min-width:200px ;}
-            &.tution-th-6{ min-width:140px ;}
-          }
-        }
-      }
-    }
-    &.tution-history-table-wrap{
-      .table{
-        tr{
-          th{
-            &.tution-th-1{ min-width:170px ;}
-            &.tution-th-2{ min-width:80px ;}
-            &.tution-th-3{ min-width:170px ;}
-            &.tution-th-4{ min-width: 160px;}
-            &.tution-th-5{ min-width:170px ;}
-            &.tution-th-6{ min-width:190px ;}
-            &.tution-th-7{ min-width:220px ;}
-            &.tution-th-8{ min-width:120px ;}
-          }
-        }
-      }
-    }
+  @media ($sm-479) {
+    padding: 30px 15px;
   }
-}
-
-.account-user-wrap{ border-radius: 30px; background: #fff; padding:80px 20px;
-  .user-content-wrap{ background: #FFFFFF; border: 1px solid #C2D0EC; border-radius: 30px; max-width: 610px; display: flex; align-items: center; flex-direction: column; margin: 0 auto;
-    .img{ margin: 60px 0 25px 0;
-      img{ width: 144px; height: 144px; border-radius: 30px;}
+  .user-content-wrap {
+    background: #ffffff;
+    border: 1px solid #c2d0ec;
+    border-radius: 30px;
+    max-width: 610px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin: 0 auto;
+    @media ($sm-1679) {
+      max-width: 510px;
     }
-    .user-name{font-size: 28px; color: #0C234C; font-weight: 600; font-family: $ralewayFont; margin: 0; padding: 0 0 70px 0;}
-    .list{padding: 0 50px; display: flex; margin: 0; width: 100%; justify-content: space-between;
-      li{max-width: 50%; margin: 0; padding: 0; list-style: none;
-        .name{ font-size: 16px; color:rgba(13,41,91,.50); font-family: $ralewayFont; font-weight: 500; padding: 0 0 10px 0;}
-        .value{font-size: 16px; color: #0D295B; font-weight: 500;}
+    @media ($sm-991) {
+      border-radius: 20px;
+    }
+    @media ($sm-767) {
+      max-width: 430px;
+    }
+    .img {
+      margin: 60px 0 25px 0;
+      @media ($sm-1679) {
+        margin: 35px 0 20px 0;
+      }
+      @media ($sm-767) {
+        margin: 20px 0 20px 0;
+      }
+      img {
+        width: 144px;
+        height: 144px;
+        border-radius: 30px;
+        @media ($sm-1679) {
+          border-radius: 20px;
+          width: 120px;
+          height: 120px;
+        }
       }
     }
-    .user-footer-wrap{ border-top: 1px solid #E7EDF9; padding: 40px 50px; width: 100%;  display: flex; justify-content: space-between; margin: 80px 0 0 0;
-      .btn{outline: 0; border: 0; box-shadow: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; min-width: 230px; height: 48px; margin: 0; padding: 5px 20px; background: #E7EDF9; border-radius: 30px;
-        span{ font-size: 16px; color: #0C234C; font-family: $ralewayFont; font-weight: 600;}
+    .user-name {
+      font-size: 28px;
+      color: #0c234c;
+      font-weight: 600;
+      font-family: $ralewayFont;
+      margin: 0;
+      padding: 0 0 70px 0;
+      @media ($sm-1679) {
+        font-size: 22px;
+        padding: 0 0 50px 0;
+      }
+      @media ($sm-991) {
+        font-size: 18px;
+        padding: 0 0 30px 0;
+      }
+    }
+    .list {
+      padding: 0 50px;
+      display: flex;
+      margin: 0;
+      width: 100%;
+      justify-content: space-between;
+      @media ($sm-1679) {
+        padding: 0 20px;
+      }
+      @media ($sm-479) {
+        flex-direction: column;
+        gap: 20px;
+        padding: 0 10px;
+      }
+      li {
+        max-width: 50%;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        @media ($sm-479) {
+          max-width: 100%;
+        }
+        .name {
+          font-size: 16px;
+          color: rgba(13, 41, 91, 0.5);
+          font-family: $ralewayFont;
+          font-weight: 500;
+          padding: 0 0 10px 0;
+          @media ($sm-1679) {
+            font-size: 14px;
+            padding: 0 0 5px 0;
+          }
+          @media ($sm-767) {
+            font-size: 13px;
+          }
+        }
+        .value {
+          font-size: 16px;
+          color: #0d295b;
+          font-weight: 500;
+          @media ($sm-1679) {
+            font-size: 14px;
+          }
+          @media ($sm-767) {
+            font-size: 13px;
+          }
+        }
+      }
+    }
+    .user-footer-wrap {
+      border-top: 1px solid #e7edf9;
+      padding: 40px 50px;
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      margin: 80px 0 0 0;
+      @media ($sm-1679) {
+        margin: 50px 0 0 0;
+        padding: 20px 20px;
+      }
+      @media ($sm-991) {
+        margin: 30px 0 0 0;
+      }
+      @media ($sm-479) {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 10px;
+      }
+      .btn {
+        outline: 0;
+        border: 0;
+        box-shadow: none;
+        cursor: pointer;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        min-width: 230px;
+        height: 48px;
+        margin: 0;
+        padding: 5px 20px;
+        background: #e7edf9;
+        border-radius: 30px;
+        @media ($sm-1679) {
+          min-width: 200px;
+          height: 40px;
+        }
+        @media ($sm-767) {
+          min-width: auto;
+        }
+        span {
+          font-size: 16px;
+          color: #0c234c;
+          font-family: $ralewayFont;
+          font-weight: 600;
+          @media ($sm-1679) {
+            font-size: 14px;
+          }
+          @media ($sm-767) {
+            font-size: 13px;
+          }
+        }
+        img {
+          @media ($sm-1679) {
+            max-width: 14px;
+          }
+          @media ($sm-767) {
+            max-width: 10px;
+            margin-left: 20px;
+          }
+        }
       }
     }
   }
