@@ -1,0 +1,439 @@
+@import "partials";
+
+.user-student-content {
+  &.tution-content-wrap {
+    .content-wrap {
+      .head-wrap {
+        display: flex;
+        justify-content: space-between;
+        padding-bottom: 20px;
+        @media ($sm-991) {
+          flex-direction: column;
+          gap: 10px;
+        }
+        .title-wrap {
+          padding: 0;
+        }
+        .right-content-wrap {
+          display: flex;
+          gap: 15px;
+          @media ($sm-579) {
+            gap: 10px;
+          }
+          @media ($sm-479) {
+            flex-direction: column;
+          }
+          .search-wrap {
+            .input-wrap {
+              .txt {
+                width: 350px;
+                height: 43px;
+                border-radius: 30px;
+                border: 0;
+                outline: 0;
+                background: #fff url(../img/search.svg) no-repeat 15px center;
+                padding: 10px 15px 10px 50px;
+                font-size: 13px;
+                color: #0c234c;
+                font-weight: 500;
+                font-family: $ralewayFont;
+                &::placeholder {
+                  opacity: 1;
+                  color: #0c234c;
+                }
+                @media ($sm-1679) {
+                  width: 380px;
+                }
+                @media ($sm-1441) {
+                  width: 350px;
+                }
+                @media ($sm-1199) {
+                  width: 240px;
+                }
+                @media ($sm-991) {
+                  //width: 100%;
+                  height: 35px;
+                  width: 250px;
+                }
+                @media ($sm-479) {
+                  background-size: 12px;
+                  //height: 30px;
+                  background-position: 10px center;
+                  padding: 6px 15px 6px 31px;
+                  width: 100%;
+                }
+              }
+            }
+          }
+          .date-wrap {
+            .input-wrap {
+              .txt {
+                width: 192px;
+                height: 43px;
+                color: #0c234c;
+                border: 0;
+                outline: 0;
+                padding: 10px 40px 10px 20px;
+                background: #fff url(../img/date-picker.svg) no-repeat 90% center;
+                border-radius: 20px;
+                font-size: 13px;
+                @media ($sm-1679) {
+                  width: 180px;
+                }
+                @media ($sm-991) {
+                  height: 35px;
+                }
+                @media ($sm-579) {
+                  width: 150px;
+                  background-size: 13px;
+                }
+                @media ($sm-479) {
+                  width: 100%;
+                  background-position: 95% center;
+                }
+                &::placeholder {
+                  opacity: 1;
+                  color: #0c234c;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+.tab-content-wrap {
+  .tab-head-wrap {
+    height: 69px;
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 50px;
+    margin: 0 0 15px 0;
+    @media ($sm-1679) {
+      height: 50px;
+    }
+    @media ($sm-479) {
+      height: 45px;
+    }
+    .list {
+      margin: 0;
+      padding: 0;
+      display: flex;
+      li {
+        list-style: none;
+        &.active {
+          a {
+            background: #fff;
+            border: 1px solid #e7edf9;
+            border-radius: 50px;
+            filter: drop-shadow(7px 4px 4px rgba(0, 0, 0, 0.04));
+            color: #bc2036;
+          }
+        }
+        .link {
+          font-size: 14px;
+          color: rgba(12, 35, 76, 0.5);
+          height: 69px;
+          display: flex;
+          align-items: center;
+          padding: 15px 55px;
+          @media ($sm-1679) {
+            height: 50px;
+            padding: 12px 40px;
+          }
+          @media ($sm-767) {
+            padding: 12px 30px;
+          }
+          @media ($sm-479) {
+            font-size: 12px;
+            padding: 12px 20px;
+            height: 45px;
+          }
+        }
+      }
+    }
+  }
+  .tab-table-wrap {
+    border-radius: 30px;
+    height: calc(100vh - 405px);
+    overflow-y: auto;
+    scrollbar-color: #7697c1 #fff;
+    scrollbar-width: thin;
+    background: #fff;
+    @media ($sm-1679) {
+      height: calc(100vh - 365px);
+    }
+    @media ($sm-991) {
+      height: calc(100vh - 385px);
+      border-radius: 20px;
+    }
+    @media ($sm-767) {
+      height: auto;
+      max-height: 300px;
+    }
+    .table {
+      border-radius: 30px;
+      padding: 0;
+      margin: 0;
+      @media ($sm-991) {
+        border-radius: 20px;
+      }
+      tr {
+        th {
+          padding: 30px 10px;
+          margin: 0;
+          text-align: left;
+          border-bottom: 3px solid #e0e7f3;
+          @media ($sm-1679) {
+            padding: 20px 10px;
+          }
+          @media ($sm-991) {
+            padding: 15px 10px;
+          }
+          span {
+            font-size: 16px;
+            color: rgba(12, 35, 76, 0.99);
+            font-family: $ralewayFont;
+            font-weight: 400;
+            @media ($sm-1679) {
+              font-size: 14px;
+            }
+          }
+          &.align-center {
+            text-align: center;
+          }
+          &.space {
+            width: 20px;
+          }
+          &.donation-th-1 {
+            min-width: 330px;
+            @media ($sm-1679) {
+              min-width: 250px;
+            }
+          }
+          &.donation-th-2 {
+            min-width: 200px;
+            @media ($sm-1679) {
+              min-width: 170px;
+            }
+          }
+          &.donation-th-3 {
+            min-width: 500px;
+            @media ($sm-1679) {
+              min-width: 220px;
+            }
+          }
+          &.donation-th-4 {
+            min-width: 240px;
+            @media ($sm-1679) {
+              min-width: 180px;
+            }
+          }
+          &.donation-th-5 {
+            min-width: 130px;
+          }
+        }
+        td {
+          vertical-align: middle;
+          margin: 0;
+          padding: 30px 10px;
+          border-bottom: 1px solid #e0e7f3;
+          @media ($sm-1679) {
+            padding: 15px 10px;
+          }
+          &.align-center {
+            text-align: center;
+          }
+          span {
+            font-size: 15px;
+            color: #0d295b;
+            font-weight: 400;
+            @media ($sm-1679) {
+              font-size: 13px;
+            }
+          }
+          .donation-name {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            .img {
+              width: 45px;
+              height: 45px;
+              border-radius: 50%;
+              overflow: hidden;
+              @media ($sm-1679) {
+                width: 40px;
+                height: 40px;
+              }
+              @media ($sm-991) {
+                width: 35px;
+                height: 35px;
+              }
+            }
+          }
+          .list {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            li {
+              list-style: none;
+              img {
+                width: 40px;
+                @media ($sm-1679) {
+                  width: 30px;
+                }
+              }
+            }
+          }
+          .status-wrap {
+            height: 30px;
+            border-radius: 30px;
+            padding: 5px 20px;
+            display: inline-flex;
+            align-items: center;
+            background: #7697c1;
+            font-size: 12px;
+            font-weight: 500;
+            @media ($sm-1679) {
+              height: 28px;
+              padding: 2px 10px;
+            }
+            &.ongoing {
+              color: #f88639;
+              background: rgba(248, 134, 57, 0.2);
+            }
+          }
+        }
+      }
+    }
+    &.history-table-wrap {
+      .table {
+        tr {
+          th {
+            &.donation-th-1 {
+              min-width: 300px;
+              @media ($sm-1679) {
+                min-width: 250px;
+              }
+            }
+            &.donation-th-2 {
+              min-width: 170px;
+              @media ($sm-1679) {
+                min-width: 140px;
+              }
+            }
+            &.donation-th-3 {
+              min-width: 270px;
+              @media ($sm-1679) {
+                min-width: 190px;
+              }
+            }
+            &.donation-th-4 {
+              min-width: 190px;
+              @media ($sm-1679) {
+                min-width: 150px;
+              }
+            }
+            &.donation-th-5 {
+              min-width: 220px;
+              @media ($sm-1679) {
+                min-width: 170px;
+              }
+            }
+            &.donation-th-6 {
+              min-width: 140px;
+            }
+          }
+        }
+      }
+    }
+    &.tution-table-wrap {
+      .table {
+        tr {
+          th {
+            &.tution-th-1 {
+              min-width: 200px;
+              @media ($sm-1679) {
+                min-width: 170px;
+              }
+            }
+            &.tution-th-2 {
+              min-width: 165px;
+              @media ($sm-1679) {
+                min-width: 120px;
+              }
+            }
+            &.tution-th-3 {
+              min-width: 240px;
+              @media ($sm-1679) {
+                min-width: 160px;
+              }
+            }
+            &.tution-th-4 {
+              min-width: 200px;
+              @media ($sm-1679) {
+                min-width: 150px;
+              }
+            }
+            &.tution-th-5 {
+              min-width: 135px;
+              @media ($sm-1679) {
+                min-width: 120px;
+              }
+            }
+            &.tution-th-6 {
+              min-width: 200px;
+              @media ($sm-1679) {
+                min-width: 120px;
+              }
+            }
+            &.tution-th-6 {
+              min-width: 140px;
+            }
+          }
+        }
+      }
+    }
+    &.tution-history-table-wrap {
+      .table {
+        tr {
+          th {
+            &.tution-th-1 {
+              min-width: 170px;
+            }
+            &.tution-th-2 {
+              min-width: 80px;
+            }
+            &.tution-th-3 {
+              min-width: 170px;
+            }
+            &.tution-th-4 {
+              min-width: 160px;
+            }
+            &.tution-th-5 {
+              min-width: 170px;
+            }
+            &.tution-th-6 {
+              min-width: 190px;
+              @media ($sm-1679) {
+                min-width: 140px;
+              }
+            }
+            &.tution-th-7 {
+              min-width: 220px;
+              @media ($sm-1679) {
+                min-width: 140px;
+              }
+            }
+            &.tution-th-8 {
+              min-width: 120px;
+            }
+          }
+        }
+      }
+    }
+  }
+}
