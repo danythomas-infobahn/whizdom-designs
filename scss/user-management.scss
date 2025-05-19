@@ -43,3 +43,9 @@
         }
     }
 }
+
+.filter-wrapper{max-width: 620px;}
+.filter-container .filter-group{max-width: 48% !important;
+    @media ($sm-767) { max-width: 100% !important;}
+    .form-control{box-shadow: none; text-align: left; outline: 0;}
+}
