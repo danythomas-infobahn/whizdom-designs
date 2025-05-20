@@ -1,7 +1,9 @@
 @import "partials";
 .table-wrap {
     &.tag-table-wrap {
-        >table{min-width: 100%;}
+        > table {
+            min-width: 100%;
+        }
         .table-th-wrap {
             th {
                 border-radius: 11px;
@@ -45,33 +47,76 @@
     }
 }
 
+.tag-listing-wrap {
+    background: #fff;
+    height: 100%;
+    .listing {
+        margin: 0;
+        padding: 15px 20px;
+        display: flex;
+        flex-wrap: wrap;
+        li {
+            list-style: none;
+            margin: 0;
+            flex: 0 0 25%;
+            width: 25%;
+            padding: 20px 15px;
 
-.tag-listing-wrap{ background: #fff; height: 100%;
-    .listing{margin: 0; padding: 15px 20px; display: flex; flex-wrap: wrap;
-        li{list-style: none; margin: 0; flex: 0 0 25%; width:25%; padding:20px 15px;
-
-            @media($sm-1481){
-                width: calc(100%/4 - 20px);
+            @media ($sm-1481) {
+                width: calc(100% / 4 - 20px);
                 padding: 14px 18px;
             }
-            @media($sm-1199){
-                width: calc(100%/3 - 0px);
+            @media ($sm-1199) {
+                width: calc(100% / 3 - 0px);
                 flex: unset;
                 padding: 13px 16px;
             }
-            @media($sm-991){
-                width: calc(100%/2 - 0px);
+            @media ($sm-991) {
+                width: calc(100% / 2 - 0px);
                 padding: 12px;
             }
-            @media($sm-579){
+            @media ($sm-579) {
                 width: 100%;
             }
-            .content-wrap{padding:28px 35px 28px 24px; border: 1px solid #C2DAE8; border-radius: 20px; display: flex; align-items: center; justify-content: start; position: relative;
-                .img{ width: 35px;}
-                span{ font-size: 14px; color: #0D295B; font-weight: 500; padding-left: 15px; flex: 1; word-break: break-all;}
-                .action-wrap{position: absolute; inset:auto 20px auto auto; margin: auto;}
+            .content-wrap {
+                padding: 28px 35px 28px 24px;
+                border: 1px solid #c2dae8;
+                border-radius: 20px;
+                display: flex;
+                align-items: center;
+                justify-content: start;
+                position: relative;
+                .img {
+                    width: 35px;
+                }
+                span {
+                    font-size: 14px;
+                    color: #0d295b;
+                    font-weight: 500;
+                    padding-left: 15px;
+                    flex: 1;
+                    word-break: break-all;
+                    cursor: pointer;
+                }
+                .dropdown-menu {
+                    position: absolute;
+                    right: 0;
+                    top: 30px;
+                    padding: 0;
+                    .dropdown-item {
+                        font-size: 12px;
+                        cursor: pointer;
+                        padding: 8px 10px;
+                        margin: 0;
+                        border-bottom: 1px solid #c2dae8;
+                    }
+                }
+                .action-wrap {
+                    position: absolute;
+                    inset: auto 20px auto auto;
+                    margin: auto;
+                }
             }
-            
         }
     }
 }

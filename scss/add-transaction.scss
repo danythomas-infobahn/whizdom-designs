@@ -3,6 +3,9 @@
 .transaction-modal {
     .modal-dialog {
         max-width: 1165px;
+        @media ($sm-1199) { max-width: 960px;}
+        @media ($sm-991) { max-width: 740px;}
+        @media ($sm-767) { max-width: 95%;}
         .modal-header {
             padding-bottom: 51px;
             border: none;

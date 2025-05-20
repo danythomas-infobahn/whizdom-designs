@@ -483,6 +483,16 @@
             //min-width: 1380px;
         }
     }
+    tbody{
+        tr{
+            &:nth-child(2){
+                td{
+                    &:first-child{border-radius: 11px 0 0 0;}
+                    &:last-child{border-radius: 0 11px 0 0;}
+                }
+            }
+        }
+    }
     &.transctn-tabl {
         > table {
             //min-width: 100%;
@@ -930,16 +940,16 @@
     display: inline-block;
     position: absolute;
     right: -50px;
-    width: 1070px;
+    width: 920px;
     top: 55px;
     z-index: 9;
     @media ($sm-1679) {
         right: -35px;
-        width: 990px;
+        width: 830px;
     }
     @media ($sm-1441) {
         right: -35px;
-        width: 950px;
+        width: 790px;
     }
     @media ($sm-1199) {
         right: -15px;
@@ -997,6 +1007,7 @@
     //         right: 30px;
     //     }
     //   }
+    .filter-btn-wrap{ gap: 10px;}
 }
 .filter-container {
     display: flex;
@@ -1078,6 +1089,7 @@
             width: 100%;
             flex-grow: 1;
         }
+        .form-control{overflow: hidden; white-space: nowrap;}
     }
     select:focus,
     input[type="date"]:focus {
@@ -1144,7 +1156,7 @@
         .welcome-bg {
             height: 220px;
             border-radius: 25px;
-            background: #0b224b url(../img/welcome-pattern.svg) no-repeat top right / cover;
+            background: #0b224b url(/img/welcome-pattern.svg) no-repeat top right / cover;
             display: flex;
             align-items: center;
             position: relative;

@@ -5,8 +5,8 @@
     height: 100vh;
     border-radius: 0 30px 30px 0;
     padding: 20px 20px 40px 20px;
-    position: relative;
-    overflow: hidden;
+    position: relative !important;
+    //overflow: hidden;
     z-index: 9;
     @media ($sm-1679) {
         width: 260px;
@@ -18,7 +18,7 @@
         width: 0px;
         padding: 0;
         overflow: hidden;
-        position: absolute;
+        position: absolute !important;
         left: 0;
         top: 79px;
         bottom: 0; border-radius: 0px;
@@ -39,7 +39,7 @@
         justify-content: center;
         border: none;
         outline: none;
-        position: absolute;
+        position: absolute !important;
         top: 26px;
         right: 10px;
         display: none;
@@ -167,13 +167,14 @@
                     }
                 }
                 &.dropdown {
-                    position: relative;
+                    position: inherit;
                     cursor: pointer;
+                    >span{position: relative;
                     &:before {
                         position: absolute;
                         right: 7px;
                         top: 18px;
-                        background: url(../img/arrow.svg) no-repeat;
+                        background: url(/img/arrow.svg) no-repeat;
                         background-size: 100% auto;
                         width: 16px;
                         height: 10px;
@@ -183,6 +184,8 @@
                             width: 12px;
                         }
                     }
+                    }
+                    
                     &.open {
                         &:before {
                             transform: rotate(180deg);

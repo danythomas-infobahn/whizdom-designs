@@ -2307,6 +2307,15 @@
 }
 
 .edit-acd-year-modal {
+    .popup-wrap {
+        overflow: auto;
+        scrollbar-color: #7697c1 #0d295b;
+        scrollbar-width: thin;
+        max-height: calc(100vh - 70px);
+    }
+    .modal-body {
+        padding: 0;
+    }
     .modal-dialog {
         @media ($sm-991) {
             max-width: 740px;
@@ -4083,6 +4092,68 @@ h2.react-datepicker__current-month {
     }
 }
 
-.multiple-select{
-    &::after{display: none;}
+.multiple-select {
+    &::after {
+        display: none;
+    }
+}
+.react-select__menu-notice {
+    font-size: 12px;
+    padding: 10px 10px;
+}
+.field-wrap small {
+    font-size: 12px;
+}
+.text-danger {
+    padding: 0;
+    margin: 0;
+    font-size: 12px;
+}
+.modal-backdrop {
+    z-index: 9999 !important;
+}
+.popup-modal-wrap {
+    z-index: 9999 !important;
+}
+.react-select__option--is-selected {
+    background: #e8e6fe !important;
+}
+.react-datepicker__navigation--years-upcoming {
+    position: relative;
+    &:after {
+        border-color: rgba(30, 70, 144, 0.4);
+        border-style: solid;
+        border-width: 3px 3px 0 0;
+        content: "";
+        display: block;
+        height: 9px;
+        position: absolute;
+        top: 6px;
+        width: 9px;
+        bottom: 0;
+        margin: auto;
+        transform: rotate(-45deg);
+        right: 0;
+        left: 0;
+    }
+}
+.react-datepicker__navigation--years-previous {
+    position: relative;
+    top: 0 !important;
+    &:after {
+        border-color: rgba(30, 70, 144, 0.4);
+        border-style: solid;
+        border-width: 3px 3px 0 0;
+        content: "";
+        display: block;
+        height: 9px;
+        position: absolute;
+        top: 0;
+        width: 9px;
+        bottom: 0;
+        margin: auto;
+        transform: rotate(135deg);
+        right: 0;
+        left: 0;
+    }
 }

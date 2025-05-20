@@ -1,17 +1,17 @@
 @import "partials";
 .user-management-table {
-    height: calc(100vh - 380px);
+    height: calc(100vh - 380px) !important;
     @media ($sm-1679) {
-        height: calc(100vh - 360px);
+        height: calc(100vh - 360px) !important;
     }
     @media ($sm-1481) {
-        height: calc(100vh - 355px);
+        height: calc(100vh - 355px) !important;
     }
     @media ($sm-991) {
-        height: calc(100vh - 400px);
+        height: calc(100vh - 400px) !important;
     }
     @media ($sm-767) {
-        height: auto;
+        height: auto !important;
         max-height: inherit;
     }
 }
@@ -282,4 +282,7 @@
             }
         }
     }
+}
+.table-scroll-wrap .content-listing-wrap{height: calc(100vh - 365px);
+    @media ($sm-767) { height: auto;}
 }
