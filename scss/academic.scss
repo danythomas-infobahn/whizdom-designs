@@ -37,7 +37,9 @@
         height: 55px;
         width: 215px;
         background-color: transparent;
-        border: none; box-shadow: none; outline: 0;
+        border: none;
+        box-shadow: none;
+        outline: 0;
         @media ($sm-1679) {
             height: 50px;
             width: 170px;
@@ -67,11 +69,15 @@
     }
 }
 .grades-wrapper {
-    padding: 90px 70px 40px;
-    @media ($sm-1679) { padding: 30px;}
+    padding: 60px 80px 40px 80px;
+    @media ($sm-1679) {
+        padding: 30px;
+    }
     .grades-col {
         margin-bottom: 30px;
-        @media ($sm-1679) { margin-bottom: 20px;}
+        @media ($sm-1679) {
+            margin-bottom: 20px;
+        }
     }
     .grades-card {
         align-items: center;
@@ -79,27 +85,53 @@
         border-radius: 20px;
         height: 100%;
         width: 100%;
-        padding: 25px;
-        @media ($sm-1679) { padding: 20px 15px;}
-         @media ($sm-991) { padding: 15px 10px; border-radius: 10px;}
+        padding: 15px;
+        @media ($sm-1679) {
+            padding: 12px;
+        }
+        @media ($sm-1199) {
+            border-radius: 10px;
+        }
+        @media ($sm-991) {
+            padding: 10px;
+        }
         .icon {
             margin-right: 15px;
             flex-shrink: 0;
-            width: 35px;
-            height: 35px;
-            border-radius: 50%;
-            display: inline-flex;
+            width: 55px;
+            //height: 35px;
+            //border-radius: 50%;
+            //display: inline-flex;
             align-items: center;
             justify-content: center;
-            background-color: #d6e5ff;
-            @media ($sm-1679) { width: 30px; height: 30px;}
-            @media ($sm-991) { width: 26px; height: 26px;}
+            //background-color: #d6e5ff;
+            @media ($sm-1679) {
+                width: 50px;
+            }
+            @media ($sm-1199) {
+                width: 40px;
+            }
+            @media ($sm-991) {
+                width: 30px;
+                margin-right: 10px;
+            }
+            //@media ($sm-991) { width: 26px; height: 26px;}
+            img {
+                max-width: 100%;
+            }
         }
         .grd-label {
             font-weight: 500;
             color: #0d295b;
             font-size: 14px;
-             @media ($sm-991) { font-size: 13px;}
+            word-break: break-all;
+            line-height: 1.2;
+            @media ($sm-1679) {
+                font-size: 13px;
+            }
+            @media ($sm-991) {
+                font-size: 12px;
+            }
         }
     }
 }
@@ -283,6 +315,9 @@
         }
     }
 }
-.table-scroll-wrap .content-listing-wrap{height: calc(100vh - 365px);
-    @media ($sm-767) { height: auto;}
+.table-scroll-wrap .content-listing-wrap {
+    height: calc(100vh - 365px);
+    @media ($sm-767) {
+        height: auto;
+    }
 }

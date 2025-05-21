@@ -2776,15 +2776,21 @@
     margin-top: 10px;
   }
 }
-@media (max-width: 479px) {
+@media (max-width: 579px) {
   .edit-acd-year-modal .grade-list-cover .grade-list-block-outer .grade-list-tab-cover .top-wrapper .inp-right-block {
     flex-direction: column;
     gap: 10px;
     align-items: start;
+    width: 100%;
+  }
+}
+@media (max-width: 579px) {
+  .edit-acd-year-modal .grade-list-cover .grade-list-block-outer .grade-list-tab-cover .top-wrapper .inp-right-block .field-wrap {
+    width: 100%;
   }
 }
 .edit-acd-year-modal .grade-list-cover .grade-list-block-outer .grade-list-tab-cover .top-wrapper .input-group-fee {
-  max-width: 170px;
+  max-width: 190px;
   margin-right: 10px;
 }
 .edit-acd-year-modal .grade-list-cover .grade-list-block-outer .grade-list-tab-cover .top-wrapper .input-group-fee input {

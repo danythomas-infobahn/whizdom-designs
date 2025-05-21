@@ -10,26 +10,26 @@
 /*** laptop with HiDPI (High Dots Per Inch) resolution ***/
 /*** WSXGA (Wide Super Extended Graphics Array) resolution ***/
 .user-management-table {
-  height: calc(100vh - 380px);
+  height: calc(100vh - 380px) !important;
 }
 @media (max-width: 1679px) {
   .user-management-table {
-    height: calc(100vh - 360px);
+    height: calc(100vh - 360px) !important;
   }
 }
 @media (max-width: 1480px) {
   .user-management-table {
-    height: calc(100vh - 355px);
+    height: calc(100vh - 355px) !important;
   }
 }
 @media (max-width: 991px) {
   .user-management-table {
-    height: calc(100vh - 400px);
+    height: calc(100vh - 400px) !important;
   }
 }
 @media (max-width: 767px) {
   .user-management-table {
-    height: auto;
+    height: auto !important;
     max-height: inherit;
   }
 }
@@ -100,7 +100,7 @@
 }
 
 .grades-wrapper {
-  padding: 90px 70px 40px;
+  padding: 60px 80px 40px 80px;
 }
 @media (max-width: 1679px) {
   .grades-wrapper {
@@ -121,50 +121,64 @@
   border-radius: 20px;
   height: 100%;
   width: 100%;
-  padding: 25px;
+  padding: 15px;
 }
 @media (max-width: 1679px) {
   .grades-wrapper .grades-card {
-    padding: 20px 15px;
+    padding: 12px;
+  }
+}
+@media (max-width: 1199px) {
+  .grades-wrapper .grades-card {
+    border-radius: 10px;
   }
 }
 @media (max-width: 991px) {
   .grades-wrapper .grades-card {
-    padding: 15px 10px;
-    border-radius: 10px;
+    padding: 10px;
   }
 }
 .grades-wrapper .grades-card .icon {
   margin-right: 15px;
   flex-shrink: 0;
-  width: 35px;
-  height: 35px;
-  border-radius: 50%;
-  display: inline-flex;
+  width: 55px;
   align-items: center;
   justify-content: center;
-  background-color: #d6e5ff;
 }
 @media (max-width: 1679px) {
   .grades-wrapper .grades-card .icon {
-    width: 30px;
-    height: 30px;
+    width: 50px;
+  }
+}
+@media (max-width: 1199px) {
+  .grades-wrapper .grades-card .icon {
+    width: 40px;
   }
 }
 @media (max-width: 991px) {
   .grades-wrapper .grades-card .icon {
-    width: 26px;
-    height: 26px;
+    width: 30px;
+    margin-right: 10px;
   }
+}
+.grades-wrapper .grades-card .icon img {
+  max-width: 100%;
 }
 .grades-wrapper .grades-card .grd-label {
   font-weight: 500;
   color: #0d295b;
   font-size: 14px;
+  word-break: break-all;
+  line-height: 1.2;
+}
+@media (max-width: 1679px) {
+  .grades-wrapper .grades-card .grd-label {
+    font-size: 13px;
+  }
 }
 @media (max-width: 991px) {
   .grades-wrapper .grades-card .grd-label {
-    font-size: 13px;
+    font-size: 12px;
   }
 }
 
@@ -339,8 +353,7 @@
   width: 35px;
   height: 35px;
   border-radius: 50%;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   border: solid 3px #fff;
 }
 @media (max-width: 1679px) {
@@ -383,3 +396,14 @@
     font-size: 12px;
   }
 }
+
+.table-scroll-wrap .content-listing-wrap {
+  height: calc(100vh - 365px);
+}
+@media (max-width: 767px) {
+  .table-scroll-wrap .content-listing-wrap {
+    height: auto;
+  }
+}
+
+/*# sourceMappingURL=academic.css.map */

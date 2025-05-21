@@ -54,7 +54,7 @@
   border-radius: 20px;
 }
 .common-modal .title {
-  color: #0D295B;
+  color: #0d295b;
   font-weight: 700;
   font-size: 23px;
   line-height: 100%;
@@ -92,17 +92,17 @@
 .common-modal .btn-close img {
   width: 100%;
   height: 100%;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
 }
 .common-modal .btn-close:focus {
   box-shadow: none !important;
 }
-.common-modal .form-control, .common-modal .form-select {
+.common-modal .form-control,
+.common-modal .form-select {
   height: 52px;
   display: flex;
   align-items: center;
-  border: 1px solid #E8E6FE;
+  border: 1px solid #e8e6fe;
   font-family: Inter;
   font-weight: 400;
   font-size: 14px;
@@ -110,29 +110,30 @@
   letter-spacing: 0%;
   border-radius: 30px;
   width: 100%;
-  color: #0C234C;
+  color: #0c234c;
   margin-bottom: 20px;
 }
-.common-modal .form-control::-moz-placeholder, .common-modal .form-select::-moz-placeholder {
-  color: #0C234C;
-}
-.common-modal .form-control::placeholder, .common-modal .form-select::placeholder {
-  color: #0C234C;
+.common-modal .form-control::placeholder,
+.common-modal .form-select::placeholder {
+  color: #0c234c;
 }
 @media (max-width: 1679px) {
-  .common-modal .form-control, .common-modal .form-select {
+  .common-modal .form-control,
+  .common-modal .form-select {
     font-size: 13px;
     height: 48px;
   }
 }
 @media (max-width: 1480px) {
-  .common-modal .form-control, .common-modal .form-select {
+  .common-modal .form-control,
+  .common-modal .form-select {
     font-size: 12px;
     height: 42px;
   }
 }
 @media (max-width: 767px) {
-  .common-modal .form-control, .common-modal .form-select {
+  .common-modal .form-control,
+  .common-modal .form-select {
     margin-bottom: 15px;
   }
 }
@@ -141,7 +142,9 @@
   font-size: 14px;
   line-height: 100%;
   letter-spacing: 0%;
-  color: #4F4D5F;
+  color: #4f4d5f;
+  display: flex;
+  width: 100%;
 }
 @media (max-width: 1679px) {
   .common-modal .form-label {
@@ -152,6 +155,16 @@
   .common-modal .form-label {
     font-size: 12px;
   }
+}
+.common-modal .form-label span img {
+  margin-right: 5px;
+}
+.common-modal .form-label .info {
+  margin-left: auto;
+  width: 19px;
+}
+.common-modal .form-label .info img {
+  max-width: 100%;
 }
 .common-modal .modal-footer {
   justify-content: end;
@@ -172,8 +185,8 @@
   font-size: 13px;
   line-height: 100%;
   letter-spacing: 0%;
-  border: 1px solid #9C98B7;
-  color: #4F4D5F;
+  border: 1px solid #9c98b7;
+  color: #4f4d5f;
 }
 @media (max-width: 579px) {
   .common-modal .modal-footer .btn {
@@ -182,9 +195,9 @@
   }
 }
 .common-modal .modal-footer .btn.save-btn {
-  background-color: #BC2036;
-  color: #FFFFFF;
-  border: 1px solid #BC2036;
+  background-color: #bc2036;
+  color: #ffffff;
+  border: 1px solid #bc2036;
 }
 
 .template-modal .modal-dialog {
@@ -199,7 +212,7 @@
 }
 .template-modal .modal-dialog .resume-area {
   height: 100%;
-  border: 1px solid #E8E6FE;
+  border: 1px solid #e8e6fe;
   border-radius: 13px;
   padding: 20px;
 }
@@ -219,7 +232,7 @@
 }
 .form-edit-modal .modal-dialog .form-sec {
   box-shadow: 0px 4px 10px 0px rgba(0, 0, 0, 0.0509803922);
-  border: 1px solid #D7D7D7;
+  border: 1px solid #d7d7d7;
   border-radius: 20px;
   padding: 40px 20px;
   margin-bottom: 20px;
@@ -238,7 +251,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background-color: #BB1F36;
+  background-color: #bb1f36;
   color: #fff;
   font-family: "Raleway", sans-serif;
   font-weight: 500;
@@ -249,7 +262,7 @@
   text-align: center;
 }
 .form-edit-modal .modal-dialog .dropdown .dropdown-menu {
-  border: 1px solid #E5E5FA;
+  border: 1px solid #e5e5fa;
   box-shadow: 0px 4px 44px 0px rgba(0, 0, 0, 0.0705882353);
 }
 .form-edit-modal .modal-dialog .dropdown .dropdown-menu li {
@@ -268,14 +281,14 @@
 .form-edit-modal .modal-dialog .dropdown .dropdown-menu li a:hover {
   background: linear-gradient(90deg, rgba(187, 31, 54, 0.19) 0%, rgba(187, 31, 54, 0.057) 100%);
   border-radius: 10px;
-  color: #BC2036;
+  color: #bc2036;
 }
 .form-edit-modal .modal-dialog .subtitle {
   font-family: "Raleway", sans-serif;
   font-weight: 600;
   font-size: 21px;
   line-height: 100%;
-  color: #0D295B;
+  color: #0d295b;
   padding-top: 16px;
   letter-spacing: 0%;
   padding-bottom: 45px;
@@ -311,8 +324,7 @@
   }
 }
 .form-edit-modal .modal-dialog .form-inner-sec .left-sec img {
-  -o-object-fit: contain;
-     object-fit: contain;
+  object-fit: contain;
 }
 .form-edit-modal .modal-dialog .form-inner-sec .edit-sec {
   flex: 1;
@@ -324,6 +336,108 @@
     flex-wrap: wrap;
   }
 }
+.form-edit-modal .modal-dialog .form-inner-sec .edit-sec .pay-online-wrap {
+  margin: 0;
+  padding: 10px 0;
+  display: flex;
+  align-items: center;
+}
+.form-edit-modal .modal-dialog .form-inner-sec .edit-sec .pay-online-wrap .select-bg {
+  width: 35px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 7px;
+  background: #fff;
+  margin-right: 10px;
+}
+@media (max-width: 1679px) {
+  .form-edit-modal .modal-dialog .form-inner-sec .edit-sec .pay-online-wrap .select-bg {
+    width: 30px;
+    height: 30px;
+    margin-right: 5px;
+  }
+}
+@media (max-width: 991px) {
+  .form-edit-modal .modal-dialog .form-inner-sec .edit-sec .pay-online-wrap .select-bg {
+    width: 25px;
+    height: 25px;
+  }
+}
+.form-edit-modal .modal-dialog .form-inner-sec .edit-sec .pay-online-wrap .select-bg .form-check-input {
+  margin: 0;
+  padding: 0;
+}
+.form-edit-modal .modal-dialog .form-inner-sec .edit-sec .pay-online-wrap .form-check-label {
+  color: #4F4D5F;
+  font-size: 14px;
+  flex: 1;
+}
+@media (max-width: 1679px) {
+  .form-edit-modal .modal-dialog .form-inner-sec .edit-sec .pay-online-wrap .form-check-label {
+    font-size: 13px;
+  }
+}
+@media (max-width: 991px) {
+  .form-edit-modal .modal-dialog .form-inner-sec .edit-sec .pay-online-wrap .form-check-label {
+    font-size: 12px;
+  }
+}
+.form-edit-modal .modal-dialog .form-inner-sec .edit-sec .radio-wrap {
+  display: flex;
+  gap: 10px;
+  padding: 10px 0;
+  margin: 0;
+}
+.form-edit-modal .modal-dialog .form-inner-sec .edit-sec .radio-wrap .form-check {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+}
+.form-edit-modal .modal-dialog .form-inner-sec .edit-sec .radio-wrap .form-check .select-bg {
+  width: 35px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 7px;
+  background: #fff;
+  margin-right: 10px;
+}
+@media (max-width: 1679px) {
+  .form-edit-modal .modal-dialog .form-inner-sec .edit-sec .radio-wrap .form-check .select-bg {
+    width: 30px;
+    height: 30px;
+    margin-right: 5px;
+  }
+}
+@media (max-width: 991px) {
+  .form-edit-modal .modal-dialog .form-inner-sec .edit-sec .radio-wrap .form-check .select-bg {
+    width: 25px;
+    height: 25px;
+  }
+}
+.form-edit-modal .modal-dialog .form-inner-sec .edit-sec .radio-wrap .form-check .select-bg .form-check-input {
+  margin: 0;
+  padding: 0;
+}
+.form-edit-modal .modal-dialog .form-inner-sec .edit-sec .radio-wrap .form-check .form-check-label {
+  color: #4F4D5F;
+  font-size: 14px;
+  flex: 1;
+}
+@media (max-width: 1679px) {
+  .form-edit-modal .modal-dialog .form-inner-sec .edit-sec .radio-wrap .form-check .form-check-label {
+    font-size: 13px;
+  }
+}
+@media (max-width: 991px) {
+  .form-edit-modal .modal-dialog .form-inner-sec .edit-sec .radio-wrap .form-check .form-check-label {
+    font-size: 12px;
+  }
+}
 .form-edit-modal .modal-dialog .form-inner-sec .edit-sec .form-check-label {
   color: #000000;
   font-weight: 400;
@@ -331,9 +445,25 @@
   line-height: 100%;
   letter-spacing: 0%;
 }
+@media (max-width: 1679px) {
+  .form-edit-modal .modal-dialog .form-inner-sec .edit-sec .form-check-label {
+    font-size: 13px;
+  }
+}
+@media (max-width: 991px) {
+  .form-edit-modal .modal-dialog .form-inner-sec .edit-sec .form-check-label {
+    font-size: 12px;
+  }
+}
 .form-edit-modal .modal-dialog .form-inner-sec .edit-sec .form-control {
   width: 100% !important;
   flex: 1;
+  outline: 0;
+  box-shadow: none;
+}
+.form-edit-modal .modal-dialog .form-inner-sec .edit-sec .form-check-input {
+  outline: 0;
+  box-shadow: none;
 }
 .form-edit-modal .modal-dialog .form-inner-sec .edit-sec .edit-up-rt .form-control {
   width: 273px !important;
@@ -386,18 +516,17 @@
 .form-edit-modal .modal-dialog .form-inner-sec .inner-sec .icons .ico {
   width: 33px;
   height: 33px;
-  background: #FFFFFF;
+  background: #ffffff;
   border-radius: 21px;
   display: flex;
   align-items: center;
   justify-content: center;
 }
 .form-edit-modal .modal-dialog .form-inner-sec .inner-sec .icons .ico img {
-  -o-object-fit: contain;
-     object-fit: contain;
+  object-fit: contain;
 }
 .form-edit-modal .modal-dialog .form-inner-sec .upload-box {
-  border: 0.5px dashed #BC2036;
+  border: 0.5px dashed #bc2036;
   height: 96px;
   width: 559px;
   display: flex;
@@ -426,10 +555,10 @@
   margin-bottom: 10px;
 }
 .form-edit-modal .modal-dialog .form-inner-sec .upload-box .btn {
-  background: #FFE5E9;
+  background: #ffe5e9;
   width: 81px;
   height: 22px;
-  color: #BC2036;
+  color: #bc2036;
   font-weight: 500;
   font-size: 8px;
   line-height: 100%;
@@ -437,3 +566,18 @@
   text-align: center;
   text-transform: capitalize;
 }
+.form-edit-modal .modal-dialog .form-inner-sec.full-width .inner-sec {
+  justify-content: space-between;
+}
+@media (max-width: 479px) {
+  .form-edit-modal .modal-dialog .form-inner-sec.full-width .inner-sec {
+    flex-direction: column;
+  }
+}
+@media (max-width: 479px) {
+  .form-edit-modal .modal-dialog .form-inner-sec.full-width .inner-sec .icons {
+    margin-left: auto;
+  }
+}
+
+/*# sourceMappingURL=modal.css.map */
