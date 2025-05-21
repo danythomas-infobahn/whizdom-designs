@@ -21,9 +21,10 @@
         position: absolute !important;
         left: 0;
         top: 79px;
-        bottom: 0; border-radius: 0px;
+        bottom: 0;
+        border-radius: 0px;
     }
-    .sidebar-content{ 
+    .sidebar-content {
         @media ($sm-767) {
             padding: 20px 10px 0 10px;
         }
@@ -169,26 +170,29 @@
                 &.dropdown {
                     position: inherit;
                     cursor: pointer;
-                    >span{position: relative;
-                    &:before {
-                        position: absolute;
-                        right: 7px;
-                        top: 18px;
-                        background: url(/img/arrow.svg) no-repeat;
-                        background-size: 100% auto;
-                        width: 16px;
-                        height: 10px;
-                        content: "";
-                        pointer-events: none;
-                        @media ($sm-1679) {
-                            width: 12px;
+                    .link {
+                        position: relative;
+                        &:before {
+                            position: absolute;
+                            right: 7px;
+                            top: 18px;
+                            background: url(/img/arrow.svg) no-repeat;
+                            background-size: 100% auto;
+                            width: 16px;
+                            height: 10px;
+                            content: "";
+                            pointer-events: none;
+                            @media ($sm-1679) {
+                                width: 12px;
+                            }
                         }
                     }
-                    }
-                    
+
                     &.open {
-                        &:before {
-                            transform: rotate(180deg);
+                        .link {
+                            &:before {
+                                transform: rotate(180deg);
+                            }
                         }
                         // .sublist {
                         //     opacity: 1 !important;
@@ -226,10 +230,19 @@
                             pointer-events: none;
                         }
                         a {
+                            display: block;
                             color: rgba(255, 255, 255, 0.5);
+                            &:hover {
+                                color: #bb1f36;
+                            }
                         }
                     }
                 }
+            }
+        }
+        .react-tooltip {
+            @media ($sm-767) {
+                display: none !important;
             }
         }
     }
@@ -279,6 +292,32 @@
         .menu-wrap .listing li.dropdown:before {
             background-size: 10px;
         }
+        .menu-wrap {
+            .listing {
+                .dropdown.open {
+                    .react-tooltip {
+                        display: none !important;
+                    }
+                }
+                .sublist {
+                    position: absolute;
+                    padding: 0;
+                    left: 70px;
+                    background: #0b224b;
+                    width: 170px;
+                    margin: -40px 0 0 0;
+                    border-radius: 0 15px 15px 0;
+                    padding: 10px 0;
+                    @media ($sm-767) {
+                        position: inherit;
+                        width: 100%;
+                        border-radius: 0;
+                        margin: 0;
+                        padding: 0 0 0 30px;
+                    }
+                }
+            }
+        }
         .footer-sidebar {
             display: none;
             @media ($sm-767) {
@@ -291,7 +330,9 @@
 .menu-btn-block {
     margin: auto 0;
     margin-right: 20px;
-    @media ($sm-479) { margin-right: 10px;}
+    @media ($sm-479) {
+        margin-right: 10px;
+    }
     .side-menu-toggle {
         width: 32px;
         height: 40px;
@@ -359,7 +400,8 @@
     }
 }
 .nav-collapse {
-    .close {
+    .close,
+    .side-menu-toggle {
         span:nth-of-type(1) {
             transform-origin: bottom;
             transform: rotatez(45deg) translate(3px, 0px);

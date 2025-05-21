@@ -43,3 +43,23 @@
 .table-wrap.user-management-table td .action-wrap {
   justify-content: start;
 }
+
+.filter-wrapper {
+  max-width: 620px;
+}
+
+.filter-container .filter-group {
+  max-width: 48% !important;
+}
+@media (max-width: 767px) {
+  .filter-container .filter-group {
+    max-width: 100% !important;
+  }
+}
+.filter-container .filter-group .form-control {
+  box-shadow: none;
+  text-align: left;
+  outline: 0;
+}
+
+/*# sourceMappingURL=user-management.css.map */
