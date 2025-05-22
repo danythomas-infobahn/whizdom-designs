@@ -121,11 +121,12 @@
   border-radius: 20px;
   height: 100%;
   width: 100%;
-  padding: 15px;
+  padding: 15px 35px 15px 15px;
+  position: relative;
 }
 @media (max-width: 1679px) {
   .grades-wrapper .grades-card {
-    padding: 12px;
+    padding: 12px 35px 12px 12px;
   }
 }
 @media (max-width: 1199px) {
@@ -135,7 +136,7 @@
 }
 @media (max-width: 991px) {
   .grades-wrapper .grades-card {
-    padding: 10px;
+    padding: 10px 35px 10px 10px;
   }
 }
 .grades-wrapper .grades-card .icon {
@@ -180,6 +181,31 @@
   .grades-wrapper .grades-card .grd-label {
     font-size: 12px;
   }
+}
+.grades-wrapper .grades-card .action-wrap {
+  position: absolute;
+  inset: auto 20px auto auto;
+  margin: auto;
+}
+.grades-wrapper .grades-card .action-wrap .img {
+  width: 3px;
+}
+.grades-wrapper .grades-card .action-wrap .dropdown-btn {
+  border: 0;
+  outline: 0;
+  padding: 0;
+  margin: 0;
+}
+.grades-wrapper .grades-card .action-wrap .dropdown-btn:after {
+  display: none;
+}
+.grades-wrapper .grades-card .action-wrap .dropdown-menu {
+  margin: 0;
+  padding: 0;
+}
+.grades-wrapper .grades-card .action-wrap .dropdown-menu .dropdown-item {
+  padding: 7px 10px;
+  font-size: 14px;
 }
 
 .years-wrapper {
