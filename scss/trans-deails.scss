@@ -8,10 +8,19 @@
 }
 .transaction-det-wrap {
     height: calc(100vh - 220px);
-    @media ($sm-1481) {height: calc(100vh - 200px);}
-    @media ($sm-1199) {height: calc(100vh - 230px);}
-    @media ($sm-991) {height: calc(100vh - 300px);}
-    @media ($sm-767) { height: auto; max-height: none;}
+    @media ($sm-1481) {
+        height: calc(100vh - 200px);
+    }
+    @media ($sm-1199) {
+        height: calc(100vh - 230px);
+    }
+    @media ($sm-991) {
+        height: calc(100vh - 300px);
+    }
+    @media ($sm-767) {
+        height: auto;
+        max-height: none;
+    }
     background-color: transparent;
     .trans-det-wrapper {
         padding-bottom: 10px;

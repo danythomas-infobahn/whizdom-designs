@@ -403,7 +403,7 @@
   background-size: 12px;
   background-image: url("../img/chk-red.svg");
 }
-.popup-wrap .field-wrap .select-wrap select {
+.popup-wrap .field-wrap .select-wrap select, .popup-wrap .field-wrap .select-wrap .css-b62m3t-container {
   font-size: 14px;
   background-color: #fff;
   border: 1px solid #e8e6fe;
@@ -416,14 +416,14 @@
   color: #0c234c;
 }
 @media (max-width: 1679px) {
-  .popup-wrap .field-wrap .select-wrap select {
+  .popup-wrap .field-wrap .select-wrap select, .popup-wrap .field-wrap .select-wrap .css-b62m3t-container {
     font-size: 12px;
     height: 48px;
     padding: 8px 30px 8px 15px;
   }
 }
 @media (max-width: 479px) {
-  .popup-wrap .field-wrap .select-wrap select {
+  .popup-wrap .field-wrap .select-wrap select, .popup-wrap .field-wrap .select-wrap .css-b62m3t-container {
     height: 42px;
   }
 }
@@ -1507,7 +1507,7 @@
 .student-popup-wrap .right-box-wrap .content-wrap .in-parent-wrap .tag-name-wrap {
   display: flex;
   align-items: center;
-  border: 1px solid #E8E6FE;
+  border: 1px solid #e8e6fe;
   height: 29px;
   padding: 3px 8px;
   border-radius: 30px;
@@ -1529,7 +1529,7 @@
 }
 .student-popup-wrap .right-box-wrap .content-wrap .in-parent-wrap .tag-name-wrap .tag-name {
   font-size: 10px;
-  color: #3159A0;
+  color: #3159a0;
 }
 .student-popup-wrap .right-box-wrap .content-wrap .in-parent-wrap .tag-name-wrap .tag-close {
   height: 5px;
@@ -3682,6 +3682,7 @@
   color: rgba(13, 41, 91, 0.5);
   font-size: 16px;
   margin: 0;
+  word-break: break-all;
 }
 @media (max-width: 1679px) {
   .confirm-modal .confirm-data p {
@@ -3915,14 +3916,14 @@
 }
 .react-datepicker-wrapper:after {
   position: absolute;
-  right: 20px;
+  right: 30px;
   top: 0;
   margin: auto;
   bottom: 0;
   content: "";
   background: url(/img/datepicker.svg) no-repeat center/cover;
-  width: 20px;
-  height: 20px;
+  width: 13px;
+  height: 13px;
   opacity: 0.5;
   pointer-events: none;
 }
@@ -4656,6 +4657,10 @@ h2.react-datepicker__current-month {
   transform: rotate(135deg);
   right: 0;
   left: 0;
+}
+
+.react-select__menu-portal {
+  z-index: 9999999 !important;
 }
 
 /*# sourceMappingURL=popup.css.map */

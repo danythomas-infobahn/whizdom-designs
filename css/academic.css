@@ -325,6 +325,9 @@
   padding: 0;
   border: none;
 }
+.years-col .years-card .card-title-block .right-block .cntrl-btn + .cntrl-btn {
+  margin-left: 5px;
+}
 .years-col .years-card .card-title-block .right-block .dropdown-menu {
   border-color: #c2dae8;
   border-radius: 12px;

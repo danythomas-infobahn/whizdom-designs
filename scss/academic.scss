@@ -17,22 +17,22 @@
         height: auto !important;
         max-height: inherit;
     }
-    &.role-manage-table{
+    &.role-manage-table {
         height: calc(100vh - 290px) !important;
 
-    @media ($sm-1481) {
-        height: calc(100vh - 285px) !important;
-    }
-    @media ($sm-1199) {
-        height: calc(100vh - 275px) !important;
-    }
-    @media ($sm-991) {
-        height: calc(100vh - 340px) !important;
-    }
-    @media ($sm-767) {
-        height: auto !important;
-        max-height: inherit;
-    }
+        @media ($sm-1481) {
+            height: calc(100vh - 285px) !important;
+        }
+        @media ($sm-1199) {
+            height: calc(100vh - 275px) !important;
+        }
+        @media ($sm-991) {
+            height: calc(100vh - 340px) !important;
+        }
+        @media ($sm-767) {
+            height: auto !important;
+            max-height: inherit;
+        }
     }
 }
 .sec-tab-btn-cover {
@@ -252,6 +252,7 @@
                     height: 33px;
                     padding: 0;
                     border: none;
+                    &+.cntrl-btn{margin-left: 5px;}
                 }
                 .dropdown-menu {
                     border-color: #c2dae8;

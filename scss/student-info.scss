@@ -1,6 +1,5 @@
 @import "partials";
 
-
 .header-white-wrap {
     &.student-info {
         .button-wrap {
@@ -64,7 +63,9 @@
                     height: calc(100vh - 295px);
                 }
                 //height: calc(100vh - 265px);
-                @media ($sm-767) { height: auto;}
+                @media ($sm-767) {
+                    height: auto;
+                }
                 @media ($sm-479) {
                     height: auto;
                     width: 100%;
@@ -84,7 +85,9 @@
                     @media ($sm-1199) {
                         height: calc(100vh - 275px);
                     }
-                    @media ($sm-767) { height: auto;}
+                    @media ($sm-767) {
+                        height: auto;
+                    }
                 }
                 .donation-plan-ftl-wrp {
                     overflow-y: auto;
@@ -97,7 +100,9 @@
                     @media ($sm-1199) {
                         height: calc(100vh - 265px);
                     }
-                    @media ($sm-767) { height: auto;}
+                    @media ($sm-767) {
+                        height: auto;
+                    }
                     .student-accordian {
                         .custom-item {
                             background-color: #fff;
@@ -111,7 +116,10 @@
                                             padding-right: 10px;
                                             max-width: 220px;
                                             width: 100%;
-                                            @media ($sm-1199) { height: auto; max-width: 100%;}
+                                            @media ($sm-1199) {
+                                                height: auto;
+                                                max-width: 100%;
+                                            }
                                         }
                                         .field-wrap {
                                             &.auto {
@@ -149,13 +157,18 @@
                             margin-right: 10px;
                             max-width: 250px;
                         }
-                        @media ($sm-991) {flex-direction: column; gap: 10px;}
+                        @media ($sm-991) {
+                            flex-direction: column;
+                            gap: 10px;
+                        }
                         .input-group {
                             margin-right: 0;
                             @media ($sm-1679) {
                                 max-width: 120px;
                             }
-                            @media ($sm-991) { margin-left: 0;}
+                            @media ($sm-991) {
+                                margin-left: 0;
+                            }
                             .input-group-text {
                                 background-color: #edf2fa;
                                 padding: 15px;
@@ -367,24 +380,23 @@
     }
 }
 
-.salutation-scroll-wrap{
-
+.salutation-scroll-wrap {
     overflow-y: auto;
     scrollbar-color: #7697c1 #fff;
     scrollbar-width: thin;
-
-
 }
 .salutations-content-wrap {
     display: flex;
     gap: 10px;
 
     @media ($sm-1481) {
-            width: 810px;
-        }
-        @media ($sm-767) {
-            width: auto; flex-direction: column; width: 100%;
-        }
+        width: 810px;
+    }
+    @media ($sm-767) {
+        width: auto;
+        flex-direction: column;
+        width: 100%;
+    }
     .box-wrap {
         background: #d5dff1;
         border-radius: 8px;
@@ -392,7 +404,9 @@
         width: 25%;
         padding: 14px 18px;
         position: relative;
-        @media ($sm-767) {width: 100%;}
+        @media ($sm-767) {
+            width: 100%;
+        }
         .label-name {
             font-size: 14px;
             color: #1e4690;
@@ -405,7 +419,9 @@
             color: #1e4690;
             font-weight: 500;
             line-height: 1;
-            @media (max-width: 1899px) { font-size: 13px;}
+            @media (max-width: 1899px) {
+                font-size: 13px;
+            }
         }
     }
 }
