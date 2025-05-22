@@ -2937,11 +2937,23 @@
 }
 
 .academic-upggrade-modal {
-    .modal-content {
+    .modal-dialog {
+        max-width: 1140px;
+        @media ($sm-1679) {
+            max-width: 970px;
+        }
         @media ($sm-991) {
-            max-width: 730px;
+            max-width: 710px;
+        }
+        @media ($sm-767) {
+            max-width: 95%;
         }
     }
+    // .modal-content {
+    //     @media ($sm-991) {
+    //         max-width: 730px;
+    //     }
+    // }
     .modal-title-label {
         color: rgba($color: #0d295b, $alpha: 0.6);
         font-size: 14px;
@@ -2959,7 +2971,10 @@
             background-color: #f9fbff;
             border-radius: 20px;
             padding: 15px;
-            width: fit-content;
+            width: 100%;
+            @media ($sm-767) {
+                flex-wrap: wrap;
+            }
             @media ($sm-579) {
                 padding: 10px 10px;
             }
@@ -2984,15 +2999,57 @@
                 height: 42px;
                 width: 350px;
             }
+            @media ($sm-991) {
+                width: 280px;
+            }
             @media ($sm-579) {
-                width: 330px;
+                width: 310px;
             }
             @media ($sm-479) {
-                width: 180px;
+                width: 175px;
             }
             &::placeholder {
                 opacity: 1;
                 color: #b8cef5;
+            }
+        }
+        .select-wrap {
+            margin-left: auto; width: 100%; max-width: 410px;
+            @media ($sm-991) {
+                    max-width: 250px;
+                }
+                @media ($sm-767) {
+                    max-width: 280px;
+                }
+                @media ($sm-579) {
+                    max-width: 310px;
+                }
+                @media ($sm-479) {
+                    max-width: 175px;
+                }
+            @media ($sm-767) {
+                margin-left: 0;
+                padding-top: 15px;
+            }
+            select {
+                font-size: 14px;
+                background-color: #fff;
+                border: 1px solid #e8e6fe;
+                outline: 0;
+                box-shadow: none;
+                height: 52px;
+                border-radius: 30px;
+                width: 100%;
+                padding: 10px 30px 10px 20px;
+                box-shadow: 0px 4px 4px 0px #00000017;
+                
+                color: #0c234c;
+                @media ($sm-1679) {
+                    font-size: 12px;
+                    height: 42px;
+                    padding: 8px 30px 8px 15px;
+                }
+                
             }
         }
         .modal-filter {
@@ -3004,6 +3061,9 @@
                 display: inline-flex;
                 align-items: center;
                 justify-content: center;
+                outline: 0;
+                border: 0;
+                box-shadow: none;
                 @media ($sm-1679) {
                     height: 42px;
                 }
