@@ -65,6 +65,11 @@
     height: calc(100vh - 285px);
   }
 }
+@media (max-width: 1199px) {
+  .popup-page-wrap .student-popup-wrap .left-box-wrap .content-wrap {
+    height: calc(100vh - 295px);
+  }
+}
 @media (max-width: 767px) {
   .popup-page-wrap .student-popup-wrap .left-box-wrap .content-wrap {
     height: auto;
@@ -87,6 +92,11 @@
     height: calc(100vh - 265px);
   }
 }
+@media (max-width: 1199px) {
+  .popup-page-wrap .student-popup-wrap .right-box-wrap .content-wrap .form-wrap {
+    height: calc(100vh - 275px);
+  }
+}
 @media (max-width: 767px) {
   .popup-page-wrap .student-popup-wrap .right-box-wrap .content-wrap .form-wrap {
     height: auto;
@@ -101,6 +111,16 @@
 @media (max-width: 1679px) {
   .popup-page-wrap .student-popup-wrap .right-box-wrap .content-wrap .donation-plan-ftl-wrp {
     height: calc(100vh - 315px);
+  }
+}
+@media (max-width: 1199px) {
+  .popup-page-wrap .student-popup-wrap .right-box-wrap .content-wrap .donation-plan-ftl-wrp {
+    height: calc(100vh - 265px);
+  }
+}
+@media (max-width: 767px) {
+  .popup-page-wrap .student-popup-wrap .right-box-wrap .content-wrap .donation-plan-ftl-wrp {
+    height: auto;
   }
 }
 .popup-page-wrap .student-popup-wrap .right-box-wrap .content-wrap .donation-plan-ftl-wrp .student-accordian .custom-item {
@@ -439,3 +459,5 @@
     font-size: 13px;
   }
 }
+
+/*# sourceMappingURL=student-info.css.map */

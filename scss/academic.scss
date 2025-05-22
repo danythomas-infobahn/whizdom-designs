@@ -7,12 +7,32 @@
     @media ($sm-1481) {
         height: calc(100vh - 355px) !important;
     }
+    @media ($sm-1199) {
+        height: calc(100vh - 373px) !important;
+    }
     @media ($sm-991) {
         height: calc(100vh - 400px) !important;
     }
     @media ($sm-767) {
         height: auto !important;
         max-height: inherit;
+    }
+    &.role-manage-table{
+        height: calc(100vh - 290px) !important;
+
+    @media ($sm-1481) {
+        height: calc(100vh - 285px) !important;
+    }
+    @media ($sm-1199) {
+        height: calc(100vh - 275px) !important;
+    }
+    @media ($sm-991) {
+        height: calc(100vh - 340px) !important;
+    }
+    @media ($sm-767) {
+        height: auto !important;
+        max-height: inherit;
+    }
     }
 }
 .sec-tab-btn-cover {

@@ -22,6 +22,11 @@
     height: calc(100vh - 355px) !important;
   }
 }
+@media (max-width: 1199px) {
+  .user-management-table {
+    height: calc(100vh - 373px) !important;
+  }
+}
 @media (max-width: 991px) {
   .user-management-table {
     height: calc(100vh - 400px) !important;
@@ -29,6 +34,30 @@
 }
 @media (max-width: 767px) {
   .user-management-table {
+    height: auto !important;
+    max-height: inherit;
+  }
+}
+.user-management-table.role-manage-table {
+  height: calc(100vh - 290px) !important;
+}
+@media (max-width: 1480px) {
+  .user-management-table.role-manage-table {
+    height: calc(100vh - 285px) !important;
+  }
+}
+@media (max-width: 1199px) {
+  .user-management-table.role-manage-table {
+    height: calc(100vh - 275px) !important;
+  }
+}
+@media (max-width: 991px) {
+  .user-management-table.role-manage-table {
+    height: calc(100vh - 340px) !important;
+  }
+}
+@media (max-width: 767px) {
+  .user-management-table.role-manage-table {
     height: auto !important;
     max-height: inherit;
   }

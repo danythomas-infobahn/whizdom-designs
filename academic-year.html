@@ -22,6 +22,14 @@
                 <figure class="logo-wrap">
                     <img src="img/logo.svg" alt="">
                 </figure>
+                <!-- 
+                <button class="side-menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button> -->
+
+
                 <div class="menu-wrap">
                     <ul class="listing">
                         <li>
@@ -69,7 +77,7 @@
                                 <div class="icon"><img src="img/icon-6.svg" alt=""></div>
                                 <span>Forms</span>
                             </div>
-                            <ul class="sublist">
+                            <ul class="sublist" style="display: none;">
                                 <li><a href="#">Manage Forms</a></li>
                                 <li><a href="#">Manage Templates</a></li>
                             </ul>
@@ -79,7 +87,7 @@
                                 <div class="icon"><img src="img/icon-7.svg" alt=""></div>
                                 <span>Grade Management</span>
                             </div>
-                            <ul class="sublist">
+                            <ul class="sublist" style="display: none;">
                                 <li><a href="#">Grade Levels</a></li>
                                 <li><a href="#">Academic Years</a></li>
                                 <li><a href="#">Custom Charges</a></li>
@@ -90,7 +98,7 @@
                                 <div class="icon"><img src="img/icon-8.svg" alt=""></div>
                                 <span>Users</span>
                             </div>
-                            <ul class="sublist">
+                            <ul class="sublist" style="display: none;">
                                 <li><a href="#">Manage Users</a></li>
                                 <li><a href="#">User Roles</a></li>
                             </ul>
@@ -131,10 +139,15 @@
         </div>
         <div class="dash-content-wrap">
             <div class="dash-head-wrap">
-                <div class="search-wrap">
-                    <div class="input-wrap">
-                        <input type="text" class="txt" placeholder="Search">
+                <div class="search-menu-wrap d-flex">
+                    <div class="menu-btn-block">
+                        <button class="side-menu-toggle">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </button>
                     </div>
+
                 </div>
                 <div class="right-wrap">
                     <div class="alert-wrap">
@@ -173,11 +186,20 @@
                             <div class="num">156 Items</div>
                         </div>
                     </div>
+
+                    <div class="head-right-wrap">
+                        <div class="search-wrap">
+                            <div class="input-wrap">
+                                <input type="text" class="txt" placeholder="Search">
+                            </div>
+                        </div>
+
                     <div class="button-wrap">
                         <button class="btn btn-blue">
                             <div class="icon"><img src="img/add.svg" alt=""></div>
                             <span>Grade</span>
                         </button>
+                    </div>
                     </div>
                 </div>
                 <div class="table-wrap user-management-table">
@@ -513,28 +535,25 @@
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script>
-        document.addEventListener('DOMContentLoaded', function () {
-            const dropdowns = document.querySelectorAll('.menu-wrap .dropdown');
+        $(document).ready(function () {
+            $('.dropdown').click(function (e) {
+                e.preventDefault();
 
-            dropdowns.forEach(dropdown => {
-                const menuList = dropdown.querySelector('.menu-list');
+                // Close all other sublists
+                $('.dropdown').not(this).removeClass('open').children('.sublist').slideUp();
 
-                menuList.addEventListener('click', () => {
-                    // Close other open sublists
-                    dropdowns.forEach(otherDropdown => {
-                        if (otherDropdown !== dropdown) {
-                            otherDropdown.classList.remove('active-dropdown');
-                            otherDropdown.querySelector('.sublist').style.display = 'none';
-                        }
-                    });
-
-                    // Toggle current sublist
-                    const sublist = dropdown.querySelector('.sublist');
-                    const isOpen = sublist.style.display === 'block';
-                    sublist.style.display = isOpen ? 'none' : 'block';
-                    dropdown.classList.toggle('active-dropdown', !isOpen);
-                });
+                // Toggle the clicked one
+                $(this).toggleClass('open').children('.sublist').slideToggle();
             });
+        });
+
+        $('.side-menu-toggle').click(function () {
+            $(this).toggleClass('close');
+            $('.dashboard-wrap').toggleClass('nav-collapse');
+        });
+        $('.sidebar-wrap .menu-wrap .listing li.dropdown').click(function () {
+            $('.dashboard-wrap').removeClass('nav-collapse');
+
         });
     </script>
 </body>

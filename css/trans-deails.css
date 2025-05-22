@@ -19,6 +19,27 @@
   height: calc(100vh - 220px);
   background-color: transparent;
 }
+@media (max-width: 1480px) {
+  .transaction-det-wrap {
+    height: calc(100vh - 200px);
+  }
+}
+@media (max-width: 1199px) {
+  .transaction-det-wrap {
+    height: calc(100vh - 230px);
+  }
+}
+@media (max-width: 991px) {
+  .transaction-det-wrap {
+    height: calc(100vh - 300px);
+  }
+}
+@media (max-width: 767px) {
+  .transaction-det-wrap {
+    height: auto;
+    max-height: none;
+  }
+}
 .transaction-det-wrap .trans-det-wrapper {
   padding-bottom: 10px;
 }
@@ -356,3 +377,5 @@
     max-height: 130px;
   }
 }
+
+/*# sourceMappingURL=trans-deails.css.map */

@@ -60,6 +60,9 @@
                 @media ($sm-1679) {
                     height: calc(100vh - 285px);
                 }
+                @media ($sm-1199) {
+                    height: calc(100vh - 295px);
+                }
                 //height: calc(100vh - 265px);
                 @media ($sm-767) { height: auto;}
                 @media ($sm-479) {
@@ -78,6 +81,9 @@
                     @media ($sm-1679) {
                         height: calc(100vh - 265px);
                     }
+                    @media ($sm-1199) {
+                        height: calc(100vh - 275px);
+                    }
                     @media ($sm-767) { height: auto;}
                 }
                 .donation-plan-ftl-wrp {
@@ -88,6 +94,10 @@
                     @media ($sm-1679) {
                         height: calc(100vh - 315px);
                     }
+                    @media ($sm-1199) {
+                        height: calc(100vh - 265px);
+                    }
+                    @media ($sm-767) { height: auto;}
                     .student-accordian {
                         .custom-item {
                             background-color: #fff;

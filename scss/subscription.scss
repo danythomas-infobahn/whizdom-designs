@@ -4,7 +4,16 @@
     border-radius: 11px;
     padding: 25px;
     margin: 20px 0 0 0;
-
+    overflow-y: auto;
+    overflow-x: hidden;
+    scrollbar-color: #7697c1 #fff;
+    scrollbar-width: thin;
+    height: calc(100vh - 230px);
+    @media($sm-1679){height: calc(100vh - 220px);}
+    @media($sm-1481){height: calc(100vh - 210px);}
+    @media($sm-1199){height: calc(100vh - 230px);}
+    @media($sm-991){height: calc(100vh - 310px);}
+    @media($sm-767){height:auto; min-height: 250px;}
    .subscription-inner{
         .items{
             display: flex;

@@ -14,6 +14,37 @@
   border-radius: 11px;
   padding: 25px;
   margin: 20px 0 0 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-color: #7697c1 #fff;
+  scrollbar-width: thin;
+  height: calc(100vh - 230px);
+}
+@media (max-width: 1679px) {
+  .subscription-wrp {
+    height: calc(100vh - 220px);
+  }
+}
+@media (max-width: 1480px) {
+  .subscription-wrp {
+    height: calc(100vh - 210px);
+  }
+}
+@media (max-width: 1199px) {
+  .subscription-wrp {
+    height: calc(100vh - 230px);
+  }
+}
+@media (max-width: 991px) {
+  .subscription-wrp {
+    height: calc(100vh - 310px);
+  }
+}
+@media (max-width: 767px) {
+  .subscription-wrp {
+    height: auto;
+    min-height: 250px;
+  }
 }
 .subscription-wrp .subscription-inner .items {
   display: flex;
