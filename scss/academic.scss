@@ -34,8 +34,9 @@
             max-height: inherit;
         }
     }
-    &.no-footer-table{
-        height: calc(100vh - 290px) !important; margin-bottom: 0;
+    &.no-footer-table {
+        height: calc(100vh - 290px) !important;
+        margin-bottom: 0;
 
         @media ($sm-1481) {
             height: calc(100vh - 285px) !important;
@@ -269,7 +270,9 @@
                     height: 33px;
                     padding: 0;
                     border: none;
-                    &+.cntrl-btn{margin-left: 5px;}
+                    & + .cntrl-btn {
+                        margin-left: 5px;
+                    }
                 }
                 .dropdown-menu {
                     border-color: #c2dae8;
@@ -380,8 +383,100 @@
     }
 }
 .table-scroll-wrap .content-listing-wrap {
-    height: calc(100vh - 365px);
+    height: calc(100vh - 295px);
+    @media ($sm-1481) {
+        height: calc(100vh - 275px);
+    }
+    @media ($sm-1199) {
+        height: calc(100vh - 295px);
+    }
+    @media ($sm-991) {
+        height: calc(100vh - 375px);
+    }
     @media ($sm-767) {
         height: auto;
+    }
+}
+.content-listing-wrap {
+    .listing li .content-wrap {
+        align-items: center;
+        border: 1px solid #c2dae8;
+        border-radius: 20px;
+        height: 100%;
+        width: 100%;
+        padding: 15px 35px 15px 15px;
+        position: relative;
+        @media ($sm-1679) {
+            padding: 12px 35px 12px 12px;
+        }
+        @media ($sm-1199) {
+            border-radius: 10px;
+        }
+        @media ($sm-991) {
+            padding: 10px 35px 10px 10px;
+        }
+        .icon {
+            margin-right: 15px;
+            flex-shrink: 0;
+            width: 55px;
+            //height: 35px;
+            //border-radius: 50%;
+            //display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            //background-color: #d6e5ff;
+            @media ($sm-1679) {
+                width: 50px;
+            }
+            @media ($sm-1199) {
+                width: 40px;
+            }
+            @media ($sm-991) {
+                width: 30px;
+                margin-right: 10px;
+            }
+            //@media ($sm-991) { width: 26px; height: 26px;}
+            img {
+                max-width: 100%;
+            }
+        }
+        span {
+            font-weight: 500;
+            color: #0d295b;
+            font-size: 14px;
+            word-break: break-all;
+            line-height: 1.2;
+            @media ($sm-1679) {
+                font-size: 13px;
+            }
+            @media ($sm-991) {
+                font-size: 12px;
+            }
+        }
+        .action-wrap {
+            position: absolute;
+            inset: auto 20px auto auto;
+            margin: auto;
+            .img {
+                width: 3px;
+            }
+            .dropdown-btn {
+                border: 0;
+                outline: 0;
+                padding: 0 5px;
+                margin: 0;
+                &:after {
+                    display: none;
+                }
+            }
+            .dropdown-menu {
+                margin: 0;
+                padding: 0;
+                .dropdown-item {
+                    padding: 7px 10px;
+                    font-size: 14px;
+                }
+            }
+        }
     }
 }
