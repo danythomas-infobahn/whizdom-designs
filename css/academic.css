@@ -62,6 +62,31 @@
     max-height: inherit;
   }
 }
+.user-management-table.no-footer-table {
+  height: calc(100vh - 290px) !important;
+  margin-bottom: 0;
+}
+@media (max-width: 1480px) {
+  .user-management-table.no-footer-table {
+    height: calc(100vh - 285px) !important;
+  }
+}
+@media (max-width: 1199px) {
+  .user-management-table.no-footer-table {
+    height: calc(100vh - 295px) !important;
+  }
+}
+@media (max-width: 991px) {
+  .user-management-table.no-footer-table {
+    height: calc(100vh - 370px) !important;
+  }
+}
+@media (max-width: 767px) {
+  .user-management-table.no-footer-table {
+    height: auto !important;
+    max-height: inherit;
+  }
+}
 
 .sec-tab-btn-cover {
   background-color: rgba(116, 147, 166, 0.15);

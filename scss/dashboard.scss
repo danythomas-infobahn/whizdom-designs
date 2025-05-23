@@ -56,7 +56,7 @@
                 border-radius: 30px;
                 border: 0;
                 outline: 0;
-                background: #fcfdff url(../img/search.svg) no-repeat 15px center;
+                background: #fcfdff url(/img/search.svg) no-repeat 15px center;
                 padding: 10px 15px 10px 50px;
                 font-size: 13px;
                 color: #0d295b;
@@ -331,7 +331,7 @@
                 border-radius: 30px;
                 border: 0;
                 outline: 0;
-                background: #ffff url(../img/search.svg) no-repeat 15px center;
+                background: #ffff url(/img/search.svg) no-repeat 15px center;
                 padding: 10px 15px 10px 40px;
                 font-size: 13px;
                 color: #0d295b;
@@ -376,7 +376,7 @@
             margin-left: auto;
         }
         @media ($sm-991) {
-            margin-left: 0;
+            margin-left: 0; width: 100%; justify-content: center;
         }
         @media ($sm-579) {
             gap: 5px;
@@ -921,7 +921,7 @@
             border-radius: 30px;
             border: 0;
             outline: 0;
-            background: #fcfdff url(../img/search.svg) no-repeat 15px center;
+            background: #fcfdff url(/img/search.svg) no-repeat 15px center;
             padding: 10px 15px 10px 50px;
             font-size: 13px;
             color: #0d295b;
@@ -956,7 +956,7 @@
         width: 695px;
     }
     @media ($sm-991) {
-        right: -15px;
+        right:0; left: 0; margin: auto;
         width: 480px;
     }
     @media (max-width: 600px) {
@@ -1007,7 +1007,7 @@
     //         right: 30px;
     //     }
     //   }
-    .filter-btn-wrap{ gap: 10px;}
+    .filter-btn-wrap{ gap: 10px; width: 100%;}
 }
 .filter-container {
     display: flex;
@@ -1098,13 +1098,13 @@
     .form-control {
         border-radius: 30px;
         height: 52px;
-        padding: 16px 24px;
+        padding:16px 35px 16px 24px;
         font-size: 14px;
         outline: none;
         transition: border 0.2s;
         @media ($sm-1679) {
             height: 48px;
-            padding: 12px 24px;
+            padding: 10px 30px 12px 17px;
         }
         @media ($sm-1441) {
             height: 44px;

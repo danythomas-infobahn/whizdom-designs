@@ -351,7 +351,7 @@
                 }
                 &:checked[type="checkbox"] {
                     background-size: 12px;
-                    background-image: url("../img/chk-red.svg");
+                    background-image: url("/img/chk-red.svg");
                 }
             }
         }
@@ -426,7 +426,7 @@
                 color: #0c234c;
                 font-weight: 400;
                 position: relative;
-                white-space: nowrap;
+                white-space: nowrap; overflow:hidden; text-overflow: ellipsis;
                 @media ($sm-1679) {
                     font-size: 12px;
                 }
@@ -492,6 +492,11 @@
                         }
                     }
                 }
+            }
+            .field-content-wrap {
+                display: flex;
+                align-items: center;
+                overflow: hidden;
             }
         }
 
@@ -568,7 +573,7 @@
                         &:checked {
                             ~ .checkmark {
                                 &:after {
-                                    background: url(../img/tick.svg) no-repeat;
+                                    background: url(/img/tick.svg) no-repeat;
                                     width: 9px;
                                     height: 6px;
                                     border-radius: 0;
@@ -962,6 +967,9 @@
                         &:hover {
                             background: linear-gradient(90deg, rgba(187, 31, 54, 1) 0%, rgba(187, 31, 54, 0.1) 100%);
                         }
+                        &.active {
+                            background: linear-gradient(90deg, rgba(187, 31, 54, 1) 0%, rgba(187, 31, 54, 0.1) 100%);
+                        }
                     }
                     & + li {
                         margin-top: 05px;
@@ -1346,60 +1354,25 @@
                             @media ($sm-1679) {
                                 width: 28px;
                             }
-                            @media ($sm-579) {
-                                width: 20px;
-                            }
+                        }
+                    }
+                } 
+                .tag-name-wrap{display: flex; align-items: center; border: 1px solid #E8E6FE; height: 29px; padding: 3px 8px; border-radius: 30px; gap: 5px; margin: 0 0 0 5px;
+                    @media ($sm-1679) {height: 25px;}
+                    .tag-icon{ width: 8px;
+                        @media ($sm-1679) { width: 5px;}
+                    }
+                    .tag-name{ font-size: 10px; color:#3159A0;}
+                    .tag-close{ height: 5px;
+                        @media ($sm-1679) { height: 4px;}
+                        img{width: 5px; display: block;
+                            @media ($sm-1679) { width: 4px;}
                         }
                     }
                 }
-                .tag-name-wrap {
-                    display: flex;
-                    align-items: center;
-                    border: 1px solid #e8e6fe;
-                    height: 29px;
-                    padding: 3px 8px;
-                    border-radius: 30px;
-                    gap: 5px;
-                    margin: 0 0 0 5px;
-                    @media ($sm-1679) {
-                        height: 25px;
-                    }
-                    .tag-icon {
-                        width: 8px;
-                        @media ($sm-1679) {
-                            width: 5px;
-                        }
-                    }
-                    .tag-name {
-                        font-size: 10px;
-                        color: #3159a0;
-                    }
-                    .tag-close {
-                        height: 5px;
-                        @media ($sm-1679) {
-                            height: 4px;
-                        }
-                        img {
-                            width: 5px;
-                            display: block;
-                            @media ($sm-1679) {
-                                width: 4px;
-                            }
-                        }
-                    }
-                }
-                .select-wrap {
-                    margin: 0 0 0 5px;
-                    width: 70px;
-                    .form-select {
-                        height: 29px;
-                        padding: 2px 12px 2px 10px;
-                        font-size: 10px;
-                        background-size: 6px;
-                        background-position: 92% center;
-                        @media ($sm-1679) {
-                            height: 25px;
-                        }
+                .select-wrap{margin: 0 0 0 5px; width: 70px;
+                    .form-select{ height: 29px; padding: 2px 12px 2px 10px; font-size: 10px; background-size: 6px; background-position: 92% center;
+                        @media ($sm-1679) { height: 25px;}
                     }
                 }
             }
@@ -2056,7 +2029,7 @@
                             font-size: 14px;
                             color: #1e4690;
                             font-weight: 500;
-                            line-height: 1;
+                            line-height: 1; white-space: nowrap; overflow:hidden; text-overflow: ellipsis;
                             @media ($sm-1679) {
                                 font-size: 13px;
                             }
@@ -2453,7 +2426,7 @@
                 }
                 .form-select {
                     width: 100%;
-                    background-image: url("../img/select-drp.svg");
+                    background-image: url("/img/select-drp.svg");
                     background-position: calc(100% - 20px) center;
                     background-repeat: no-repeat;
                 }
@@ -2635,7 +2608,7 @@
                 }
                 .form-select {
                     width: 100%;
-                    background-image: url("../img/select-drp.svg");
+                    background-image: url("/img/select-drp.svg");
                     background-position: calc(100% - 20px) center;
                     background-repeat: no-repeat;
                     @media ($sm-1679) {
@@ -3052,7 +3025,7 @@
             border-radius: 30px;
             outline: 0;
             border: 1px solid #e8e6fe;
-            background: #fff url(../img/search.svg) no-repeat 15px center;
+            background: #fff url(/img/search.svg) no-repeat 15px center;
             padding: 10px 15px 10px 50px;
             box-shadow: 0px 4px 4px 0px #00000017;
             font-size: 13px;
@@ -3177,7 +3150,7 @@
                 }
                 &:checked[type="checkbox"] {
                     background-size: 12px;
-                    background-image: url("../img/chk-red.svg");
+                    background-image: url("/img/chk-red.svg");
                     @media ($sm-1679) {
                         background-size: 10px;
                     }
@@ -3264,12 +3237,12 @@
             .form-check-input {
                 box-shadow: none;
                 background-color: #c2ccda;
-                background-image: url("../img/switch-close.svg");
+                background-image: url("/img/switch-close.svg");
                 outline: none;
                 border: none;
                 &:checked {
                     background-color: #bc2036;
-                    background-image: url("../img/switch-chk.svg");
+                    background-image: url("/img/switch-chk.svg");
                 }
             }
         }
@@ -3472,7 +3445,7 @@
             }
             &:checked[type="checkbox"] {
                 background-size: 12px;
-                background-image: url("../img/chk-red.svg");
+                background-image: url("/img/chk-red.svg");
                 @media ($sm-1679) {
                     background-size: 8px;
                 }
@@ -3641,7 +3614,7 @@
     position: relative;
     &:after {
         position: absolute;
-        right: 30px;
+        right: 15px;
         top: 0;
         margin: auto;
         bottom: 0;
@@ -4298,7 +4271,6 @@ h2.react-datepicker__current-month {
 }
 
 .react-select__menu-portal {
-
     z-index: 9999999 !important;
-
 }
+.react-datepicker__close-icon{display: none !important;}

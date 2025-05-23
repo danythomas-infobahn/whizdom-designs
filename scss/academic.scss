@@ -34,6 +34,23 @@
             max-height: inherit;
         }
     }
+    &.no-footer-table{
+        height: calc(100vh - 290px) !important; margin-bottom: 0;
+
+        @media ($sm-1481) {
+            height: calc(100vh - 285px) !important;
+        }
+        @media ($sm-1199) {
+            height: calc(100vh - 295px) !important;
+        }
+        @media ($sm-991) {
+            height: calc(100vh - 370px) !important;
+        }
+        @media ($sm-767) {
+            height: auto !important;
+            max-height: inherit;
+        }
+    }
 }
 .sec-tab-btn-cover {
     background-color: rgba($color: #7493a6, $alpha: 0.15);

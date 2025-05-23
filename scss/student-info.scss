@@ -38,6 +38,17 @@
                         visibility: visible;
                     }
                 }
+                &.btn-blue {
+                    height: 45px; width: auto;
+                    padding: 10px 25px;
+                    @media ($sm-1679) {
+                        height: 38px;
+                        padding: 5px 15px;
+                    }
+                    @media ($sm-1481) {
+                        height: 32px;
+                    }
+                }
             }
         }
     }
@@ -418,7 +429,7 @@
             font-size: 14px;
             color: #1e4690;
             font-weight: 500;
-            line-height: 1;
+            line-height: 1; white-space: nowrap; overflow:hidden; text-overflow: ellipsis;
             @media (max-width: 1899px) {
                 font-size: 13px;
             }
