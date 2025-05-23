@@ -39,7 +39,8 @@
                     }
                 }
                 &.btn-blue {
-                    height: 45px; width: auto;
+                    height: 45px;
+                    width: auto;
                     padding: 10px 25px;
                     @media ($sm-1679) {
                         height: 38px;
@@ -429,7 +430,10 @@
             font-size: 14px;
             color: #1e4690;
             font-weight: 500;
-            line-height: 1; white-space: nowrap; overflow:hidden; text-overflow: ellipsis;
+            line-height: 1;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
             @media (max-width: 1899px) {
                 font-size: 13px;
             }

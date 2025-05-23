@@ -237,6 +237,14 @@
                             }
                         }
                     }
+                    .active {
+                        &::before {
+                            background: rgb(187, 31, 54);
+                        }
+                        a {
+                            color: rgb(187, 31, 54);
+                        }
+                    }
                 }
             }
         }
