@@ -252,24 +252,21 @@
                         margin-bottom: 129px;
                         @media ($sm-1679){
                             margin-bottom: 110px;
-                            font-size: 28px;
+                            font-size: 26px;
                             margin-top: 20px;
                         }
                         @media ($sm-1441){
                             margin-bottom: 90px;
-                            font-size: 26px;
+                            font-size: 24px;
                             margin-top: 10px;
                         }
                         @media ($sm-1199){
                             margin-bottom: 70px;
-                            font-size: 24px;
+                            font-size: 22px;
                             margin-top: 15px;
                         }
                         @media ($sm-991){
                             margin-bottom: 50px;
-                            font-size: 22px;
-                        }
-                        @media ($sm-767){
                             font-size: 20px;
                         }
                         @media ($sm-579){
@@ -337,7 +334,7 @@
                         padding: 0 20px 20px;
                     }
                     .plan-card{
-                        max-width: 505px;
+                        max-width: 445px;
                         width: 100%;
                         border-radius: 30px;
                         background-color: #fff;
