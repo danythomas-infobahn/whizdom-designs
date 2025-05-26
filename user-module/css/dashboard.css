@@ -73,6 +73,10 @@
   font-weight: 500;
   font-family: "Raleway", sans-serif;
 }
+.dash-head-wrap .search-wrap .input-wrap .txt::-moz-placeholder {
+  opacity: 1;
+  color: #b8cef5;
+}
 .dash-head-wrap .search-wrap .input-wrap .txt::placeholder {
   opacity: 1;
   color: #b8cef5;
@@ -161,7 +165,8 @@
   width: 38px;
   height: 38px;
   border-radius: 100%;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
   margin-right: 10px;
 }
 @media (max-width: 1679px) {
@@ -240,7 +245,8 @@
 }
 .dash-head-wrap .right-wrap .user-header .dropdown-menu .ico img {
   width: 12px;
-  object-fit: contain;
+  -o-object-fit: contain;
+     object-fit: contain;
 }
 
 .search-mob-wrap {
@@ -273,6 +279,10 @@
   color: #0d295b;
   font-weight: 500;
   font-family: "Raleway", sans-serif;
+}
+.search-mob-wrap .input-wrap .txt::-moz-placeholder {
+  opacity: 1;
+  color: #b8cef5;
 }
 .search-mob-wrap .input-wrap .txt::placeholder {
   opacity: 1;
@@ -376,6 +386,10 @@
   font-weight: 500;
   font-family: "Raleway", sans-serif;
 }
+.user-student-content .content-wrap .top-blk-wrp .rt-sec .search-wrap .input-wrap .txt::-moz-placeholder {
+  opacity: 1;
+  color: #b8cef5;
+}
 .user-student-content .content-wrap .top-blk-wrp .rt-sec .search-wrap .input-wrap .txt::placeholder {
   opacity: 1;
   color: #b8cef5;
@@ -436,6 +450,10 @@
   color: #0d295b;
   font-weight: 500;
   font-family: "Raleway", sans-serif;
+}
+.user-student-content .content-wrap .top-blk-wrp .rt-sec .filter-wrp .txt::-moz-placeholder {
+  opacity: 1;
+  color: #b8cef5;
 }
 .user-student-content .content-wrap .top-blk-wrp .rt-sec .filter-wrp .txt::placeholder {
   opacity: 1;
@@ -630,7 +648,8 @@
 }
 .user-student-content .notification-wrp .notification-listing .lists .left-sec .icon img {
   max-width: 100%;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
   border-radius: 50%;
 }
 .user-student-content .notification-wrp .notification-listing .lists .left-sec .content {
@@ -939,7 +958,8 @@
   border-radius: 30px;
   width: 107px;
   height: 107px;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
   margin: 0 0 25px 0;
 }
 @media (max-width: 1679px) {
@@ -1055,7 +1075,8 @@
 .user-student-content .recent-trans-wrap .trans-content-wrap .head-wrap .user-wrap .img {
   width: 45px;
   height: 45px;
-  object-fit: contain;
+  -o-object-fit: contain;
+     object-fit: contain;
 }
 @media (max-width: 1679px) {
   .user-student-content .recent-trans-wrap .trans-content-wrap .head-wrap .user-wrap .img {
@@ -1378,5 +1399,3 @@
     margin-left: 20px;
   }
 }
-
-/*# sourceMappingURL=dashboard.css.map */

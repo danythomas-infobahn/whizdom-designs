@@ -184,6 +184,354 @@
             }
         }
     }
+    &.subscrption-plans{
+        .modal-xl {
+            @media ($lg-1200){
+                max-width: 1040px;
+            }
+            .popup-wrap{
+                padding: 0;
+                background-color: #E7EDF9;
+                .top-blk{
+                    width: 100%;
+                    background-color: #0B224B;
+                    border-radius: 20px 20px 0 0;
+                    padding-top: 102px;
+                    display: flex;
+                    justify-content: center;
+                    flex-direction: column;
+                    align-items: center;
+                    position: relative;
+                    @media (max-width:1750px){
+                        padding-top: 60px;
+                    }
+                    @media ($sm-1679){
+                        padding-top: 45px;
+                    }
+                    @media ($sm-1441){
+                        padding-top: 40px;
+                    }
+                    @media ($sm-991){
+                        padding-top: 35px;
+                        padding: 30px 30px;
+                    }
+                    &::after{
+                        content: "";
+                        width: 157px;
+                        height: 153px;
+                        background: url(../img/subscribe-modal-bg-top.png) no-repeat right bottom;
+                        position: absolute;
+                        right: 0px;
+                        bottom: 0;
+                        background-size: contain;
+                        @media ($sm-1679){
+                        width: 137px;
+                        height: 133px;
+                        }
+                        @media ($sm-1441){
+                        width: 117px;
+                        height: 113px;
+                        }
+                        @media ($sm-1199){
+                        width: 97px;
+                        height: 93px;
+                        }
+                        @media ($sm-1199){
+                        width: 87px;
+                        height: 83px;
+                        }
+                        @media ($sm-991){
+                      display: none;
+                        }
+                    }
+                    .title-desc{
+                        font-size: 32px;
+                        color: #fff;
+                        font-weight: 700;
+                        margin-top: 22px;
+                        margin-bottom: 129px;
+                        @media ($sm-1679){
+                            margin-bottom: 110px;
+                            font-size: 28px;
+                            margin-top: 20px;
+                        }
+                        @media ($sm-1441){
+                            margin-bottom: 90px;
+                            font-size: 26px;
+                            margin-top: 10px;
+                        }
+                        @media ($sm-1199){
+                            margin-bottom: 70px;
+                            font-size: 24px;
+                            margin-top: 15px;
+                        }
+                        @media ($sm-991){
+                            margin-bottom: 50px;
+                            font-size: 22px;
+                        }
+                        @media ($sm-767){
+                            font-size: 20px;
+                        }
+                        @media ($sm-579){
+                            font-size: 18px;
+                        }
+                        @media ($sm-479){
+                            font-size: 16px;
+                        }
+                    }
+                    .subscription-btn{
+                        width: 138px;
+                        height: 38px;
+                        border-radius: 50px;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        font-weight: 500;
+                        padding: 10px 24px;
+                        border-color: #385b9c;
+                        background: #385b9c;
+                        color: #fff;
+                        font-family: $ralewayFont;
+                        font-size: 15px;
+                        border: none;
+                        @media ($sm-1679){
+                            padding: 5px 24px;
+                        }
+                        @media ($sm-1199){
+                            height: 36px;
+                        }
+                    }
+                }
+                .plan-wrp{
+                    width: 100%;
+                    display: flex;
+                    justify-content: center;
+                    align-items: flex-start;
+                    margin-top: -70px;
+                    padding-bottom: 55px;
+                    @media (max-width:1750px){
+                        margin-top: -90px;
+                        padding-bottom: 30px;
+                    }
+                    @media ($sm-1679){
+                        padding-bottom: 40px;
+                        margin-top: -80px;
+                    }
+                    @media ($sm-1441){
+                        padding-bottom: 30px;
+                        margin-top: -70px;
+                    }
+                    @media ($sm-1199){
+                        margin-top: -50px;
+                        overflow-y: auto;
+                        max-height: calc(100vh - 220px);
+                        padding-bottom: 40px;
+                    }
+                    @media ($sm-991){
+                        padding: 0 20px 30px;
+                    }
+                    @media ($sm-767){
+                        padding: 0 20px 30px;
+                    }
+                    @media ($sm-579){
+                        padding: 0 20px 20px;
+                    }
+                    .plan-card{
+                        max-width: 505px;
+                        width: 100%;
+                        border-radius: 30px;
+                        background-color: #fff;
+                        display: flex;
+                        flex-direction: column;
+                        align-items: stretch;
+                        box-shadow: -60px 44px 54px 0px #284D8E1C;
+                        z-index: 1;
+                        .card-top{
+                            padding: 42px 44px 36px;
+                            display: flex;
+                            position: relative;
+                            @media (max-width:1750px){
+                                padding: 42px 44px 25px;
+                            }
+                            @media ($sm-1679){
+                                padding: 35px 35px 20px;
+                            }
+                            @media ($sm-1441){
+                                padding: 30px 35px 20px;
+                            }
+                            @media ($sm-1199){
+                                padding: 30px 30px 20px;
+                            }
+                            @media ($sm-991){
+                                padding: 30px 25px 20px;
+                            }
+                            @media ($sm-767){
+                                padding: 30px 20px 20px;
+                            }
+                            .icon{
+                                width: 22px;
+                                img{
+                                    max-width: 100%;
+                                }
+                            }
+                            .plan-title{
+                                color: #BB1F36;
+                                font-weight: 500;
+                                margin-bottom: 7px;
+                                margin-top: 12px;
+                                font-family: $ralewayFont;
+                            }
+                            .plan-price{
+                                color: #0D295B;
+                                font-size: 31px;
+                                font-weight: 400;
+                                line-height: 1;
+                                @media ($sm-1679){
+                                    font-size: 28px;
+                                }
+                                @media ($sm-1441){
+                                    font-size: 26px;
+                                }
+                                @media ($sm-1199){
+                                    font-size: 24px;
+                                }
+                                @media ($sm-991){
+                                    font-size: 22px;
+                                }
+                                @media ($sm-767){
+                                    font-size: 20px;
+                                }
+                            }
+                            .ribbon-wrapper {
+                                position: absolute;
+                                top: 0;
+                                right: 0;
+                                width: 111px;
+                                height: 111px;
+                                padding:0px;
+                                margin-left: auto;
+                                overflow: hidden;
+                                }
+
+                                .ribbon {
+                                position: absolute;
+                                top: 14px;
+                                left: -9px;
+                                transform: rotate(45deg);
+                               background: linear-gradient(180deg, #BC2036 0%, #BB1F36 100%);
+                                color: white;
+                                padding: 10px 50px;
+                                font-size: 12px;
+                                font-weight: 500;
+                                box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+                                text-transform: uppercase;
+                                }
+
+                                .content {
+                                text-align: center;
+                                }
+                        }
+                        .content-area{
+                            display: flex;
+                            flex-direction: column;
+                            padding: 0 44px;
+                            @media ($sm-1679){
+                                padding: 0 35px;
+                            }
+                            @media ($sm-1199){
+                                padding: 0 30px;
+                            }
+                            @media ($sm-991){
+                                padding: 0 25px;
+                            }
+                            @media ($sm-767){
+                                padding: 0 20px;
+                            }
+                            .desc{
+                                font-weight: 400;
+                                font-size: 13px;
+                                color: #0d2a5b80;
+                                margin-bottom: 10px;
+                                max-width: 338px;
+                                @media ($sm-1679){
+                                    margin-bottom: 5px;
+                                }
+                            }
+                            .list-plan{
+                                list-style: none;
+                                margin: 0;
+                                padding: 0;
+                                li{
+                                    font-weight: 400;
+                                    font-size: 14px;
+                                    line-height: 1.2;
+                                    color: #0D295B;
+                                    margin-top: 27px;
+                                    display: flex;
+                                    align-items: center;
+                                    @media ($sm-1679){
+                                        margin-top: 18px;
+                                        font-size: 13px;
+                                    }
+                                    @media ($sm-1441){
+                                        margin-top: 14px;
+                                    }
+                                     @media ($sm-1199){
+                                        font-size: 12px;
+                                     }
+                                    @media ($sm-767){
+                                        margin-top: 10px;
+
+                                    }
+                                    &::before{
+                                        content: "";
+                                        width: 15px;
+                                        height: 15px;
+                                        background: url(../img/blue-check-listing-icon.svg) no-repeat center;
+                                        background-size: contain;
+                                        margin-right: 16px;
+                                        display: inline-block;
+                                         @media ($sm-767){
+                                            width: 13px;
+                                            height: 13px;
+                                            margin-right: 10px;
+                                         }
+                                    }
+                                }
+                            }
+                        }
+                        .btn-blk{
+                            margin: 34px 16px 0;
+                            border-top: 1px solid #C9D3E4;
+                            padding: 18px 0 14px;
+                            @media ($sm-1679){
+                                margin: 20px 16px 0;
+                            }
+                            @media ($sm-1441){
+                                margin: 10px 16px 0;
+                            }
+                            .plan-btn{
+                                width: 100%;
+                                height: 44px;
+                                background: #bc2036;
+                                color: #ffffff;
+                                border: 0;
+                                border-radius: 20px;
+                                font-size: 13px;
+                                font-weight: 500;
+                                @media ($sm-1679){
+                                    height: 40px;
+                                }
+                                @media ($sm-1199){
+                                    height: 38px;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
 }
 
 .add-link-wrap {

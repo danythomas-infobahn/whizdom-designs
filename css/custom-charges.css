@@ -49,3 +49,10 @@
 .table-wrap.custom-charge-table .table-th-wrap th.people-th-col-5 {
   min-width: 140px;
 }
+.table-wrap.custom-charge-table tr td span {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 200px;
+  display: block;
+}

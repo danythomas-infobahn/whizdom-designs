@@ -269,6 +269,12 @@
 .sidebar-wrap .menu-wrap .listing li .sublist li a:hover {
   color: #bb1f36;
 }
+.sidebar-wrap .menu-wrap .listing li .sublist .active::before {
+  background: rgb(187, 31, 54);
+}
+.sidebar-wrap .menu-wrap .listing li .sublist .active a {
+  color: rgb(187, 31, 54);
+}
 @media (max-width: 767px) {
   .sidebar-wrap .menu-wrap .react-tooltip {
     display: none !important;
@@ -425,5 +431,3 @@
   width: 100%;
   opacity: 0;
 }
-
-/*# sourceMappingURL=side-nav.css.map */

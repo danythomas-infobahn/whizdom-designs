@@ -12,6 +12,21 @@
 .transaction-modal .modal-dialog {
   max-width: 1165px;
 }
+@media (max-width: 1199px) {
+  .transaction-modal .modal-dialog {
+    max-width: 960px;
+  }
+}
+@media (max-width: 991px) {
+  .transaction-modal .modal-dialog {
+    max-width: 740px;
+  }
+}
+@media (max-width: 767px) {
+  .transaction-modal .modal-dialog {
+    max-width: 95%;
+  }
+}
 .transaction-modal .modal-dialog .modal-header {
   padding-bottom: 51px;
   border: none;
