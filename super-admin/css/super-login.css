@@ -20,7 +20,7 @@
   flex-direction: column;
   max-width: 55%;
   width: 100%;
-  background: url("../../img/super-login-img.png") no-repeat bottom #0C234C;
+  background: url("/img/super-login-img.png") no-repeat bottom #0C234C;
   background-size: contain;
   padding: 70px 100px;
   position: relative;
@@ -478,6 +478,7 @@
   font-family: "Raleway", sans-serif;
   color: #0c234c;
   padding-bottom: 180px;
+  text-align: center;
 }
 @media (max-width: 1679px) {
   .outer-wrp .right-sec .content-wrap .forgot-wrap {
@@ -559,4 +560,9 @@
 }
 .outer-wrp .right-sec .content-wrap.forgot .forgot-wrap .link {
   color: #1E468F;
+}
+
+.backtologin {
+  text-align: center;
+  padding-top: 15px;
 }

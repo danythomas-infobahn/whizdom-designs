@@ -86,7 +86,7 @@
 }
 .tag-listing-wrap .listing li .content-wrap {
   padding: 28px 35px 28px 24px;
-  border: 1px solid #C2DAE8;
+  border: 1px solid #c2dae8;
   border-radius: 20px;
   display: flex;
   align-items: center;
@@ -98,10 +98,25 @@
 }
 .tag-listing-wrap .listing li .content-wrap span {
   font-size: 14px;
-  color: #0D295B;
+  color: #0d295b;
   font-weight: 500;
   padding-left: 15px;
   flex: 1;
+  word-break: break-all;
+  cursor: pointer;
+}
+.tag-listing-wrap .listing li .content-wrap .dropdown-menu {
+  position: absolute;
+  right: 0;
+  top: 30px;
+  padding: 0;
+}
+.tag-listing-wrap .listing li .content-wrap .dropdown-menu .dropdown-item {
+  font-size: 12px;
+  cursor: pointer;
+  padding: 8px 10px;
+  margin: 0;
+  border-bottom: 1px solid #c2dae8;
 }
 .tag-listing-wrap .listing li .content-wrap .action-wrap {
   position: absolute;

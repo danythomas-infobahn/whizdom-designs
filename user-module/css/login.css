@@ -406,6 +406,10 @@
     font-family: 12px;
   }
 }
+.login-wrap .form-wrap .content-wrap .form-content-wrap .input-outer-wrap .input-wrap .txt::-moz-placeholder {
+  opacity: 1;
+  color: #a8b8d4;
+}
 .login-wrap .form-wrap .content-wrap .form-content-wrap .input-outer-wrap .input-wrap .txt::placeholder {
   opacity: 1;
   color: #a8b8d4;
@@ -655,5 +659,3 @@
     padding-bottom: 20px;
   }
 }
-
-/*# sourceMappingURL=login.css.map */

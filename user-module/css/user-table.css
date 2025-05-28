@@ -50,6 +50,10 @@
   font-weight: 500;
   font-family: "Raleway", sans-serif;
 }
+.user-student-content.tution-content-wrap .content-wrap .head-wrap .right-content-wrap .search-wrap .input-wrap .txt::-moz-placeholder {
+  opacity: 1;
+  color: #0c234c;
+}
 .user-student-content.tution-content-wrap .content-wrap .head-wrap .right-content-wrap .search-wrap .input-wrap .txt::placeholder {
   opacity: 1;
   color: #0c234c;
@@ -115,6 +119,10 @@
     width: 100%;
     background-position: 95% center;
   }
+}
+.user-student-content.tution-content-wrap .content-wrap .head-wrap .right-content-wrap .date-wrap .input-wrap .txt::-moz-placeholder {
+  opacity: 1;
+  color: #0c234c;
 }
 .user-student-content.tution-content-wrap .content-wrap .head-wrap .right-content-wrap .date-wrap .input-wrap .txt::placeholder {
   opacity: 1;
@@ -494,5 +502,3 @@
 .tab-content-wrap .tab-table-wrap.tution-history-table-wrap .table tr th.tution-th-8 {
   min-width: 120px;
 }
-
-/*# sourceMappingURL=user-table.css.map */

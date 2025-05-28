@@ -34,7 +34,7 @@
   min-width: 200px;
 }
 .table-wrap.people-management-table td .loggedin-wrap {
-  background: url(../img/logedin.svg) no-repeat center left;
+  background: url(/img/logedin.svg) no-repeat center left;
   min-height: 32px;
   padding: 0 0 0 45px;
   display: flex;
@@ -48,4 +48,23 @@
 }
 .table-wrap.people-management-table td .action-wrap {
   justify-content: start;
+}
+
+.header-people-white-wrap .filter-container .filter-group {
+  max-width: 285px !important;
+}
+@media (max-width: 1679px) {
+  .header-people-white-wrap .filter-container .filter-group {
+    max-width: 255px !important;
+  }
+}
+@media (max-width: 1480px) {
+  .header-people-white-wrap .filter-container .filter-group {
+    max-width: 243px !important;
+  }
+}
+@media (max-width: 991px) {
+  .header-people-white-wrap .filter-container .filter-group {
+    max-width: 100% !important;
+  }
 }
