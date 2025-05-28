@@ -186,8 +186,8 @@
     }
     &.subscrption-plans{
         .modal-xl {
-            @media ($lg-1200){
-                max-width: 1040px;
+            @media (min-width:1600px){
+                max-width: 1542px;
             }
             .popup-wrap{
                 padding: 0;
@@ -306,26 +306,33 @@
                     align-items: flex-start;
                     margin-top: -70px;
                     padding-bottom: 55px;
+                    column-gap: 15px;
+                    padding: 0 90px 55px;
+                    flex-wrap: wrap;
                     @media (max-width:1750px){
                         margin-top: -90px;
                         padding-bottom: 30px;
+                        padding: 0 80px 55px;
                     }
                     @media ($sm-1679){
                         padding-bottom: 40px;
                         margin-top: -80px;
+                        padding: 0 60px 55px;
                     }
                     @media ($sm-1441){
                         padding-bottom: 30px;
                         margin-top: -70px;
+                        padding: 0 50px 55px;
                     }
                     @media ($sm-1199){
                         margin-top: -50px;
                         overflow-y: auto;
                         max-height: calc(100vh - 220px);
-                        padding-bottom: 40px;
+                         padding: 0 40px 40px;
                     }
                     @media ($sm-991){
                         padding: 0 20px 30px;
+                        gap: 10px;
                     }
                     @media ($sm-767){
                         padding: 0 20px 30px;
@@ -333,9 +340,19 @@
                     @media ($sm-579){
                         padding: 0 20px 20px;
                     }
+                    &.single{
+                        .plan-card{
+                            max-width: 445px;
+                            width: 100%;
+                            @media ($sm-1679){
+                                max-width: 350px;
+                            }
+                        }
+                    }
                     .plan-card{
+                        
+                        width: calc((100% / 3) - 10px);
                         max-width: 445px;
-                        width: 100%;
                         border-radius: 30px;
                         background-color: #fff;
                         display: flex;
@@ -343,6 +360,12 @@
                         align-items: stretch;
                         box-shadow: -60px 44px 54px 0px #284D8E1C;
                         z-index: 1;
+                        @media ($sm-991){
+                            width: calc((100% / 2) - 10px);
+                        }
+                        @media ($sm-579){
+                            width: 100%;
+                        }
                         .card-top{
                             padding: 42px 44px 36px;
                             display: flex;

@@ -220,9 +220,9 @@
     height: auto;
   }
 }
-@media (min-width: 1200px) {
+@media (min-width: 1600px) {
   .popup-modal-wrap.subscrption-plans .modal-xl {
-    max-width: 1040px;
+    max-width: 1542px;
   }
 }
 .popup-modal-wrap.subscrption-plans .modal-xl .popup-wrap {
@@ -377,23 +377,30 @@
   align-items: flex-start;
   margin-top: -70px;
   padding-bottom: 55px;
+  -moz-column-gap: 15px;
+       column-gap: 15px;
+  padding: 0 90px 55px;
+  flex-wrap: wrap;
 }
 @media (max-width: 1750px) {
   .popup-modal-wrap.subscrption-plans .modal-xl .popup-wrap .plan-wrp {
     margin-top: -90px;
     padding-bottom: 30px;
+    padding: 0 80px 55px;
   }
 }
 @media (max-width: 1679px) {
   .popup-modal-wrap.subscrption-plans .modal-xl .popup-wrap .plan-wrp {
     padding-bottom: 40px;
     margin-top: -80px;
+    padding: 0 60px 55px;
   }
 }
 @media (max-width: 1441px) {
   .popup-modal-wrap.subscrption-plans .modal-xl .popup-wrap .plan-wrp {
     padding-bottom: 30px;
     margin-top: -70px;
+    padding: 0 50px 55px;
   }
 }
 @media (max-width: 1199px) {
@@ -401,12 +408,13 @@
     margin-top: -50px;
     overflow-y: auto;
     max-height: calc(100vh - 220px);
-    padding-bottom: 40px;
+    padding: 0 40px 40px;
   }
 }
 @media (max-width: 991px) {
   .popup-modal-wrap.subscrption-plans .modal-xl .popup-wrap .plan-wrp {
     padding: 0 20px 30px;
+    gap: 10px;
   }
 }
 @media (max-width: 767px) {
@@ -419,9 +427,18 @@
     padding: 0 20px 20px;
   }
 }
-.popup-modal-wrap.subscrption-plans .modal-xl .popup-wrap .plan-wrp .plan-card {
+.popup-modal-wrap.subscrption-plans .modal-xl .popup-wrap .plan-wrp.single .plan-card {
   max-width: 445px;
   width: 100%;
+}
+@media (max-width: 1679px) {
+  .popup-modal-wrap.subscrption-plans .modal-xl .popup-wrap .plan-wrp.single .plan-card {
+    max-width: 350px;
+  }
+}
+.popup-modal-wrap.subscrption-plans .modal-xl .popup-wrap .plan-wrp .plan-card {
+  width: calc(33.3333333333% - 10px);
+  max-width: 445px;
   border-radius: 30px;
   background-color: #fff;
   display: flex;
@@ -429,6 +446,16 @@
   align-items: stretch;
   box-shadow: -60px 44px 54px 0px rgba(40, 77, 142, 0.1098039216);
   z-index: 1;
+}
+@media (max-width: 991px) {
+  .popup-modal-wrap.subscrption-plans .modal-xl .popup-wrap .plan-wrp .plan-card {
+    width: calc(50% - 10px);
+  }
+}
+@media (max-width: 579px) {
+  .popup-modal-wrap.subscrption-plans .modal-xl .popup-wrap .plan-wrp .plan-card {
+    width: 100%;
+  }
 }
 .popup-modal-wrap.subscrption-plans .modal-xl .popup-wrap .plan-wrp .plan-card .card-top {
   padding: 42px 44px 36px;
