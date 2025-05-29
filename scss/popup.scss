@@ -5666,7 +5666,7 @@ h2.react-datepicker__current-month {
 
 .edit-profile-modal{
     .custom-dialog{max-width: 730px;
-        @media ($sm-767) { max-width: 95%; margin: 0 auto; }
+        @media ($sm-767) { max-width: 95%; margin-left:auto; margin-right: auto; }
     }
     .popup-wrap{
         @media ($sm-767) { padding: 15px 20px;}
@@ -5696,7 +5696,7 @@ h2.react-datepicker__current-month {
         .form-wrap{
             scrollbar-color: #7697c1 #fff;
                 scrollbar-width: thin;
-                max-height: calc(100vh - 345px); overflow-y: auto; overflow-x: hidden; margin: 0 -10px 0 0;padding: 0 10px 0 0;
+                max-height: calc(100vh - 195px); overflow-y: auto; overflow-x: hidden; margin: 0 -10px 0 0;padding: 0 10px 0 0;
         }
     }
 }

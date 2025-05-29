@@ -1,0 +1,223 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap");
+/*** all Mobile Screen (iphone 6,7,8) ***/
+/*** all Mobile Screen (iphone 6,7,8) ***/
+/*** mobile Landscape Size ***/
+/*** medium devices (tablets, less than 992px) ***/
+/*** iPad in landscape ***/
+/**** smaller than desktop 1200 (devices and browsers) ***/
+/*** laptop with MDPI (medium density per inch) resolution ***/
+/*** SP developers resolution ***/
+/*** laptop with HiDPI (High Dots Per Inch) resolution ***/
+/*** WSXGA (Wide Super Extended Graphics Array) resolution ***/
+.notify-outer {
+  overflow-y: auto;
+  max-height: calc(100vh - 230px);
+  margin: 20px 0 0 0;
+  border-radius: 5px;
+  scrollbar-color: #7697c1 #fff;
+  scrollbar-width: thin;
+}
+@media (max-width: 1679px) {
+  .notify-outer {
+    max-height: calc(100vh - 210px);
+  }
+}
+@media (max-width: 991px) {
+  .notify-outer {
+    max-height: calc(100vh - 210px);
+  }
+}
+@media (max-width: 767px) {
+  .notify-outer {
+    max-height: inherit;
+  }
+}
+.notify-outer .notification-wrp {
+  border-radius: 5px;
+  background-color: #fff;
+}
+@media (max-width: 1199px) {
+  .notify-outer .notification-wrp {
+    border-radius: 0px;
+  }
+}
+@media (max-width: 991px) {
+  .notify-outer .notification-wrp {
+    border-radius: 0px;
+  }
+}
+@media (max-width: 579px) {
+  .notify-outer .notification-wrp {
+    border-radius: 0px;
+  }
+}
+.notify-outer .notification-wrp .notification-listing {
+  display: flex;
+  flex-direction: column;
+}
+.notify-outer .notification-wrp .notification-listing .lists {
+  width: 100%;
+  border-bottom: 1px solid #e0e7f3;
+  padding: 20px 30px;
+  display: flex;
+}
+.notify-outer .notification-wrp .notification-listing .lists:nth-child(even) {
+  background: rgba(230, 239, 255, 0.34);
+}
+@media (max-width: 1199px) {
+  .notify-outer .notification-wrp .notification-listing .lists {
+    padding: 15px 20px;
+  }
+}
+@media (max-width: 991px) {
+  .notify-outer .notification-wrp .notification-listing .lists {
+    flex-direction: column;
+  }
+}
+.notify-outer .notification-wrp .notification-listing .lists.disabled .left-sec .content .title {
+  color: #8691a6;
+}
+.notify-outer .notification-wrp .notification-listing .lists.disabled .left-sec .content .desc {
+  color: #8691a6;
+}
+.notify-outer .notification-wrp .notification-listing .lists .left-sec {
+  display: flex;
+  align-items: center;
+}
+.notify-outer .notification-wrp .notification-listing .lists .left-sec .icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  margin-right: 32px;
+  flex-shrink: 0;
+}
+@media (max-width: 1679px) {
+  .notify-outer .notification-wrp .notification-listing .lists .left-sec .icon {
+    width: 40px;
+    height: 40px;
+    margin-right: 25px;
+  }
+}
+@media (max-width: 1441px) {
+  .notify-outer .notification-wrp .notification-listing .lists .left-sec .icon {
+    margin-right: 20px;
+  }
+}
+@media (max-width: 1199px) {
+  .notify-outer .notification-wrp .notification-listing .lists .left-sec .icon {
+    width: 32px;
+    height: 32px;
+    margin-right: 10px;
+  }
+}
+@media (max-width: 767px) {
+  .notify-outer .notification-wrp .notification-listing .lists .left-sec .icon {
+    width: 36px;
+    height: 36px;
+    margin-right: 10px;
+  }
+}
+.notify-outer .notification-wrp .notification-listing .lists .left-sec .icon img {
+  max-width: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+.notify-outer .notification-wrp .notification-listing .lists .left-sec .content {
+  display: flex;
+  flex-direction: column;
+  word-wrap: break-word;
+  word-break: break-word;
+  max-width: 655px;
+}
+@media (max-width: 1441px) {
+  .notify-outer .notification-wrp .notification-listing .lists .left-sec .content {
+    max-width: 500px;
+  }
+}
+@media (max-width: 1199px) {
+  .notify-outer .notification-wrp .notification-listing .lists .left-sec .content {
+    max-width: 320px;
+  }
+}
+@media (max-width: 991px) {
+  .notify-outer .notification-wrp .notification-listing .lists .left-sec .content {
+    max-width: calc(100% - 53px);
+  }
+}
+.notify-outer .notification-wrp .notification-listing .lists .left-sec .content .title {
+  font-size: 20px;
+  line-height: 24px;
+  font-weight: 500;
+  color: #0c234c;
+  margin-bottom: 5px;
+}
+@media (max-width: 1679px) {
+  .notify-outer .notification-wrp .notification-listing .lists .left-sec .content .title {
+    font-size: 18px;
+    line-height: 22px;
+  }
+}
+@media (max-width: 1441px) {
+  .notify-outer .notification-wrp .notification-listing .lists .left-sec .content .title {
+    font-size: 17px;
+    line-height: 21px;
+  }
+}
+@media (max-width: 1199px) {
+  .notify-outer .notification-wrp .notification-listing .lists .left-sec .content .title {
+    font-size: 14px;
+    line-height: 20px;
+  }
+}
+.notify-outer .notification-wrp .notification-listing .lists .left-sec .content .desc {
+  font-size: 16px;
+}
+@media (max-width: 1679px) {
+  .notify-outer .notification-wrp .notification-listing .lists .left-sec .content .desc {
+    font-size: 15px;
+    line-height: 19px;
+  }
+}
+@media (max-width: 1199px) {
+  .notify-outer .notification-wrp .notification-listing .lists .left-sec .content .desc {
+    font-size: 12px;
+    line-height: 16px;
+  }
+}
+.notify-outer .notification-wrp .notification-listing .lists .rt-sec {
+  display: flex;
+  align-items: center;
+  margin-left: auto;
+}
+@media (max-width: 991px) {
+  .notify-outer .notification-wrp .notification-listing .lists .rt-sec {
+    margin-left: 22px;
+    margin-top: 10px;
+  }
+}
+@media (max-width: 767px) {
+  .notify-outer .notification-wrp .notification-listing .lists .rt-sec {
+    margin-left: 22px;
+  }
+}
+.notify-outer .notification-wrp .notification-listing .lists .rt-sec .time-stamp {
+  display: block;
+  color: #8691a6;
+  font-size: 16px;
+  font-size: 16px;
+  margin-left: 20px;
+}
+@media (max-width: 1679px) {
+  .notify-outer .notification-wrp .notification-listing .lists .rt-sec .time-stamp {
+    font-size: 15px;
+    line-height: 19px;
+  }
+}
+@media (max-width: 1199px) {
+  .notify-outer .notification-wrp .notification-listing .lists .rt-sec .time-stamp {
+    font-size: 12px;
+    line-height: 18px;
+  }
+}
+
+/*# sourceMappingURL=notification.css.map */

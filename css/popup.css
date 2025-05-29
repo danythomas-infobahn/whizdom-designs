@@ -6233,7 +6233,8 @@ h2.react-datepicker__current-month {
 @media (max-width: 767px) {
   .edit-profile-modal .custom-dialog {
     max-width: 95%;
-    margin: 0 auto;
+    margin-left: auto;
+    margin-right: auto;
   }
 }
 @media (max-width: 767px) {
@@ -6322,7 +6323,7 @@ h2.react-datepicker__current-month {
 .edit-profile-modal .popup-wrap .form-wrap {
   scrollbar-color: #7697c1 #fff;
   scrollbar-width: thin;
-  max-height: calc(100vh - 345px);
+  max-height: calc(100vh - 195px);
   overflow-y: auto;
   overflow-x: hidden;
   margin: 0 -10px 0 0;

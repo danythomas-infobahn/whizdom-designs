@@ -1,0 +1,189 @@
+@import "partials";
+.notify-outer {
+    overflow-y: auto;
+    max-height: calc(100vh - 230px);
+    margin: 20px 0 0 0;
+    border-radius: 5px;
+    scrollbar-color: #7697c1 #fff;
+    scrollbar-width: thin;
+    @media ($sm-1679) {
+        max-height: calc(100vh - 210px);
+    }
+    @media ($sm-991) {
+        max-height: calc(100vh - 210px);
+    }
+    @media ($sm-767) { max-height: inherit;}
+    &.notify-outer-user {
+    }
+
+    .notification-wrp {
+        border-radius: 5px;
+
+        background-color: #fff;
+        @media ($sm-1679) {
+        }
+        @media ($sm-1441) {
+        }
+        @media ($sm-1199) {
+            border-radius: 0px;
+        }
+        @media ($sm-991) {
+            border-radius: 0px;
+        }
+        @media ($sm-579) {
+            border-radius: 0px;
+        }
+        .notification-listing {
+            display: flex;
+            flex-direction: column;
+            .lists {
+                width: 100%;
+                border-bottom: 1px solid #e0e7f3;
+                padding: 20px 30px;
+                &:nth-child(even) {
+                    background: rgba(230, 239, 255, 0.34);
+                }
+                @media ($sm-1679) {
+                }
+                @media ($sm-1199) { padding: 15px 20px;
+                }
+                display: flex;
+                // &:last-child {
+                //     padding-bottom: 0;
+                //     border: none;
+                // }
+                @media ($sm-991) {
+                    flex-direction: column;
+                }
+                &.disabled {
+                    .left-sec {
+                        .content {
+                            .title {
+                                color: #8691a6;
+                            }
+                            .desc {
+                                color: #8691a6;
+                            }
+                        }
+                    }
+                }
+                .left-sec {
+                    display: flex;
+                    align-items: center;
+                    .icon {
+                        width: 42px;
+                        height: 42px;
+                        border-radius: 50%;
+                        margin-right: 32px;
+                        flex-shrink: 0;
+                        @media ($sm-1679) {
+                            width: 40px;
+                            height: 40px;
+                            margin-right: 25px;
+                        }
+                        @media ($sm-1441) {
+                            margin-right: 20px;
+                        }
+                        @media ($sm-1199) {
+                            width: 32px;
+                            height: 32px;
+                            margin-right: 10px;
+                        }
+                        @media ($sm-767) {
+                            width: 36px;
+                            height: 36px;
+                            margin-right: 10px;
+                        }
+                        img {
+                            max-width: 100%;
+                            object-fit: cover;
+                            border-radius: 50%;
+                        }
+                    }
+                    .content {
+                        display: flex;
+                        flex-direction: column;
+                        word-wrap: break-word;
+                        word-break: break-word;
+                        max-width: 655px;
+                        @media ($sm-1441) {
+                            max-width: 500px;
+                        }
+                        @media ($sm-1199) {
+                            max-width: 320px;
+                        }
+                        @media ($sm-991) {
+                            max-width: calc(100% - 53px);
+                        }
+                        .title {
+                            font-size: 20px;
+                            line-height: 24px;
+                            font-weight: 500;
+                            color: #0c234c;
+                            margin-bottom: 5px;
+                            @media ($sm-1679) {
+                                font-size: 18px;
+                                line-height: 22px;
+                            }
+                            @media ($sm-1441) {
+                                font-size: 17px;
+                                line-height: 21px;
+                            }
+                            @media ($sm-1199) {
+                                font-size: 14px;
+                                line-height: 20px;
+                            }
+                            @media ($sm-991) {
+                                
+                            }
+                        }
+                        .desc {
+                            font-size: 16px;
+                            @media ($sm-1679) {
+                                font-size: 15px;
+                                line-height: 19px;
+                            }
+
+                            @media ($sm-1199) {
+                                font-size: 12px;
+                                line-height: 16px;
+                            }
+                            @media ($sm-991) {
+                                 
+                            }
+                        }
+                    }
+                }
+                .rt-sec {
+                    display: flex;
+                    align-items: center;
+                    margin-left: auto;
+                    @media ($sm-991) {
+                        margin-left: 22px;
+                        margin-top: 10px;
+                    }
+                    @media ($sm-767) {
+                        margin-left: 22px;
+                    }
+                    .time-stamp {
+                        display: block;
+                        color: #8691a6;
+                        font-size: 16px;
+                        font-size: 16px;
+                        margin-left: 20px;
+                        @media ($sm-1679) {
+                            font-size: 15px;
+                            line-height: 19px;
+                        }
+
+                        @media ($sm-1199) {
+                            font-size: 12px;
+                            line-height: 18px;
+                        }
+                         
+                    }
+                }
+            }
+        }
+    }
+}
