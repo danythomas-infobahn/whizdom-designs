@@ -6310,7 +6310,7 @@ h2.react-datepicker__current-month {
 }
 .edit-profile-modal .popup-wrap .sub-title {
   font-size: 16px;
-  color: #0D295B;
+  color: #0d295b;
   font-weight: 600;
   padding: 0 0 25px 0;
 }
@@ -6325,7 +6325,7 @@ h2.react-datepicker__current-month {
   align-items: center;
   justify-content: center;
   padding: 10px;
-  border: 2px dotted #BC2036;
+  border: 2px dotted #bc2036;
   border-radius: 10px;
   min-height: 135px;
 }
@@ -6338,20 +6338,31 @@ h2.react-datepicker__current-month {
   display: flex;
   align-items: center;
   flex-direction: column;
-  gap: 15px;
+  gap: 0;
+  position: relative;
 }
 .edit-profile-modal .popup-wrap .upload-wrap .content-wrap .img {
-  width: 35px;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
 }
 @media (max-width: 1679px) {
   .edit-profile-modal .popup-wrap .upload-wrap .content-wrap .img {
-    width: 30px;
+    width: 60px;
+    height: 60px;
   }
+}
+.edit-profile-modal .popup-wrap .upload-wrap .content-wrap .edit {
+  position: absolute;
+  right: -4px;
+  bottom: -4px;
+  width: 24px;
 }
 .edit-profile-modal .popup-wrap .upload-wrap .content-wrap .txt {
   display: block;
   font-size: 13px;
-  color: #292D32;
+  color: #292d32;
   font-weight: 500;
 }
 @media (max-width: 1679px) {
@@ -6362,7 +6373,7 @@ h2.react-datepicker__current-month {
 .edit-profile-modal .popup-wrap .form-wrap {
   scrollbar-color: #7697c1 #fff;
   scrollbar-width: thin;
-  max-height: calc(100vh - 345px);
+  max-height: calc(100vh - 190px);
   overflow-y: auto;
   overflow-x: hidden;
   margin: 0 -10px 0 0;
@@ -6444,7 +6455,7 @@ h2.react-datepicker__current-month {
   }
 }
 .bulkimport-modal .upload-box .support {
-  color: #9C98B7;
+  color: #9c98b7;
   font-size: 12px;
   font-weight: 400;
   padding: 0 0 10px 0;
@@ -6482,7 +6493,7 @@ h2.react-datepicker__current-month {
 }
 .bulkimport-modal .download-wrap {
   border-radius: 15px;
-  background: #FFF7F8;
+  background: #fff7f8;
   display: flex;
   justify-content: center;
   padding: 20px;
@@ -6502,7 +6513,7 @@ h2.react-datepicker__current-month {
   height: 42px;
   gap: 10px;
   background: #fff;
-  border: 1px solid #BC2036;
+  border: 1px solid #bc2036;
   border-radius: 20px;
 }
 @media (max-width: 1679px) {
@@ -6527,8 +6538,198 @@ h2.react-datepicker__current-month {
 }
 .bulkimport-modal .download-wrap .btn-download span {
   font-size: 12px;
-  color: #BC2036;
+  color: #bc2036;
   font-weight: 500;
+}
+
+.active-acc-modal .custom-dialog {
+  width: 100%;
+  max-width: 100%;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+.multi-acc-wrap {
+  background: #0b224b url(../img/multi-use-bg.svg) no-repeat right bottom;
+  width: 580px;
+  border-radius: 20px;
+  padding: 90px 50px;
+  margin: 0 auto;
+}
+@media (max-width: 1679px) {
+  .multi-acc-wrap {
+    padding: 50px 30px;
+    width: 500px;
+    background-size: 500px;
+  }
+}
+@media (max-width: 991px) {
+  .multi-acc-wrap {
+    width: 450px;
+    background-size: 450px;
+  }
+}
+@media (max-width: 479px) {
+  .multi-acc-wrap {
+    width: 95%;
+  }
+}
+.multi-acc-wrap .title-wrap {
+  padding-bottom: 30px;
+}
+@media (max-width: 1679px) {
+  .multi-acc-wrap .title-wrap {
+    padding-bottom: 20px;
+  }
+}
+.multi-acc-wrap .title-wrap .title1 {
+  font-size: 22px;
+  color: #ffffff;
+  font-weight: 300;
+  padding: 0 0 5px 0;
+}
+@media (max-width: 1679px) {
+  .multi-acc-wrap .title-wrap .title1 {
+    font-size: 20px;
+  }
+}
+@media (max-width: 991px) {
+  .multi-acc-wrap .title-wrap .title1 {
+    font-size: 18px;
+  }
+}
+@media (max-width: 479px) {
+  .multi-acc-wrap .title-wrap .title1 {
+    font-size: 16px;
+  }
+}
+.multi-acc-wrap .title-wrap .title2 {
+  font-size: 15px;
+  color: #ffffff;
+  font-weight: 300;
+}
+@media (max-width: 1679px) {
+  .multi-acc-wrap .title-wrap .title2 {
+    font-size: 14px;
+  }
+}
+@media (max-width: 991px) {
+  .multi-acc-wrap .title-wrap .title2 {
+    font-size: 12px;
+  }
+}
+.multi-acc-wrap .list {
+  margin: 0;
+  padding: 0;
+}
+.multi-acc-wrap .list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(90deg, rgba(206, 223, 253, 0.86) 0%, rgba(181, 202, 241, 0.86) 52%, rgba(159, 184, 231, 0.86) 100%);
+  border-radius: 30px;
+  border: 1px solid #e6efff;
+  padding: 20px 25px;
+  gap: 15px;
+}
+@media (max-width: 1679px) {
+  .multi-acc-wrap .list li {
+    padding: 15px;
+  }
+}
+@media (max-width: 991px) {
+  .multi-acc-wrap .list li {
+    border-radius: 20px;
+    padding: 10px;
+  }
+}
+.multi-acc-wrap .list li .link {
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  gap: 15px;
+}
+.multi-acc-wrap .list li .left-wrap {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  flex: 1;
+}
+@media (max-width: 1679px) {
+  .multi-acc-wrap .list li .left-wrap {
+    gap: 10px;
+  }
+}
+.multi-acc-wrap .list li .left-wrap .img {
+  width: 55px;
+  height: 55px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+@media (max-width: 1679px) {
+  .multi-acc-wrap .list li .left-wrap .img {
+    width: 45px;
+    height: 45px;
+  }
+}
+@media (max-width: 1199px) {
+  .multi-acc-wrap .list li .left-wrap .img {
+    width: 40px;
+    height: 40px;
+  }
+}
+@media (max-width: 479px) {
+  .multi-acc-wrap .list li .left-wrap .img {
+    width: 35px;
+    height: 35px;
+  }
+}
+.multi-acc-wrap .list li .left-wrap span {
+  flex: 1;
+  font-size: 18px;
+  color: #081e43;
+  font-weight: 300;
+}
+@media (max-width: 1679px) {
+  .multi-acc-wrap .list li .left-wrap span {
+    font-size: 16px;
+  }
+}
+@media (max-width: 1199px) {
+  .multi-acc-wrap .list li .left-wrap span {
+    font-size: 14px;
+  }
+}
+@media (max-width: 479px) {
+  .multi-acc-wrap .list li .left-wrap span {
+    font-size: 12px;
+  }
+}
+.multi-acc-wrap .list li .right-wrap {
+  width: 32px;
+}
+@media (max-width: 1679px) {
+  .multi-acc-wrap .list li .right-wrap {
+    width: 30px;
+  }
+}
+@media (max-width: 1199px) {
+  .multi-acc-wrap .list li .right-wrap {
+    width: 26px;
+  }
+}
+@media (max-width: 479px) {
+  .multi-acc-wrap .list li .right-wrap {
+    width: 20px;
+  }
+}
+.multi-acc-wrap .list li .right-wrap .img {
+  max-width: 100%;
+}
+.multi-acc-wrap .list li + li {
+  margin-top: 15px;
 }
 
 /*# sourceMappingURL=popup.css.map */

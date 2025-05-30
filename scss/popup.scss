@@ -680,7 +680,10 @@
         @media ($sm-1199) {
             font-size: 18px;
         }
-        @media ($sm-767) { font-size: 16px; padding-bottom: 20px;}
+        @media ($sm-767) {
+            font-size: 16px;
+            padding-bottom: 20px;
+        }
     }
     .fields-center-wrap {
         display: flex;
@@ -1133,7 +1136,10 @@
         justify-content: end;
         gap: 20px;
         padding: 20px 0 0 0;
-        @media ($sm-479) {flex-direction: column; gap: 10px;}
+        @media ($sm-479) {
+            flex-direction: column;
+            gap: 10px;
+        }
         .btn {
             cursor: pointer;
             border: 0;
@@ -1154,7 +1160,9 @@
                 height: 38px;
                 gap: 10px;
             }
-             @media ($sm-479) {width: 100%;}
+            @media ($sm-479) {
+                width: 100%;
+            }
             &.submit {
                 background: #bc2036;
                 color: #ffffff;
@@ -3865,7 +3873,9 @@
 
             .grade-det-col {
                 margin-bottom: 6px;
-                @media ($sm-767) { padding-right: 0 !important;}
+                @media ($sm-767) {
+                    padding-right: 0 !important;
+                }
             }
             .grade-det-card {
                 height: 100%;
@@ -3902,15 +3912,18 @@
             max-width: 95%;
         }
     }
-    .form-wrap{padding-top: 10px;
-        .select-items-outer{max-height: 250px;
-    min-height: 250px;
+    .form-wrap {
+        padding-top: 10px;
+        .select-items-outer {
+            max-height: 250px;
+            min-height: 250px;
             overflow-y: auto;
-                overflow-x: hidden;
-                scrollbar-color: #7697c1 #fff;
-                scrollbar-width: thin;
-                @media ($sm-767) {}
-}
+            overflow-x: hidden;
+            scrollbar-color: #7697c1 #fff;
+            scrollbar-width: thin;
+            @media ($sm-767) {
+            }
+        }
     }
     .close {
         right: 35px;
@@ -3944,12 +3957,14 @@
             }
             @media ($sm-579) {
                 padding: 10px 10px;
-                
             }
         }
         .search-item {
             margin-right: 15px;
-            @media ($sm-579) {width: 100%; margin-right: 0;}
+            @media ($sm-579) {
+                width: 100%;
+                margin-right: 0;
+            }
         }
         .search-inp {
             width: 450px;
@@ -5680,51 +5695,125 @@ h2.react-datepicker__current-month {
     min-width: 150px !important;
 }
 
-
-.edit-profile-modal{
-    .custom-dialog{max-width: 730px;
-        @media ($sm-767) { max-width: 95%; margin: 0 auto; }
+.edit-profile-modal {
+    .custom-dialog {
+        max-width: 730px;
+        @media ($sm-767) {
+            max-width: 95%;
+            margin: 0 auto;
+        }
     }
-    .popup-wrap{
-        @media ($sm-767) { padding: 15px 20px;}
-        .section-wrap{padding-bottom: 20px;
-            @media ($sm-1679) { padding-bottom: 10px;}
+    .popup-wrap {
+        @media ($sm-767) {
+            padding: 15px 20px;
         }
-        .user-wrap{ width: 140px; height: 140px;
-            .img{border-radius: 50%;}
-            .edit{ width: 53px; top: inherit; bottom: -10px; right: -10px;
-                @media ($sm-1679) { right: 0; width: 44px;}
+        .section-wrap {
+            padding-bottom: 20px;
+            @media ($sm-1679) {
+                padding-bottom: 10px;
             }
         }
-        .sub-title{font-size: 16px; color:#0D295B; font-weight: 600; padding: 0 0 25px 0;
-            @media ($sm-1679) {font-size: 14px; padding: 0 0 15px 0;}
-        }
-        .upload-wrap{display: flex; align-items: center; justify-content: center; padding: 10px; border: 2px dotted #BC2036; border-radius: 10px; min-height: 135px; 
-            @media ($sm-1679) { min-height: 100px;}
-            .content-wrap{display: flex; align-items: center; flex-direction: column; gap: 15px;
-                .img{ width: 35px;
-                    @media ($sm-1679) {width: 30px;}
+        .user-wrap {
+            width: 140px;
+            height: 140px;
+            .img {
+                border-radius: 50%;
+            }
+            .edit {
+                width: 53px;
+                top: inherit;
+                bottom: -10px;
+                right: -10px;
+                @media ($sm-1679) {
+                    right: 0;
+                    width: 44px;
                 }
-            .txt{display: block; font-size: 13px; color: #292D32; font-weight: 500; 
-                @media ($sm-1679) {font-size: 12px;}
-            }
             }
         }
-        .form-wrap{
+        .sub-title {
+            font-size: 16px;
+            color: #0d295b;
+            font-weight: 600;
+            padding: 0 0 25px 0;
+            @media ($sm-1679) {
+                font-size: 14px;
+                padding: 0 0 15px 0;
+            }
+        }
+        .upload-wrap {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px;
+            border: 2px dotted #bc2036;
+            border-radius: 10px;
+            min-height: 135px;
+            @media ($sm-1679) {
+                min-height: 100px;
+            }
+            .content-wrap {
+                display: flex;
+                align-items: center;
+                flex-direction: column;
+                gap: 0;
+                position: relative;
+                .img {
+                    width: 80px;
+                    height: 80px;
+                    border-radius: 50%;
+                    object-fit: cover;
+                    @media ($sm-1679) {
+                        width: 60px;
+                        height: 60px;
+                    }
+                }
+                .edit {
+                    position: absolute;
+                    right: -4px;
+                    bottom: -4px;
+                    width: 24px;
+                }
+                .txt {
+                    display: block;
+                    font-size: 13px;
+                    color: #292d32;
+                    font-weight: 500;
+                    @media ($sm-1679) {
+                        font-size: 12px;
+                    }
+                }
+            }
+        }
+        .form-wrap {
             scrollbar-color: #7697c1 #fff;
-                scrollbar-width: thin;
-                max-height: calc(100vh - 345px); overflow-y: auto; overflow-x: hidden; margin: 0 -10px 0 0;padding: 0 10px 0 0;
+            scrollbar-width: thin;
+            max-height: calc(100vh - 190px);
+            overflow-y: auto;
+            overflow-x: hidden;
+            margin: 0 -10px 0 0;
+            padding: 0 10px 0 0;
         }
     }
 }
 
-.bulkimport-modal{ 
-    .custom-dialog{width: 100%; max-width: 780px; margin-left: auto; margin-right: auto;
-         @media ($sm-1679) {max-width: 700px;}
-         @media ($sm-767) { max-width: 95%; }
+.bulkimport-modal {
+    .custom-dialog {
+        width: 100%;
+        max-width: 780px;
+        margin-left: auto;
+        margin-right: auto;
+        @media ($sm-1679) {
+            max-width: 700px;
+        }
+        @media ($sm-767) {
+            max-width: 95%;
+        }
     }
-    .form-wrap{padding: 0 20px;
-        @media ($sm-767) {padding: 0;}
+    .form-wrap {
+        padding: 0 20px;
+        @media ($sm-767) {
+            padding: 0;
+        }
     }
     .upload-box {
         border: 2px dashed #bc2036;
@@ -5735,7 +5824,8 @@ h2.react-datepicker__current-month {
         display: flex;
         align-items: center;
         justify-content: center;
-        flex-direction: column; margin: 0 0 20px 0;
+        flex-direction: column;
+        margin: 0 0 20px 0;
         @media ($sm-1679) {
             padding: 15px;
         }
@@ -5751,7 +5841,9 @@ h2.react-datepicker__current-month {
             font-weight: 500;
             font-size: 18px;
             text-align: center;
-            color: #292d32; padding: 0 0 5px 0; margin: 0;
+            color: #292d32;
+            padding: 0 0 5px 0;
+            margin: 0;
             @media ($sm-1679) {
                 font-size: 16px;
             }
@@ -5762,8 +5854,14 @@ h2.react-datepicker__current-month {
                 font-size: 12px;
             }
         }
-        .support{color: #9C98B7; font-size: 12px; font-weight: 400; padding: 0 0 10px 0;
-            @media ($sm-1679) {font-size: 10px;}
+        .support {
+            color: #9c98b7;
+            font-size: 12px;
+            font-weight: 400;
+            padding: 0 0 10px 0;
+            @media ($sm-1679) {
+                font-size: 10px;
+            }
         }
         .browse {
             background-color: #ffe5e9;
@@ -5788,15 +5886,194 @@ h2.react-datepicker__current-month {
             }
         }
     }
-    .download-wrap{border-radius: 15px; background:#FFF7F8; display: flex; justify-content: center; padding: 20px;
-        @media ($sm-1679) { padding: 15px;}
-        .btn-download{cursor: pointer; outline: 0; width: 195px; display: flex; align-items: center; justify-content: center; height: 42px; gap: 10px; background: #fff; border: 1px solid #BC2036; border-radius: 20px;
-            @media ($sm-1679) {width: 169px; height: 40px;}
-            @media ($sm-579) { width: 150px; height: 36px;}
-            img{ width: 15px;
-                @media ($sm-1679) {width: 12px;}
+    .download-wrap {
+        border-radius: 15px;
+        background: #fff7f8;
+        display: flex;
+        justify-content: center;
+        padding: 20px;
+        @media ($sm-1679) {
+            padding: 15px;
+        }
+        .btn-download {
+            cursor: pointer;
+            outline: 0;
+            width: 195px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 42px;
+            gap: 10px;
+            background: #fff;
+            border: 1px solid #bc2036;
+            border-radius: 20px;
+            @media ($sm-1679) {
+                width: 169px;
+                height: 40px;
             }
-            span{ font-size: 12px; color:#BC2036; font-weight: 500;}
+            @media ($sm-579) {
+                width: 150px;
+                height: 36px;
+            }
+            img {
+                width: 15px;
+                @media ($sm-1679) {
+                    width: 12px;
+                }
+            }
+            span {
+                font-size: 12px;
+                color: #bc2036;
+                font-weight: 500;
+            }
+        }
+    }
+}
+
+.active-acc-modal{
+    .custom-dialog{width: 100%; max-width: 100%; margin-left: 0; margin-right: 0;}
+}
+.multi-acc-wrap {
+    background: #0b224b url(../img/multi-use-bg.svg) no-repeat right bottom;
+    width: 580px;
+    border-radius: 20px;
+    padding: 90px 50px; margin: 0 auto;
+    @media ($sm-1679) {
+        padding: 50px 30px;
+        width: 500px;
+        background-size: 500px;
+    }
+    @media ($sm-991) {
+        width: 450px;
+        background-size: 450px;
+    }
+    @media ($sm-479) {
+        width: 95%;
+    }
+    .title-wrap {
+        padding-bottom: 30px;
+        @media ($sm-1679) {
+            padding-bottom: 20px;
+        }
+        .title1 {
+            font-size: 22px;
+            color: #ffffff;
+            font-weight: 300;
+            padding: 0 0 5px 0;
+            @media ($sm-1679) {
+                font-size: 20px;
+            }
+            @media ($sm-991) {
+                font-size: 18px;
+            }
+            @media ($sm-479) {
+                font-size: 16px;
+            }
+        }
+        .title2 {
+            font-size: 15px;
+            color: #ffffff;
+            font-weight: 300;
+            @media ($sm-1679) {
+                font-size: 14px;
+            }
+            @media ($sm-991) {
+                font-size: 12px;
+            }
+        }
+    }
+    .list {
+        margin: 0;
+        padding: 0;
+        li {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: linear-gradient(
+                90deg,
+                rgba(206, 223, 253, 0.86) 0%,
+                rgba(181, 202, 241, 0.86) 52%,
+                rgba(159, 184, 231, 0.86) 100%
+            );
+            border-radius: 30px;
+            border: 1px solid #e6efff;
+            padding: 20px 25px;
+            gap: 15px;
+            @media ($sm-1679) {
+                padding: 15px;
+            }
+            @media ($sm-991) {
+                border-radius: 20px;
+                padding: 10px;
+            }
+            .link {
+                text-decoration: none;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                width: 100%;
+                gap: 15px;
+            }
+            .left-wrap {
+                display: flex;
+                gap: 20px;
+                align-items: center;
+                flex: 1;
+                @media ($sm-1679) {
+                    gap: 10px;
+                }
+                .img {
+                    width: 55px;
+                    height: 55px;
+                    object-fit: cover;
+                    border-radius: 50%;
+                    @media ($sm-1679) {
+                        width: 45px;
+                        height: 45px;
+                    }
+                    @media ($sm-1199) {
+                        width: 40px;
+                        height: 40px;
+                    }
+                    @media ($sm-479) {
+                        width: 35px;
+                        height: 35px;
+                    }
+                }
+                span {
+                    flex: 1;
+                    font-size: 18px;
+                    color: #081e43;
+                    font-weight: 300;
+                    @media ($sm-1679) {
+                        font-size: 16px;
+                    }
+                    @media ($sm-1199) {
+                        font-size: 14px;
+                    }
+                    @media ($sm-479) {
+                        font-size: 12px;
+                    }
+                }
+            }
+            .right-wrap {
+                width: 32px;
+                @media ($sm-1679) {
+                    width: 30px;
+                }
+                @media ($sm-1199) {
+                    width: 26px;
+                }
+                @media ($sm-479) {
+                    width: 20px;
+                }
+                .img {
+                    max-width: 100%;
+                }
+            }
+            & + li {
+                margin-top: 15px;
+            }
         }
     }
 }
