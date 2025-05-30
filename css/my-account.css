@@ -109,6 +109,7 @@
 .my-account-content-wrap .account-details-wrap {
   display: flex;
   align-items: start;
+  justify-content: center;
   gap: 70px;
   height: calc(100vh - 275px);
   overflow-y: auto;
@@ -128,7 +129,7 @@
   }
 }
 .my-account-content-wrap .account-details-wrap .left-wrap {
-  width: 515px;
+  width: 830px;
   border-radius: 18px;
   border: 1px solid #d5e5ef;
   padding: 36px;
@@ -136,17 +137,12 @@
 @media (max-width: 1679px) {
   .my-account-content-wrap .account-details-wrap .left-wrap {
     padding: 20px;
-    width: 490px;
-  }
-}
-@media (max-width: 1480px) {
-  .my-account-content-wrap .account-details-wrap .left-wrap {
-    width: 420px;
+    width: 700px;
   }
 }
 @media (max-width: 1199px) {
   .my-account-content-wrap .account-details-wrap .left-wrap {
-    width: 300px;
+    width: 600px;
   }
 }
 @media (max-width: 991px) {
@@ -158,13 +154,13 @@
   display: flex;
   align-items: center;
   border-bottom: 1px solid rgba(30, 70, 144, 0.21);
-  padding-bottom: 35px;
-  margin-bottom: 35px;
+  padding-bottom: 20px;
+  margin-bottom: 20px;
 }
 @media (max-width: 1679px) {
   .my-account-content-wrap .account-details-wrap .left-wrap .my-ac-head-wrap {
-    padding-bottom: 20px;
-    margin-bottom: 20px;
+    padding-bottom: 15px;
+    margin-bottom: 15px;
   }
 }
 @media (max-width: 479px) {
@@ -177,6 +173,7 @@
 .my-account-content-wrap .account-details-wrap .left-wrap .my-ac-head-wrap .img {
   width: 94px;
   height: 94px;
+  position: relative;
 }
 @media (max-width: 1679px) {
   .my-account-content-wrap .account-details-wrap .left-wrap .my-ac-head-wrap .img {
@@ -190,23 +187,41 @@
     height: 50px;
   }
 }
-.my-account-content-wrap .account-details-wrap .left-wrap .my-ac-head-wrap .img img {
+.my-account-content-wrap .account-details-wrap .left-wrap .my-ac-head-wrap .img .profile-img {
   width: 94px;
   height: 94px;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   border-radius: 50%;
 }
 @media (max-width: 1679px) {
-  .my-account-content-wrap .account-details-wrap .left-wrap .my-ac-head-wrap .img img {
+  .my-account-content-wrap .account-details-wrap .left-wrap .my-ac-head-wrap .img .profile-img {
     width: 70px;
     height: 70px;
   }
 }
 @media (max-width: 991px) {
-  .my-account-content-wrap .account-details-wrap .left-wrap .my-ac-head-wrap .img img {
+  .my-account-content-wrap .account-details-wrap .left-wrap .my-ac-head-wrap .img .profile-img {
     width: 50px;
     height: 50px;
+  }
+}
+.my-account-content-wrap .account-details-wrap .left-wrap .my-ac-head-wrap .img .edit {
+  width: 31px;
+  height: 31px;
+  position: absolute;
+  right: 0;
+  bottom: 0;
+}
+@media (max-width: 1679px) {
+  .my-account-content-wrap .account-details-wrap .left-wrap .my-ac-head-wrap .img .edit {
+    width: 25px;
+    height: 25px;
+  }
+}
+@media (max-width: 991px) {
+  .my-account-content-wrap .account-details-wrap .left-wrap .my-ac-head-wrap .img .edit {
+    width: 23px;
+    height: 23px;
   }
 }
 .my-account-content-wrap .account-details-wrap .left-wrap .my-ac-head-wrap .content-wrap {
@@ -249,15 +264,79 @@
     font-size: 12px;
   }
 }
+.my-account-content-wrap .account-details-wrap .left-wrap .account-logo-wrap {
+  border-bottom: 1px solid rgba(30, 70, 144, 0.21);
+  padding: 0 0 25px 0;
+  margin: 0 0 25px 0;
+}
+@media (max-width: 1679px) {
+  .my-account-content-wrap .account-details-wrap .left-wrap .account-logo-wrap {
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+  }
+}
+.my-account-content-wrap .account-details-wrap .left-wrap .account-logo-wrap .addlogo-wrap {
+  border-radius: 12px;
+  background: #f0f6ff;
+  padding: 10px;
+  width: 125px;
+  height: 125px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+@media (max-width: 1679px) {
+  .my-account-content-wrap .account-details-wrap .left-wrap .account-logo-wrap .addlogo-wrap {
+    width: 100px;
+    height: 100px;
+  }
+}
+@media (max-width: 991px) {
+  .my-account-content-wrap .account-details-wrap .left-wrap .account-logo-wrap .addlogo-wrap {
+    width: 80px;
+    height: 80px;
+  }
+}
+.my-account-content-wrap .account-details-wrap .left-wrap .account-logo-wrap .addlogo-wrap .img {
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+@media (max-width: 1679px) {
+  .my-account-content-wrap .account-details-wrap .left-wrap .account-logo-wrap .addlogo-wrap .img {
+    width: 30px;
+    height: 30px;
+  }
+}
+@media (max-width: 991px) {
+  .my-account-content-wrap .account-details-wrap .left-wrap .account-logo-wrap .addlogo-wrap .img {
+    width: 25px;
+    height: 25px;
+  }
+}
+.my-account-content-wrap .account-details-wrap .left-wrap .account-logo-wrap .addlogo-wrap .txt {
+  font-family: "Raleway", sans-serif;
+  font-size: 13px;
+  color: #69a1ff;
+  font-weight: 500;
+}
+@media (max-width: 1679px) {
+  .my-account-content-wrap .account-details-wrap .left-wrap .account-logo-wrap .addlogo-wrap .txt {
+    font-size: 12px;
+  }
+}
 .my-account-content-wrap .account-details-wrap .left-wrap .my-ac-detail-wrap {
   border-bottom: 1px solid rgba(30, 70, 144, 0.21);
-  padding: 0 0 35px 0;
-  margin: 0 0 50px 0;
+  padding: 0 0 25px 0;
+  margin: 0 0 25px 0;
 }
 @media (max-width: 1679px) {
   .my-account-content-wrap .account-details-wrap .left-wrap .my-ac-detail-wrap {
-    padding-bottom: 30px;
-    margin-bottom: 30px;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
   }
 }
 .my-account-content-wrap .account-details-wrap .left-wrap .my-ac-detail-wrap .listing-outer-wrap {
@@ -314,11 +393,11 @@
     width: 100%;
   }
 }
-.my-account-content-wrap .account-details-wrap .left-wrap .my-ac-detail-wrap .listing.listing {
-  margin-top: 50px;
+.my-account-content-wrap .account-details-wrap .left-wrap .my-ac-detail-wrap .listing + .listing {
+  margin-top: 35px;
 }
 @media (max-width: 1679px) {
-  .my-account-content-wrap .account-details-wrap .left-wrap .my-ac-detail-wrap .listing.listing {
+  .my-account-content-wrap .account-details-wrap .left-wrap .my-ac-detail-wrap .listing + .listing {
     margin-top: 20px;
   }
 }
@@ -340,6 +419,11 @@
     gap: 15px;
   }
 }
+@media (max-width: 767px) {
+  .my-account-content-wrap .account-details-wrap .left-wrap .social-link-wrap .listing li {
+    border-radius: 10px;
+  }
+}
 .my-account-content-wrap .account-details-wrap .left-wrap .social-link-wrap .listing li .img {
   width: 34px;
   height: 34px;
@@ -358,10 +442,16 @@
   color: #0d295b;
   font-weight: 600;
   line-height: 1.4;
+  flex: 1;
 }
 @media (max-width: 1679px) {
   .my-account-content-wrap .account-details-wrap .left-wrap .social-link-wrap .listing li .des {
     font-size: 14px;
+  }
+}
+@media (max-width: 767px) {
+  .my-account-content-wrap .account-details-wrap .left-wrap .social-link-wrap .listing li .des {
+    font-size: 12px;
   }
 }
 .my-account-content-wrap .account-details-wrap .left-wrap .social-link-wrap .listing li .des a {
@@ -380,6 +470,24 @@
     padding: 0 0 20px 0;
   }
 }
+.my-account-content-wrap .account-details-wrap .right-wrap button {
+  background: none;
+  border: 0;
+  cursor: pointer;
+  background: #1e4690;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+  font-family: "Raleway", sans-serif;
+  padding: 5px 15px;
+  margin: 0 0 10px 0;
+  border-radius: 30px;
+}
+@media (max-width: 1679px) {
+  .my-account-content-wrap .account-details-wrap .right-wrap button {
+    font-size: 12px;
+  }
+}
 .my-account-content-wrap .account-details-wrap .right-wrap .change-logo-wrap {
   border-radius: 12px;
   padding: 35px 10px;
@@ -393,6 +501,18 @@
 @media (max-width: 991px) {
   .my-account-content-wrap .account-details-wrap .right-wrap .change-logo-wrap {
     padding: 20px;
+  }
+}
+.my-account-content-wrap .account-details-wrap .right-wrap .change-logo-wrap .icon {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+@media (max-width: 1679px) {
+  .my-account-content-wrap .account-details-wrap .right-wrap .change-logo-wrap .icon {
+    width: 60px;
+    height: 60px;
   }
 }
 .my-account-content-wrap .account-details-wrap .right-wrap .change-logo-wrap .img {
@@ -965,6 +1085,7 @@
   align-items: center;
   justify-content: center;
   padding: 5px 10px;
+  width: 100%;
 }
 @media (max-width: 1679px) {
   .my-account-content-wrap .my-password-wrap .change-pass-wrap .btn-wrap .link {
@@ -977,3 +1098,5 @@
     font-size: 14px;
   }
 }
+
+/*# sourceMappingURL=my-account.css.map */
