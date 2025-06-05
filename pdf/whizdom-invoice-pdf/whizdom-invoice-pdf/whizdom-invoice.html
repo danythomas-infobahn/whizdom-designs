@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,shrink-to-fit=no">
+    <title>Whizdom Invoice</title>
+    <link href="https://fonts.googleapis.com/css2?family=Arial:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <style>
+        @page {
+        size: A4;
+        margin: 40px 0 0 ;
+        }
+        @media print {
+            .assesment-blk{
+                break-inside: avoid;
+            }
+            .footer{
+                width: 100% !important;
+                bottom: 0 !important;
+                top: auto !important;
+                left: 0 !important;
+                right: 0 !important;
+            }
+
+            /***Always insert a page break before the element***/
+.pb_before {
+           page-break-before: always !important;
+       }
+
+/***Always insert a page break after the element***/
+       .pb_after {
+           page-break-after: always !important;
+       }
+
+/***Avoid page break before the element (if possible)***/
+       .pb_before_avoid {
+           page-break-before: avoid !important;
+       }
+
+/***Avoid page break after the element (if possible)***/
+       .pb_after_avoid {
+           page-break-after: avoid !important;
+       }
+
+/* Avoid page break inside the element (if possible) */
+       .pbi_avoid {
+           page-break-inside: avoid !important;
+       }
+        }
+    </style>
+</head>
+<body style="margin: 0;">
+    <div class="pdf-wrp" style="display: block; background-color: #fff; padding: 60px 73px;">
+        <header class="header" style="display: block; text-align: center; border-radius: 12px; padding: 0;">
+            <table width="100%" cellpadding="0" cellspacing="0" border="0" style="width: 100%; border-collapse: collapse; border: 0;">
+                <tbody>
+                    <tr>
+                         <td style="font-family: 'Arial', sans-serif; font-size:60px; line-height: 0.8; font-weight: 700; color: #1E4690; text-align: left; border-bottom: 1px solid #FFFFFF12; width: 310px;">
+                            Invoice
+                        </td>
+                        <td width="365" style="width: 365px; border-bottom: 1px solid #FFFFFF12; text-align: right;">
+                            <div class="logo" style="display: block;">
+                                <img style="height: 60px; margin: 0; border: none;" src="./logo.png" alt="">
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </header>
+        <div class="inner-wrp" style="">
+            <table width="100%" cellpadding="0" cellspacing="0" border="0" style="width: 100%; border-collapse: collapse; border: 0; margin-top: 10px;">
+                <tbody>
+                    <tr>
+                        <td style="border-bottom: 1px solid #10357630; padding: 35px 0;">
+                            <p style="font-family: 'Arial', sans-serif; font-weight: 400; font-size: 25px; line-height: 36px; color: #000000; text-align: left; margin: 6px;">Dalton Hwy<br> United States<br> 99708</p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="border-bottom: 1px solid #10357630; padding: 35px 0;">
+                            <table style="width: 100%; border-collapse: collapse; border: 0;">
+                                <tbody>
+                                    <td style="width: 50%;">
+                                        <h3 style="font-family: 'Arial', sans-serif; font-size: 28px; font-weight: 700; line-height: 1; color: #1E4690; margin:0 0 40px;">BILL TO</h3>
+                                        <p style="font-family: 'Arial', sans-serif; font-weight: 400; font-size: 25px; line-height: 36px; color: #000000; text-align: left; margin: 6px;">Dalton Hwy<br> United States<br> 99708</p>
+                                    </td>
+                                    <td style="width: 50%;">
+                                        <h3 style="font-family: 'Arial', sans-serif; font-size: 28px; font-weight: 700; line-height: 1; color: #1E4690; margin:0 0 40px;">SHIP TO</h3>
+                                        <p style="font-family: 'Arial', sans-serif; font-weight: 400; font-size: 25px; line-height: 36px; color: #000000; text-align: left; margin: 6px;">Dalton Hwy<br> United States<br> 99708</p>
+                                    </td>
+                                </tbody>
+                            </table>
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td style=" padding: 35px 0;">
+                            <table style="width: 100%; border-collapse: collapse; border: 0;">
+                                <tbody>
+                                    <td style="vertical-align: top; width: 50%;">
+                                        <h3 style="font-family: 'Arial', sans-serif; font-size: 28px; font-weight: 700; line-height: 1; color: #1E4690; margin:0 0 40px;">Payment Info:</h3>
+                                        <p style="font-family: 'Arial', sans-serif; font-weight: 400; font-size: 22px; line-height: 36px; color: #000000; text-align: left; margin: 6px;">Account : <span style="font-family: 'Arial', sans-serif; font-weight: 400; font-size: 22px; color: #5e5e5fa8;">1234 678 098 345</span></p>
+                                        <p style="font-family: 'Arial', sans-serif; font-weight: 400; font-size: 22px; line-height: 36px; color: #000000; text-align: left; margin: 6px;">A.C Name : <span style="font-family: 'Arial', sans-serif; font-weight: 400; font-size: 22px; color: #5e5e5fa8;">Tony Stark</span></p>
+                                        <p style="font-family: 'Arial', sans-serif; font-weight: 400; font-size: 22px; line-height: 36px; color: #000000; text-align: left; margin: 6px;">Bank Detalis : <span style="font-family: 'Arial', sans-serif; font-weight: 400; font-size: 22px; color: #5e5e5fa8;">Detalis</span></p>
+                                    </td>
+                                    <td style="vertical-align: top;">
+                                        <h3 style="font-family: 'Arial', sans-serif; font-size: 28px; font-weight: 700; line-height: 1; color: #1E4690; margin:0 0 40px;">Invoice:</h3>
+                                        <p style="font-family: 'Arial', sans-serif; font-weight: 400; font-size: 22px; line-height: 36px; color: #000000; text-align: left; margin: 6px;">Bank Detalis : <span style="font-family: 'Arial', sans-serif; font-weight: 400; font-size: 22px; color: #5e5e5fa8;">Detalis</span></p>
+                                    </td>
+                                </tbody>
+                            </table>
+                        </td>
+                    </tr>
+                </tbody>
+                </table>
+            <div class="pb_after"></div>
+            <div class="subject-blk" style="display: block; padding:0px; background-color: #0280CD05; border-bottom-right-radius: 8px; border-bottom-left-radius: 8px; margin-bottom: 16px;">
+                <table width="100%" cellpadding="0" cellspacing="0" border="0" style="width: 100%; border-collapse: collapse; border: 0; margin-top: 10px;">
+                <thead>
+                    <tr>
+                        <th style="width: 94px; font-family: 'Arial', sans-serif; font-weight: 500; font-size: 23px; border-top-left-radius: 20px; background-color: #BC2036; color: #fff; text-transform: uppercase; padding:30px 42px 25px 40px; border: 0px; line-height: 1; height: 65px;">SL</th>
+                        <th style="font-family: 'Arial', sans-serif; font-weight: 500; font-size: 23px; background-color: #BC2036; color: #fff; text-transform: uppercase; text-align: left; border: 0px; line-height: 1; padding:30px 20px 25px; height: 65px;">Item Description</th>
+                        <th style="font-family: 'Arial', sans-serif; font-weight: 500; font-size: 23px; border-top-right-radius: 20px; background-color: #BC2036; color: #fff; text-transform: uppercase; text-align: left; border: 0px; line-height: 1; padding:30px 20px 25px; height: 65px;">Price</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="width: 5%; padding:30px 20px 25px 40px; background-color: #f8fbff;">
+                          <h3 style="font-family: 'Arial', sans-serif; font-weight: 400; font-size: 25px; color: #000000; text-align: left; line-height: 20px; margin: 6px;">1</h3>
+                        </td>
+                        <td style="width: 60%; text-align: left; background-color: #f8fbff; padding:30px 20px 25px;">
+                            <h3 style="font-family: 'Arial', sans-serif; font-weight: 400; font-size: 25px; color: #000000; text-align: left; line-height: 20px; margin: 6px;">Strategic session</h3>
+                        </td>
+                        <td style="width: 25%; text-align: left; background-color: #f8fbff; padding-right: 20px;">
+                            <h3 style="font-family: 'Arial', sans-serif; font-weight: 400; font-size: 25px; color: #000000;text-align: left; line-height: 13px; margin: 6px; display: block; clear: both;"><span style="font-family: 'Arial', sans-serif; font-weight: 400; font-size: 24px;">$ 1 000. 00</span></h3>
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td style="width: 5%; padding:30px 20px 25px 40px; background-color: #E5EEFF;">
+                          <h3 style="font-family: 'Arial', sans-serif; font-weight: 400; font-size: 25px; color: #000000; text-align: left; line-height: 20px; margin: 6px;">2</h3>
+                        </td>
+                        <td style="width: 60%; text-align: left; background-color: #E5EEFF; padding:30px 20px 25px;">
+                            <h3 style="font-family: 'Arial', sans-serif; font-weight: 400; font-size: 25px; color: #000000; text-align: left; line-height: 20px; margin: 6px;">Analysis of the activities of the brand and competitors,</h3>
+                        </td>
+                        <td style="width: 25%; text-align: left; background-color: #E5EEFF; padding-right: 20px;">
+                            <h3 style="font-family: 'Arial', sans-serif; font-weight: 400; font-size: 25px; color: #000000;text-align: left; line-height: 13px; margin: 6px; display: block; clear: both;"><span style="font-family: 'Arial', sans-serif; font-weight: 400; font-size: 24px;">$ 1 000. 00</span></h3>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="width: 5%; padding:30px 20px 25px 40px; background-color: #f8fbff">
+                          <h3 style="font-family: 'Arial', sans-serif; font-weight: 400; font-size: 25px; color: #000000; text-align: left; line-height: 20px; margin: 6px;">3</h3>
+                        </td>
+                        <td style="width: 60%; text-align: left; background-color: #f8fbff; padding:30px 20px 25px;">
+                            <h3 style="font-family: 'Arial', sans-serif; font-weight: 400; font-size: 25px; color: #000000; text-align: left; line-height: 20px; margin: 6px;">Development of a creative concept</h3>
+                        </td>
+                        <td style="width: 25%; text-align: left; background-color: #f8fbff; padding-right: 20px;">
+                            <h3 style="font-family: 'Arial', sans-serif; font-weight: 400; font-size: 25px; color: #000000;text-align: left; line-height: 13px; margin: 6px; display: block; clear: both;"><span style="font-family: 'Arial', sans-serif; font-weight: 400; font-size: 24px;">$ 1 000. 00</span></h3>
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td style="width: 5%; padding:30px 20px 25px 40px; background-color: #E5EEFF;">
+                          <h3 style="font-family: 'Arial', sans-serif; font-weight: 400; font-size: 25px; color: #000000; text-align: left; line-height: 20px; margin: 6px;">4</h3>
+                        </td>
+                        <td style="width: 60%; text-align: left; background-color: #E5EEFF;padding:30px 20px 25px;">
+                            <h3 style="font-family: 'Arial', sans-serif; font-weight: 400; font-size: 25px; color: #000000; text-align: left; line-height: 20px; margin: 6px;">Strategic session</h3>
+                        </td>
+                        <td style="width: 25%; text-align: left; background-color: #E5EEFF; padding-right: 20px;">
+                            <h3 style="font-family: 'Arial', sans-serif; font-weight: 400; font-size: 25px; color: #000000;text-align: left; line-height: 13px; margin: 6px; display: block; clear: both;"><span style="font-family: 'Arial', sans-serif; font-weight: 400; font-size: 24px;">$ 1 000. 00</span></h3>
+                        </td>
+                    </tr>
+                                        <tr>
+                        <td style="width: 5%; padding:30px 20px 25px 40px; background-color: #f8fbff">
+                          <h3 style="font-family: 'Arial', sans-serif; font-weight: 400; font-size: 25px; color: #000000; text-align: left; line-height: 20px; margin: 6px;">5</h3>
+                        </td>
+                        <td style="width: 60%; text-align: left; background-color: #f8fbff; padding:30px 20px 25px;">
+                            <h3 style="font-family: 'Arial', sans-serif; font-weight: 400; font-size: 25px; color: #000000; text-align: left; line-height: 20px; margin: 6px;">Analysis of the activities of the brand and competitors,</h3>
+                        </td>
+                        <td style="width: 25%; text-align: left; background-color: #f8fbff; padding-right: 20px;">
+                            <h3 style="font-family: 'Arial', sans-serif; font-weight: 400; font-size: 25px; color: #000000;text-align: left; line-height: 13px; margin: 6px; display: block; clear: both;"><span style="font-family: 'Arial', sans-serif; font-weight: 400; font-size: 24px;">$ 1 000. 00</span></h3>
+                        </td>
+                    </tr>
+                </tbody>
+                </table>
+            </div>
+
+            <table width="100%" cellpadding="0" cellspacing="0" border="0" style="width: 100%; border-collapse: collapse; border: 0; margin-top: 10px;">
+                <tbody>
+                    <tr>
+                        <td style=" border-top: 1px solid #10357630; padding: 35px 0 72px;">
+                            <p style="font-family: 'Arial', sans-serif; font-weight: 400; font-size: 22px; line-height: 36px; color: #1E4690; text-align: right; margin: 6px;">SubTotal : <span style="font-family: 'Arial', sans-serif; font-weight: 400; font-size: 22px; color: #000000; width: 250px; display: inline-block;">$ 22 000. 00</span></p>
+                            <p style="font-family: 'Arial', sans-serif; font-weight: 400; font-size: 22px; line-height: 36px; color: #1E4690; text-align: right; margin: 6px;">Tax: VAT 12% : <span style="font-family: 'Arial', sans-serif; font-weight: 400; font-size: 22px; color: #000000; width: 250px; display: inline-block;">$ 2 640. 00</span></p>
+                            <p style="font-family: 'Arial', sans-serif; font-weight: 700; font-size: 22px; line-height: 36px; color: #1E4690; text-align: right; margin: 6px;">Total: <span style="font-family: 'Arial', sans-serif; font-weight: 700; font-size: 35px; color: #000000; width: 250px;display: inline-block;">$24 640. 00</span></p>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>    
+
+            <table width="100%" cellpadding="0" cellspacing="0" border="0" style="width: 100%; border-collapse: collapse; border: 0; margin-top: 10px;">
+                <tbody>
+                    <tr>
+                        <td style=" border-top: 1px solid #10357630; text-align: center;">
+                            <span style="font-family: 'Arial', sans-serif; font-weight: 400; font-size: 22px; line-height: 36px; color: #000; text-align: center; margin: 6px;">Authorized sign</span>
+                        </td>
+                         <td style="border: none; width: 70%;"></td>
+                    </tr>
+                </tbody>
+            </table>  
+            
+           
+
+        </div>
+    </div>
+</body>
+</html>

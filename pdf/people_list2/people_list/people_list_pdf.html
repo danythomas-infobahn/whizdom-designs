@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,shrink-to-fit=no">
+    <title>Whizdom Invoice</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Arial:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <style>
+        @page {
+            size: A4;
+            margin: 40px 0 0;
+        }
+
+        @media print {
+            .assesment-blk {
+                break-inside: avoid;
+            }
+
+            .footer {
+                width: 100% !important;
+                bottom: 0 !important;
+                top: auto !important;
+                left: 0 !important;
+                right: 0 !important;
+            }
+
+            /***Always insert a page break before the element***/
+            .pb_before {
+                page-break-before: always !important;
+            }
+
+            /***Always insert a page break after the element***/
+            .pb_after {
+                page-break-after: always !important;
+            }
+
+            /***Avoid page break before the element (if possible)***/
+            .pb_before_avoid {
+                page-break-before: avoid !important;
+            }
+
+            /***Avoid page break after the element (if possible)***/
+            .pb_after_avoid {
+                page-break-after: avoid !important;
+            }
+
+            /* Avoid page break inside the element (if possible) */
+            .pbi_avoid {
+                page-break-inside: avoid !important;
+            }
+        }
+    </style>
+</head>
+
+<body style="margin: 0; background-color: #EFF5FF; ">
+    <div class="pdf-wrp" style="display: block; background-color: #EFF5FF; padding: 60px 73px;">
+        <header class="header" style="display: block; text-align: center; border-radius: 12px; padding: 0;">
+            <table width="100%" cellpadding="0" cellspacing="0" border="0" style="width: 100%;
+               border-collapse: collapse;
+               border: 0;
+               border-bottom: 2px solid #e2ebfb;
+               margin: 0 0 25px 0; ">
+                <tbody>
+                    <tr>
+                        <td
+                            style="font-family: 'Arial', sans-serif; font-size:16px; line-height: 0.8; font-weight: 700; color: #0D295B; text-align: left; border-bottom: 1px solid #FFFFFF12; width: 310px;">
+                            <span><img src="img/ic_wi.png" alt=""></span>
+                            People List
+                        </td>
+                        <td width="365" style="width: 365px; border-bottom: 1px solid #FFFFFF12; text-align: right;">
+                            <div class="logo" style="display: block;">
+                                <img style="height: 50px; margin: 0 0 25px 0; border: none;"
+                                    src="./whizdom_logo_pdf.png" alt="">
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </header>
+        <div class="inner-wrp" style="width: 100%;">
+            <table width="100%" cellpadding="0" cellspacing="0"
+                style="width: 100%; border-collapse: collapse; border: 0; margin-top: 10px;">
+                <tbody>
+                    <tr>
+
+                        <!--   people_items-->
+                        <table wdth="100%"
+                            style="background-color: #fff; border-radius: 10px; padding: 10px; width: 100%; margin-bottom: 5px; border: 1px solid #d0dffb;">
+                            <tr>
+                                <td>
+                            <tr>
+                                <!-- Photo -->
+                                <td style="font-family: 'Arial', sans-serif; padding: 5px 10px; border-right: 1px solid #eee; width: 60px; text-align: center;"
+                                    rowspan="3">
+                                    <div
+                                        style=" background-color: #eee; border-radius: 100%; margin: auto; display: block; width: 55px;height: 55px; overflow: hidden;">
+                                        <img src="img/st_photo.png" alt="" style="width: 100%;">
+                                    </div>
+                                </td>
+                                <!-- First Name -->
+                                <td
+                                    style="font-family: 'Arial', sans-serif; padding: 6px 6px; border-right: 1px solid #eee; border-bottom: 1px solid #eee;">
+                                    <div
+                                        style="color: #1B1B1B; font-size: 10px; line-height: 14px; margin-bottom: 5px; width: 100%; display: block;">
+                                        First Name
+                                    </div>
+                                    <div
+                                        style="color: #8C97AB; font-size: 10px; line-height: 14px; margin-bottom: 0; width: 100%; display: block;">
+                                        Adam
+                                    </div>
+                                </td>
+                                <!-- Last Name -->
+                                <td
+                                    style="font-family: 'Arial', sans-serif; padding: 6px 6px; border-right: 1px solid #eee; border-bottom: 1px solid #eee;">
+                                    <div
+                                        style="color: #1B1B1B; font-size: 10px; line-height: 14px; margin-bottom: 5px; width: 100%; display: block;">
+                                        Last Name
+                                    </div>
+                                    <div
+                                        style="color: #8C97AB; font-size: 10px; line-height: 14px; margin-bottom: 0; width: 100%; display: block;">
+                                        Adam
+                                    </div>
+                                </td>
+                                <!-- Email Address-->
+                                <td
+                                    style="font-family: 'Arial', sans-serif; padding: 6px 6px; border-right: 1px solid #eee; border-bottom: 1px solid #eee;">
+                                    <div
+                                        style="color: #1B1B1B; font-size: 10px; line-height: 14px; margin-bottom: 5px; width: 100%; display: block;">
+                                        Email Address
+                                    </div>
+                                    <div
+                                        style="color: #8C97AB; font-size: 10px; line-height: 14px; margin-bottom: 0; width: 100%; display: block;">
+                                        adam@gmail.com
+                                    </div>
+                                </td>
+                                <!-- Phone Number -->
+                                <td
+                                    style="font-family: 'Arial', sans-serif; padding: 6px 6px; border-right: 1px solid #eee; border-bottom: 1px solid #eee;">
+                                    <div
+                                        style="color: #1B1B1B; font-size: 10px; line-height: 14px; margin-bottom: 5px; width: 100%; display: block;">
+                                        Phone Number
+                                    </div>
+                                    <div
+                                        style="color: #8C97AB; font-size: 10px; line-height: 14px; margin-bottom: 0; width: 100%; display: block;">
+                                        --
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td colspan="5">
+                                    <table style="width: 100%; border-bottom: 1px solid #eee;">
+                                        <tr>
+                                            <td style="font-family: 'Arial', sans-serif; font-size: 11px; font-weight: 500; padding: 6px 6px;"
+                                                colspan="5">
+                                                <b>
+                                                    Address
+                                                </b>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <!-- Address -->
+                                            <td style="font-family: 'Arial', sans-serif; padding: 6px 6px;" width="20%">
+                                                <div
+                                                    style="color: #1B1B1B; font-size: 10px; line-height: 14px; margin-bottom: 5px; width: 100%; display: block;">
+                                                    Address
+                                                </div>
+                                                <div
+                                                    style="color: #8C97AB; font-size: 10px; line-height: 14px; margin-bottom: 0; width: 100%; display: block;">
+                                                    -
+                                                </div>
+                                            </td>
+                                            <!-- City -->
+                                            <td style="font-family: 'Arial', sans-serif; padding: 6px 6px;" width="20%">
+                                                <div
+                                                    style="color: #1B1B1B; font-size: 10px; line-height: 14px; margin-bottom: 5px; width: 100%; display: block;">
+                                                    City
+                                                </div>
+                                                <div
+                                                    style="color: #8C97AB; font-size: 10px; line-height: 14px; margin-bottom: 0; width: 100%; display: block;">
+                                                    -
+                                                </div>
+                                            </td>
+                                            <!-- State -->
+                                            <td style="font-family: 'Arial', sans-serif; padding: 6px 6px;" width="20%">
+                                                <div
+                                                    style="color: #1B1B1B; font-size: 10px; line-height: 14px; margin-bottom: 5px; width: 100%; display: block;">
+                                                    State
+                                                </div>
+                                                <div
+                                                    style="color: #8C97AB; font-size: 10px; line-height: 14px; margin-bottom: 0; width: 100%; display: block;">
+                                                    -
+                                                </div>
+                                            </td>
+                                            <!-- ZIP -->
+                                            <td style="font-family: 'Arial', sans-serif; padding: 6px 6px;" width="20%">
+                                                <div
+                                                    style="color: #1B1B1B; font-size: 10px; line-height: 14px; margin-bottom: 5px; width: 100%; display: block;">
+                                                    ZIP
+                                                </div>
+                                                <div
+                                                    style="color: #8C97AB; font-size: 10px; line-height: 14px; margin-bottom: 0; width: 100%; display: block;">
+                                                    -
+                                                </div>
+                                            </td>
+                                            <!-- County -->
+                                            <td style="font-family: 'Arial', sans-serif; padding: 6px 6px;">
+                                                <div
+                                                    style="color: #1B1B1B; font-size: 10px; line-height: 14px; margin-bottom: 5px; width: 100%; display: block;">
+                                                    County
+                                                </div>
+                                                <div
+                                                    style="color: #8C97AB; font-size: 10px; line-height: 14px; margin-bottom: 0; width: 100%; display: block;">
+                                                    -
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td colspan="5">
+                                    <table style="width: 100%;">
+                                        <tr>
+                                            <td style="font-family: 'Arial', sans-serif; font-size: 11px; font-weight: 500; padding: 6px 6px;"
+                                                colspan="5">
+                                                <b>
+                                                    Salutations
+                                                </b>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <!-- Label -->
+                                            <td style="font-family: 'Arial', sans-serif; padding: 6px 6px;" width="20%">
+                                                <div
+                                                    style="color: #1B1B1B; font-size: 10px; line-height: 14px; margin-bottom: 5px; width: 100%; display: block;">
+                                                    Label
+                                                </div>
+                                                <div
+                                                    style="color: #8C97AB; font-size: 10px; line-height: 14px; margin-bottom: 0; width: 100%; display: block;">
+                                                    -
+                                                </div>
+                                            </td>
+                                            <!-- Formal-->
+                                            <td style="font-family: 'Arial', sans-serif; padding: 6px 6px;" width="20%">
+                                                <div
+                                                    style="color: #1B1B1B; font-size: 10px; line-height: 14px; margin-bottom: 5px; width: 100%; display: block;">
+                                                    Formal
+                                                </div>
+                                                <div
+                                                    style="color: #8C97AB; font-size: 10px; line-height: 14px; margin-bottom: 0; width: 100%; display: block;">
+                                                    -
+                                                </div>
+                                            </td>
+                                            <!-- Label-->
+                                            <td style="font-family: 'Arial', sans-serif; padding: 6px 6px;" width="20%">
+                                                <div
+                                                    style="color: #1B1B1B; font-size: 10px; line-height: 14px; margin-bottom: 5px; width: 100%; display: block;">
+                                                    Label
+                                                </div>
+                                                <div
+                                                    style="color: #8C97AB; font-size: 10px; line-height: 14px; margin-bottom: 0; width: 100%; display: block;">
+                                                    -
+                                                </div>
+                                            </td>
+                                            <!-- His-->
+                                            <td style="font-family: 'Arial', sans-serif; padding: 6px 6px;" width="20%">
+                                                <div
+                                                    style="color: #1B1B1B; font-size: 10px; line-height: 14px; margin-bottom: 5px; width: 100%; display: block;">
+                                                    His
+                                                </div>
+                                                <div
+                                                    style="color: #8C97AB; font-size: 10px; line-height: 14px; margin-bottom: 0; width: 100%; display: block;">
+                                                    -
+                                                </div>
+                                            </td>
+                                            <!-- Her-->
+                                            <td style="font-family: 'Arial', sans-serif; padding: 6px 6px;" width="20%">
+                                                <div
+                                                    style="color: #1B1B1B; font-size: 10px; line-height: 14px; margin-bottom: 5px; width: 100%; display: block;">
+                                                    Her
+                                                </div>
+                                                <div
+                                                    style="color: #8C97AB; font-size: 10px; line-height: 14px; margin-bottom: 0; width: 100%; display: block;">
+                                                    -
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+
+                        <!--   people_items-->
+                        <table wdth="100%"
+                            style="background-color: #fff; border-radius: 10px; padding: 10px; width: 100%; margin-bottom: 5px; border: 1px solid #d0dffb;">
+                            <tr>
+                                <td>
+                            <tr>
+                                <!-- Photo -->
+                                <td style="font-family: 'Arial', sans-serif; padding: 5px 10px; border-right: 1px solid #eee; width: 60px; text-align: center;"
+                                    rowspan="3">
+                                    <div
+                                        style=" background-color: #eee; border-radius: 100%; margin: auto; display: block; width: 55px;height: 55px; overflow: hidden;">
+                                        <img src="img/st_photo.png" alt="" style="width: 100%;">
+                                    </div>
+                                </td>
+                                <!-- First Name -->
+                                <td
+                                    style="font-family: 'Arial', sans-serif; padding: 6px 6px; border-right: 1px solid #eee; border-bottom: 1px solid #eee;">
+                                    <div
+                                        style="color: #1B1B1B; font-size: 10px; line-height: 14px; margin-bottom: 5px; width: 100%; display: block;">
+                                        First Name
+                                    </div>
+                                    <div
+                                        style="color: #8C97AB; font-size: 10px; line-height: 14px; margin-bottom: 0; width: 100%; display: block;">
+                                        Adam
+                                    </div>
+                                </td>
+                                <!-- Last Name -->
+                                <td
+                                    style="font-family: 'Arial', sans-serif; padding: 6px 6px; border-right: 1px solid #eee; border-bottom: 1px solid #eee;">
+                                    <div
+                                        style="color: #1B1B1B; font-size: 10px; line-height: 14px; margin-bottom: 5px; width: 100%; display: block;">
+                                        Last Name
+                                    </div>
+                                    <div
+                                        style="color: #8C97AB; font-size: 10px; line-height: 14px; margin-bottom: 0; width: 100%; display: block;">
+                                        Adam
+                                    </div>
+                                </td>
+                                <!-- Email Address-->
+                                <td
+                                    style="font-family: 'Arial', sans-serif; padding: 6px 6px; border-right: 1px solid #eee; border-bottom: 1px solid #eee;">
+                                    <div
+                                        style="color: #1B1B1B; font-size: 10px; line-height: 14px; margin-bottom: 5px; width: 100%; display: block;">
+                                        Email Address
+                                    </div>
+                                    <div
+                                        style="color: #8C97AB; font-size: 10px; line-height: 14px; margin-bottom: 0; width: 100%; display: block;">
+                                        adam@gmail.com
+                                    </div>
+                                </td>
+                                <!-- Phone Number -->
+                                <td
+                                    style="font-family: 'Arial', sans-serif; padding: 6px 6px; border-right: 1px solid #eee; border-bottom: 1px solid #eee;">
+                                    <div
+                                        style="color: #1B1B1B; font-size: 10px; line-height: 14px; margin-bottom: 5px; width: 100%; display: block;">
+                                        Phone Number
+                                    </div>
+                                    <div
+                                        style="color: #8C97AB; font-size: 10px; line-height: 14px; margin-bottom: 0; width: 100%; display: block;">
+                                        --
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td colspan="5">
+                                    <table style="width: 100%; border-bottom: 1px solid #eee;">
+                                        <tr>
+                                            <td style="font-family: 'Arial', sans-serif; font-size: 11px; font-weight: 500; padding: 6px 6px;"
+                                                colspan="5">
+                                                <b>
+                                                    Address
+                                                </b>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <!-- Address -->
+                                            <td style="font-family: 'Arial', sans-serif; padding: 6px 6px;" width="20%">
+                                                <div
+                                                    style="color: #1B1B1B; font-size: 10px; line-height: 14px; margin-bottom: 5px; width: 100%; display: block;">
+                                                    Address
+                                                </div>
+                                                <div
+                                                    style="color: #8C97AB; font-size: 10px; line-height: 14px; margin-bottom: 0; width: 100%; display: block;">
+                                                    -
+                                                </div>
+                                            </td>
+                                            <!-- City -->
+                                            <td style="font-family: 'Arial', sans-serif; padding: 6px 6px;" width="20%">
+                                                <div
+                                                    style="color: #1B1B1B; font-size: 10px; line-height: 14px; margin-bottom: 5px; width: 100%; display: block;">
+                                                    City
+                                                </div>
+                                                <div
+                                                    style="color: #8C97AB; font-size: 10px; line-height: 14px; margin-bottom: 0; width: 100%; display: block;">
+                                                    -
+                                                </div>
+                                            </td>
+                                            <!-- State -->
+                                            <td style="font-family: 'Arial', sans-serif; padding: 6px 6px;" width="20%">
+                                                <div
+                                                    style="color: #1B1B1B; font-size: 10px; line-height: 14px; margin-bottom: 5px; width: 100%; display: block;">
+                                                    State
+                                                </div>
+                                                <div
+                                                    style="color: #8C97AB; font-size: 10px; line-height: 14px; margin-bottom: 0; width: 100%; display: block;">
+                                                    -
+                                                </div>
+                                            </td>
+                                            <!-- ZIP -->
+                                            <td style="font-family: 'Arial', sans-serif; padding: 6px 6px;" width="20%">
+                                                <div
+                                                    style="color: #1B1B1B; font-size: 10px; line-height: 14px; margin-bottom: 5px; width: 100%; display: block;">
+                                                    ZIP
+                                                </div>
+                                                <div
+                                                    style="color: #8C97AB; font-size: 10px; line-height: 14px; margin-bottom: 0; width: 100%; display: block;">
+                                                    -
+                                                </div>
+                                            </td>
+                                            <!-- County -->
+                                            <td style="font-family: 'Arial', sans-serif; padding: 6px 6px;">
+                                                <div
+                                                    style="color: #1B1B1B; font-size: 10px; line-height: 14px; margin-bottom: 5px; width: 100%; display: block;">
+                                                    County
+                                                </div>
+                                                <div
+                                                    style="color: #8C97AB; font-size: 10px; line-height: 14px; margin-bottom: 0; width: 100%; display: block;">
+                                                    -
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td colspan="5">
+                                    <table style="width: 100%;">
+                                        <tr>
+                                            <td style="font-family: 'Arial', sans-serif; font-size: 11px; font-weight: 500; padding: 6px 6px;"
+                                                colspan="5">
+                                                <b>
+                                                    Salutations
+                                                </b>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <!-- Label -->
+                                            <td style="font-family: 'Arial', sans-serif; padding: 6px 6px;" width="20%">
+                                                <div
+                                                    style="color: #1B1B1B; font-size: 10px; line-height: 14px; margin-bottom: 5px; width: 100%; display: block;">
+                                                    Label
+                                                </div>
+                                                <div
+                                                    style="color: #8C97AB; font-size: 10px; line-height: 14px; margin-bottom: 0; width: 100%; display: block;">
+                                                    -
+                                                </div>
+                                            </td>
+                                            <!-- Formal-->
+                                            <td style="font-family: 'Arial', sans-serif; padding: 6px 6px;" width="20%">
+                                                <div
+                                                    style="color: #1B1B1B; font-size: 10px; line-height: 14px; margin-bottom: 5px; width: 100%; display: block;">
+                                                    Formal
+                                                </div>
+                                                <div
+                                                    style="color: #8C97AB; font-size: 10px; line-height: 14px; margin-bottom: 0; width: 100%; display: block;">
+                                                    -
+                                                </div>
+                                            </td>
+                                            <!-- Label-->
+                                            <td style="font-family: 'Arial', sans-serif; padding: 6px 6px;" width="20%">
+                                                <div
+                                                    style="color: #1B1B1B; font-size: 10px; line-height: 14px; margin-bottom: 5px; width: 100%; display: block;">
+                                                    Label
+                                                </div>
+                                                <div
+                                                    style="color: #8C97AB; font-size: 10px; line-height: 14px; margin-bottom: 0; width: 100%; display: block;">
+                                                    -
+                                                </div>
+                                            </td>
+                                            <!-- His-->
+                                            <td style="font-family: 'Arial', sans-serif; padding: 6px 6px;" width="20%">
+                                                <div
+                                                    style="color: #1B1B1B; font-size: 10px; line-height: 14px; margin-bottom: 5px; width: 100%; display: block;">
+                                                    His
+                                                </div>
+                                                <div
+                                                    style="color: #8C97AB; font-size: 10px; line-height: 14px; margin-bottom: 0; width: 100%; display: block;">
+                                                    -
+                                                </div>
+                                            </td>
+                                            <!-- Her-->
+                                            <td style="font-family: 'Arial', sans-serif; padding: 6px 6px;" width="20%">
+                                                <div
+                                                    style="color: #1B1B1B; font-size: 10px; line-height: 14px; margin-bottom: 5px; width: 100%; display: block;">
+                                                    Her
+                                                </div>
+                                                <div
+                                                    style="color: #8C97AB; font-size: 10px; line-height: 14px; margin-bottom: 0; width: 100%; display: block;">
+                                                    -
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+
+
+                    </tr>
+                </tbody>
+            </table>
+            <div class="pb_after"></div>
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,shrink-to-fit=no">
+    <title>Whizdom Invoice</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Arial:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <style>
+        @page {
+            size: A4;
+            margin: 40px 0 0;
+        }
+
+        @media print {
+            .assesment-blk {
+                break-inside: avoid;
+            }
+
+            .footer {
+                width: 100% !important;
+                bottom: 0 !important;
+                top: auto !important;
+                left: 0 !important;
+                right: 0 !important;
+            }
+
+            /***Always insert a page break before the element***/
+            .pb_before {
+                page-break-before: always !important;
+            }
+
+            /***Always insert a page break after the element***/
+            .pb_after {
+                page-break-after: always !important;
+            }
+
+            /***Avoid page break before the element (if possible)***/
+            .pb_before_avoid {
+                page-break-before: avoid !important;
+            }
+
+            /***Avoid page break after the element (if possible)***/
+            .pb_after_avoid {
+                page-break-after: avoid !important;
+            }
+
+            /* Avoid page break inside the element (if possible) */
+            .pbi_avoid {
+                page-break-inside: avoid !important;
+            }
+        }
+    </style>
+</head>
+
+<body style="margin: 0; background-color: #EFF5FF; ">
+    <div class="pdf-wrp" style="display: block; background-color: #EFF5FF; padding: 60px 73px;">
+        <header class="header" style="display: block; text-align: center; border-radius: 12px; padding: 0;">
+            <table width="100%" cellpadding="0" cellspacing="0" border="0" style="width: 100%;
+               border-collapse: collapse;
+               border: 0;
+               border-bottom: 2px solid #e2ebfb;
+               margin: 0 0 25px 0; ">
+                <tbody>
+                    <tr>
+                        <td
+                            style="font-family: 'Arial', sans-serif; font-size:16px; line-height: 0.8; font-weight: 700; color: #0D295B; text-align: left; border-bottom: 1px solid #FFFFFF12; width: 310px;">
+                            <span><img src="img/ic_wi.png" alt=""></span>
+                            Form
+                        </td>
+                        <td width="365" style="width: 365px; border-bottom: 1px solid #FFFFFF12; text-align: right;">
+                            <div class="logo" style="display: block;">
+                                <img style="height: 50px; margin: 0 0 25px 0; border: none;"
+                                    src="./whizdom_logo_pdf.png" alt="">
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </header>
+        <div class="inner-wrp" style="width: 100%;">
+            <table width="100%" cellpadding="0" cellspacing="0"
+                style="width: 100%; border-collapse: collapse; border: 0; margin-top: 10px;">
+                <tbody>
+                    <tr>
+                        <td style="padding: 0 25px;">
+                            <table width="100%" cellpadding="0" cellspacing="0">
+
+                            
+                    <tr>
+
+                        <td>
+                            <table width="100%" cellpadding="0" cellspacing="0" style=" border: 1px solid #D3E3FF;
+                                border-radius: 5px; padding: 15px; background: #FFFFFF; ">
+                                <tr>
+                                    <td style="width: 90px;">
+                                        <img src=" img/st_photo.png" alt=""
+                                            style="width: 71px; height: 71px; border-radius: 7px;">
+                                    </td>
+                                    <td style="vertical-align: bottom;">
+                                        <div
+                                            style="color: #0D295B; font-size: 12px; font-weight: bold; font-family: Arial, Helvetica, sans-serif; padding: 0 0 5px 0;">
+                                            Abel Jhon</div>
+                                        <div>
+                                            <span
+                                                style="font-size: 8px; color: #0D295B; background: #EFF5FF;  padding:6px 10px; border-radius: 30px; display: inline-block; font-family: Arial, Helvetica, sans-serif;">#5485456</span>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+
+                    </tr>
+
+                    <tr>
+                        <td style="height: 6px;"></td>
+                    </tr>
+
+
+
+                    <tr>
+
+                        <td>
+                            <table width="100%" cellpadding="0" cellspacing="0" style=" border: 1px solid #D3E3FF;
+                                border-radius: 5px; padding: 15px; background: #FFFFFF; ">
+                                <tr>
+                                    <td style="padding: 0 0 15px;">
+                                        <div>
+                                            <span
+                                                style="font-size: 8px; color: #0D295B; background: #E0ECFF;  padding:6px 10px; border-radius: 30px; display: inline-block; font-family: Arial, Helvetica, sans-serif;">Question
+                                                1</span>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td
+                                        style="font-family: Arial, Helvetica, sans-serif; font-size: 10px; color: #000000; padding: 0 0 15px 0;">
+                                        Analysis of the activities of the brand and competitors ?</td>
+                                </tr>
+                                <tr>
+                                    <td
+                                        style="font-size: 10px; color: #667DA7; font-family: Arial, Helvetica, sans-serif;">
+                                        Answer : He is the only one</td>
+                                </tr>
+                            </table>
+                        </td>
+
+                    </tr>
+
+                    <tr>
+                        <td style="height: 6px;"></td>
+                    </tr>
+
+
+                    <tr>
+
+                        <td>
+                            <table width="100%" cellpadding="0" cellspacing="0" style=" border: 1px solid #D3E3FF;
+                                border-radius: 5px; padding: 15px; background: #FFFFFF; ">
+                                <tr>
+                                    <td style="padding: 0 0 15px;">
+                                        <div>
+                                            <span
+                                                style="font-size: 8px; color: #0D295B; background: #E0ECFF;  padding:6px 10px; border-radius: 30px; display: inline-block; font-family: Arial, Helvetica, sans-serif;">Question
+                                                2</span>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td
+                                        style="font-family: Arial, Helvetica, sans-serif; font-size: 10px; color: #000000; padding: 0 0 15px 0;">
+                                        Analysis of the activities of the brand and competitors ?</td>
+                                </tr>
+                                <tr>
+                                    <td
+                                        style="font-size: 10px; color: #667DA7; font-family: Arial, Helvetica, sans-serif;">
+                                        Answer : He is the only one</td>
+                                </tr>
+                            </table>
+                        </td>
+
+                    </tr>
+
+                    <tr>
+                        <td style="height: 6px;"></td>
+                    </tr>
+                    <tr>
+
+                        <td>
+                            <table width="100%" cellpadding="0" cellspacing="0" style=" border: 1px solid #D3E3FF;
+                                border-radius: 5px; padding: 15px; background: #FFFFFF; ">
+                                <tr>
+                                    <td style="padding: 0 0 15px;">
+                                        <div>
+                                            <span
+                                                style="font-size: 8px; color: #0D295B; background: #E0ECFF;  padding:6px 10px; border-radius: 30px; display: inline-block; font-family: Arial, Helvetica, sans-serif;">Question
+                                                3</span>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td
+                                        style="font-family: Arial, Helvetica, sans-serif; font-size: 10px; color: #000000; padding: 0 0 15px 0;">
+                                        Analysis of the activities of the brand and competitors ?</td>
+                                </tr>
+                                <tr>
+                                    <td
+                                        style="font-size: 10px; color: #667DA7; font-family: Arial, Helvetica, sans-serif;">
+                                        Answer : He is the only one</td>
+                                </tr>
+                            </table>
+                        </td>
+
+                    </tr>
+                    <tr>
+                        <td style="height: 6px;"></td>
+                    </tr>
+
+                    <tr>
+
+                        <td>
+                            <table width="100%" cellpadding="0" cellspacing="0" style=" border: 1px solid #D3E3FF;
+                                border-radius: 5px; padding: 15px; background: #FFFFFF; ">
+                                <tr>
+                                    <td style="padding: 0 0 15px;">
+                                        <div>
+                                            <span
+                                                style="font-size: 8px; color: #0D295B; background: #E0ECFF;  padding:6px 10px; border-radius: 30px; display: inline-block; font-family: Arial, Helvetica, sans-serif;">Question
+                                                4</span>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td
+                                        style="font-family: Arial, Helvetica, sans-serif; font-size: 10px; color: #000000; padding: 0 0 15px 0;">
+                                        Analysis of the activities of the brand and competitors ?</td>
+                                </tr>
+                                <tr>
+                                    <td
+                                        style="font-size: 10px; color: #667DA7; font-family: Arial, Helvetica, sans-serif;">
+                                        <img src="img/qus-img.png" alt="" style="border-radius: 8px; width: 128px;">
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+
+                    </tr>
+
+
+                    </table>
+                        </td>
+                    </tr>
+
+
+
+                </tbody>
+            </table>
+            <div class="pb_after"></div>
+        </div>
+    </div>
+</body>
+
+</html>
