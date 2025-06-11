@@ -705,7 +705,15 @@
 @media (max-width: 991px) {
   .admin-dashboard-wrap .admin-data-wrap .data-blks .data-btm.plans .plan-list .btn-wrp {
     position: static;
-    margin: 0 auto 20px;
+    margin: 0 auto 15px;
+    max-width: 110px;
+  }
+}
+@media (max-width: 479px) {
+  .admin-dashboard-wrap .admin-data-wrap .data-blks .data-btm.plans .plan-list .btn-wrp {
+    position: static;
+    margin: 0 auto 15px;
+    max-width: 110px;
   }
 }
 .admin-dashboard-wrap .admin-data-wrap .data-blks .data-btm.plans .plan-list .btn-wrp .btns {
@@ -714,6 +722,7 @@
   border-radius: 33px;
   padding: 0;
   margin: 0 7px;
+  flex-shrink: 0;
 }
 @media (max-width: 1679px) {
   .admin-dashboard-wrap .admin-data-wrap .data-blks .data-btm.plans .plan-list .btn-wrp .btns {
