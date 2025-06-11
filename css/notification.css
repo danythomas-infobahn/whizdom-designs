@@ -119,7 +119,8 @@
 }
 .notify-outer .notification-wrp .notification-listing .lists .left-sec .icon img {
   max-width: 100%;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
   border-radius: 50%;
 }
 .notify-outer .notification-wrp .notification-listing .lists .left-sec .content {
@@ -219,5 +220,3 @@
     line-height: 18px;
   }
 }
-
-/*# sourceMappingURL=notification.css.map */
