@@ -405,7 +405,7 @@
     gap: 15px;
   }
 }
-@media (max-width: 479px) {
+@media (max-width: 991px) {
   .admin-dashboard-wrap .admin-data-wrap {
     flex-direction: column;
   }
@@ -416,7 +416,7 @@
   width: calc(50% - 26px);
   flex: 1 0 calc(50% - 26px);
 }
-@media (max-width: 479px) {
+@media (max-width: 991px) {
   .admin-dashboard-wrap .admin-data-wrap .data-blks {
     width: 100%;
     flex: 0 0 100%;
@@ -443,7 +443,7 @@
     margin-bottom: 0px;
   }
 }
-@media (max-width: 991px) {
+@media (max-width: 479px) {
   .admin-dashboard-wrap .admin-data-wrap .data-blks .data-top {
     height: 80px;
     flex-direction: column;
@@ -475,7 +475,7 @@
   margin-left: auto;
   display: flex;
 }
-@media (max-width: 991px) {
+@media (max-width: 479px) {
   .admin-dashboard-wrap .admin-data-wrap .data-blks .data-top .data-rt-blk {
     margin-left: 0px;
     margin-top: 10px;
@@ -702,7 +702,7 @@
   right: 10px;
   top: 15px;
 }
-@media (max-width: 991px) {
+@media (max-width: 767px) {
   .admin-dashboard-wrap .admin-data-wrap .data-blks .data-btm.plans .plan-list .btn-wrp {
     position: static;
     margin: 0 auto 15px;
