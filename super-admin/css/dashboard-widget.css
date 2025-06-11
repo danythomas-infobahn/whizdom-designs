@@ -630,6 +630,11 @@
     padding-top: 10px;
   }
 }
+@media (max-width: 991px) {
+  .admin-dashboard-wrap .admin-data-wrap .data-blks .data-btm.plans .plan-list .list-top .plan-title {
+    padding-top: 0px;
+  }
+}
 .admin-dashboard-wrap .admin-data-wrap .data-blks .data-btm.plans .plan-list .list-top .plan-title .icon {
   width: 55px;
   height: 55px;
