@@ -34,9 +34,9 @@
   .left-wrap {
     width: 100%;
     flex: 0 0 100%;
-    padding: 30px 0px 0 0;
+    padding: 30px 80px 0 0;
     @media ($sm-1679) {
-      padding: 25px 0px 0 0;
+      padding: 25px 25px 0 0;
     }
     @media ($sm-1199) {
       width: 100%;
@@ -44,24 +44,27 @@
       padding: 0;
     }
     .welcome-bg {
-      height: 258px;
       border-radius: 25px;
       background: #0b224b url(/img/welcome-pattern.svg) no-repeat top right /
         cover;
       display: flex;
       align-items: center;
       position: relative;
+      flex-wrap: wrap;
       margin: 0;
       padding: 68px 65px;
       @media ($sm-1679) {
-        height: 220px;
-        padding: 55px 50px;
+        padding: 45px 40px;
       }
       @media ($sm-1481) {
-        height: 150px;
+        padding: 40px;
       }
-      @media ($sm-479) {
-        height: 100px;
+      @media ($sm-1441) {
+        padding: 25px;
+      }
+      @media ($sm-1199){
+        padding: 20px;
+        flex-direction: column;
       }
       .profile-blk {
         display: flex;
@@ -69,6 +72,22 @@
         align-items: center;
         max-width: 345px;
         margin-right: 64px;
+        @media ($sm-1679){
+          margin-right: 45px;
+        }
+        @media ($sm-1441){
+          margin-right: 30px;
+        }
+@media ($sm-1199){
+          margin-right: 0px;
+          margin-bottom: 20px;
+        }
+        @media ($sm-991){
+          margin-right: 25px;
+        }
+        @media ($sm-767){
+          margin-right: 15px;
+        }
         .profile-img {
           background-color: #fff;
           width: 109px;
@@ -82,6 +101,18 @@
             width: 85px;
             height: 85px;
             border-radius: 85px;
+            padding: 4px;
+          }
+          @media ($sm-1441) {
+            width: 60px;
+            height: 60px;
+            border-radius: 60px;
+            padding: 4px;
+          }
+          @media ($sm-1199) {
+            width: 50px;
+            height: 50px;
+            border-radius: 50px;
             padding: 4px;
           }
           img {
@@ -104,8 +135,14 @@
           @media ($sm-1679) {
             font-size: 16px;
           }
-          @media ($sm-1481) {
+          @media ($sm-1441) {
+            font-size: 15px;
+          }
+          @media ($sm-1199) {
             font-size: 14px;
+          }
+          @media ($sm-991) {
+            font-size: 13px;
           }
           @media ($sm-479) {
             font-size: 12px;
@@ -120,11 +157,14 @@
           @media ($sm-1679) {
             font-size: 26px;
           }
-          @media ($sm-1481) {
-            font-size: 22px;
+          @media ($sm-1441) {
+            font-size: 18px;
           }
-          @media ($sm-479) {
-            font-size: 20px;
+          @media ($sm-1199) {
+            font-size: 18px;
+          }
+          @media ($sm-991) {
+            font-size: 16px;
           }
         }
       }
@@ -133,6 +173,16 @@
         flex-wrap: wrap;
         gap: 20px;
         flex: 1;
+        @media ($sm-1679){
+          gap: 15px;
+        }
+        @media ($sm-1199){
+          gap: 10px;
+          width: 100%;
+        }
+        @media ($sm-479){
+          flex-direction: column;
+        }
         .count-blk {
           background-color: #ffffff;
           border-radius: 20px;
@@ -140,15 +190,56 @@
           width: calc((100% / 3) - 20px);
           flex: 1 0 calc((100% / 3) - 20px);
           display: flex;
+          @media ($sm-1679){
+            padding: 20px;
+            width: calc((100% / 3) - 15px);
+          flex: 1 0 calc((100% / 3) - 15px);
+          }
+          @media ($sm-1441){
+            padding: 15px;
+            border-radius: 10px;
+          }
+          @media ($sm-1199){
+            width: calc((100% / 3) - 10px);
+          flex: 1 0 calc((100% / 3) - 10px);
+          }
+          @media (max-width:680px){
+            width: calc((100% / 2) - 10px);
+            flex: 0 0 calc((100% / 2) - 10px);
+          }
+          @media ($sm-479){
+            width: 100%;
+            flex: 0 0 100%;
+          }
+          // @media ($sm-1199){
+          //   padding: 20px;
+          // }
           .icon {
             width: 56px;
             height: 56px;
             border-radius: 56px;
             margin-right: 16px;
             display: flex;
+            flex-shrink: 0;
             align-items: center;
             justify-content: center;
             background-color: #e6efff;
+            @media ($sm-1679){
+              width: 45px;
+              height: 45px;
+              border-radius: 50px;
+            }
+            @media ($sm-1441){
+              width: 30px;
+              height: 30px;
+              border-radius: 30px;
+              margin-right: 10px;
+            }
+            @media ($sm-1199){
+              width: 35px;
+              height: 35px;
+              border-radius: 40px;
+            }
             img {
               max-width: 19px;
             }
@@ -160,12 +251,30 @@
               font-size: 15px;
               font-weight: 500;
               color: #103576;
+              @media ($sm-1679){
+                font-size: 14px;
+              }
+              @media ($sm-1441){
+                font-size: 13px;
+              }
             }
             .widget-count {
               color: #103576;
               font-weight: 500;
               font-size: 24px;
               line-height: 1;
+              @media ($sm-1679){
+                font-size: 22px;
+              }
+              @media ($sm-1441){
+                font-size: 20px;
+              }
+              @media ($sm-1199){
+                font-size: 18px;
+              }
+              @media ($sm-991){
+                font-size: 16px;
+              }
             }
           }
         }
@@ -183,26 +292,74 @@
     padding: 48px 0px;
     flex-wrap: wrap;
     align-items: stretch;
+    @media ($sm-1679){
+      padding: 25px 0px;
+      gap: 25px;
+    }
+    @media ($sm-1441){
+      padding: 20px 0px;
+      gap: 20px;
+    }
+    @media ($sm-1199){
+      padding: 15px 0px;
+      gap: 15px;
+    }
+    @media ($sm-479){
+      flex-direction: column;
+    }
     .data-blks {
       background-color: #fff;
       border-radius: 20px;
       width: calc((100% / 2) - 26px);
+      flex: 1 0 calc((100% / 2) - 26px);;
+      @media ($sm-479){
+        width: 100%;
+        flex: 0 0 100%;
+      }
       .data-top {
         display: flex;
         align-items: center;
-        flex-wrap: wrap;
         padding: 15px 24px;
         border-bottom: 1px solid #e4e5e7;
         margin-bottom: 27px;
         height: 64px;
+        @media ($sm-1679){
+          padding:10px 20px ;
+          margin-bottom: 20px;
+        }
+        @media ($sm-1199){
+          padding:10px 15px ;
+          height: 50px;
+          margin-bottom: 0px;
+        }
+        @media ($sm-991){
+          height: 80px;
+          flex-direction: column;
+          align-items: flex-start;
+          margin-bottom: 10px;
+
+        }
         .title {
           font-weight: 500;
           font-size: 16px;
           color: #103576;
+          @media ($sm-1679){
+            font-size: 15px;
+          }
+          @media ($sm-1441){
+            font-size: 14px;
+          }
+          @media ($sm-1199){
+            font-size: 13px;
+          }
         }
         .data-rt-blk {
           margin-left: auto;
           display: flex;
+          @media ($sm-991){
+            margin-left: 0px;
+            margin-top: 10px;
+          }
           .form-select {
             border: none;
             background-image: url(../img/form-select-arrow.svg);
@@ -212,6 +369,17 @@
             font-weight: 500;
             color: #0f2552;
             margin-left: 10px;
+            @media ($sm-1679){
+              font-size: 14px;
+            }
+           @media ($sm-1441){
+              font-size: 13px;
+              margin-left: 5px;
+            }
+            @media ($sm-1199){
+              font-size: 12px;
+              margin-left: 5px;
+            }
           }
         }
         .btn {
@@ -222,10 +390,25 @@
             border-radius: 22px;
             padding: 8px 13px;
             height: 34px;
+            @media ($sm-1441){
+              height: 30px;
+            }
+            @media ($sm-1199){
+              height: 28px;
+            }
+            @media ($sm-991){
+              height: 26px;
+              padding: 5px 10px;
+            }
+
+
             .img {
               width: 13px;
               margin-right: 8px;
               display: inline-block;
+               @media ($sm-1199){
+                width: 10px;
+               }
               img {
                 max-width: 100%;
               }
@@ -235,20 +418,37 @@
               font-size: 12px;
               font-weight: 600;
               font-family: $ralewayFont;
+            @media ($sm-1199){
+              font-size: 11px;
+            }
             }
           }
         }
       }
       .data-btm {
         padding: 10px 24px;
+        position: relative;
+        @media ($sm-1679){
+          padding: 10px 20px;
+        }
+        @media ($sm-1199){
+          padding: 10px 15px;
+        }
         &.plans{
             padding: 36px 26px;
             display: flex;
             flex-direction: column;
+            @media ($sm-1679){
+          padding: 30px 20px;
+        }
+        @media ($sm-1199){
+          padding: 15px;
+        }
             .plan-list{
                 border: 1px solid #D6E6F1;
                 border-radius: 20px;
                 margin-top: 23px;
+                position: relative;
                 &:first-child{
                   margin-top: 0px;
                 }
@@ -257,15 +457,48 @@
                     display: flex;
                     flex-wrap: wrap;
                     align-items: flex-start;
+                    @media ($sm-1679){
+                      padding: 15px 15px 20px 30px;
+                    }
+                    @media ($sm-1441){
+                      padding: 15px 15px 20px 25px;
+                    }
+                    @media ($sm-1199){
+                      padding: 15px 15px 15px 20px;
+                    }
+                    @media ($sm-991){
+                      padding: 15px;
+                    }
                     .plan-title{
                         display: flex;
                         align-items: center;
                         padding-top: 13px;
+                        @media ($sm-1679){
+                          padding-top: 10px;
+                        }
                         .icon{
                             width: 55px;
                             height: 55px;
                             border-radius: 55px;
                             margin-right: 19px;
+                            @media ($sm-1679){
+                            width: 50px;
+                            height: 50px;
+                            border-radius: 50px;
+                            margin-right: 15px;
+                            }
+                            @media ($sm-1441){
+                            width: 40px;
+                            height: 40px;
+                            border-radius: 40px;
+                            margin-right: 15px;
+                            }
+                            @media ($sm-1199){
+                            width: 30px;
+                            height: 30px;
+                            border-radius: 30px;
+                            margin-right: 10px;
+                            }
                             img{
                                 max-width: 100%;
                             }
@@ -273,19 +506,54 @@
                         .plan-name{
                             font-weight: 500;
                             font-size: 21px;
+                            @media ($sm-1679){
+                              font-size: 19px;
+                            }
+                            @media ($sm-1441){
+                              font-size: 18px;
+                            }
+                            @media ($sm-1199){
+                              font-size: 16px;
+                            }
+                            @media ($sm-991){
+                              font-size: 15px;
+                            }
+                            @media ($sm-767){
+                              font-size: 14px;
+                            }
                         }
                     }
-                    .btn-wrp{
+
+                }
+                .btn-wrp{
                         display: flex;
                         align-items: center;
                         justify-content: space-between;
                         margin-left: auto;
+                        max-width: 140px;
+                        position: absolute;
+                        right:10px;
+                        top:15px;
+                        @media ($sm-991){
+                          position: static;
+                          margin: 0 auto 20px;
+                        }
                         .btns{
                             width: 33px;
                             height: 33px;
                             border-radius: 33px;
                             padding: 0;
                             margin: 0 7px;
+                            @media ($sm-1679){
+                            width: 30px;
+                            height: 30px;
+                            border-radius: 30px;
+                            padding: 0;
+                            margin: 0 5px;
+                            }
+                            @media ($sm-1441){
+                            margin: 0 3px;
+                            }
                             span{
                                 display: flex;
                                 align-items: center;
@@ -296,13 +564,24 @@
                             }
                         }
                     }
-                }
                 .list-btm{
                     padding: 0 37px;
+                    @media ($sm-1679){
+                      padding: 0 30px;
+                    }
+                    @media ($sm-1441){
+                      padding: 0 25px;
+                    }
+                    @media ($sm-1199){
+                      padding: 0 15px;
+                    }
                     .data-wrp{
                         border-top: 1px solid #D6E6F1;
                         padding: 10px 0;
                         display: flex;
+                        @media ($sm-991){
+                          flex-direction: column;
+                        }
                         .blks{
                             display: flex;
                             flex-direction: column;
@@ -311,9 +590,39 @@
                             font-size: 18px;
                             color: #0B224B;
                             width: calc((100% /2) - 1px);
+                            @media ($sm-1679){
+                              font-size: 16px;
+                            }
+                            @media ($sm-1441){
+                              font-size: 15px;
+                            }
+                            @media ($sm-1199){
+                              font-size: 13px;
+                            }
+                            @media ($sm-991){
+                              font-size: 12px;
+                              margin-bottom: 10px;
+                            }
                             &:last-child{
-                                border-left: 1px solid #B0CDE0;
-                                padding-left: 37px;
+                            border-left: 1px solid #B0CDE0;
+                            padding-left: 37px;
+                            @media ($sm-1679){
+                              padding-left: 30px;
+                            }
+                            @media ($sm-1441){
+                              padding-left: 25px;
+                            }
+                            @media ($sm-1199){
+                              padding-left: 15px;
+                            }
+                             @media ($sm-991){
+                              padding-left: 0;
+                              border: 0;
+                              margin-bottom: 0;
+                             }
+                            // @media ($sm-991){
+                            //   font-size: 13px;
+                            // }
                             }
                             .title{
                             color: #0B224B96;
@@ -334,6 +643,12 @@
         font-weight: 700;
         font-size: 14px;
         color: rgba(56, 76, 111, 0.5);
+        @media ($sm-1679){
+          font-size: 13px;
+        }
+        @media ($sm-1441){
+          font-size: 12px;
+        }
       }
     }
   }
